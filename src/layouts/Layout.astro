@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css'
+import { googleFontsHrefForPath } from '@/data/case-fonts'
 
 interface Props {
   title?: string
@@ -7,6 +8,7 @@ interface Props {
   canonical?: string
   image?: string
   noindex?: boolean
+  slug?: string
 }
 
 const {
@@ -16,11 +18,13 @@ const {
   canonical,
   image = '/og.jpg',
   noindex = false,
+  slug,
 } = Astro.props
 
 const site = Astro.site ?? new URL('https://design-system.adityahimaone.space')
 const url = canonical ? new URL(canonical, site).href : new URL(Astro.url.pathname, site).href
 const ogImage = new URL(image, site).href
+const fontsHref = googleFontsHrefForPath(Astro.url.pathname, slug)
 ---
 
 <!doctype html>
@@ -44,7 +48,7 @@ const ogImage = new URL(image, site).href
     <meta name="color-scheme" content="light dark" />
 
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Halation" />
+    <meta property="og:site_name" content="Kanon" />
     <meta property="og:locale" content="en" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -62,12 +66,13 @@ const ogImage = new URL(image, site).href
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400;600;700&family=Geist+Mono:wght@300;400;500;600&family=Geist:wght@300;400;500;600;700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;600;700&family=Sora:wght@300;400;600;700&family=Space+Grotesk:wght@400;500;700&family=Syne:wght@400;600;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Schibsted+Grotesk:wght@400..700&display=swap"
-      rel="stylesheet"
-    />
+    {fontsHref && (
+      <>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href={fontsHref} rel="stylesheet" />
+      </>
+    )}
   </head>
   <body class="antialiased">
     <slot />

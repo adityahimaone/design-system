@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '/brand/hachure/hachure-brandkit.png',
+        url: '/brand/hachure/hachure-brandkit.webp',
         width: 1500,
         height: 1125,
         alt: 'The Hachure brand board: a 3 × 3 identity deck on a night table — the lit-crest mark, the outlined mono wordmark, the dither plate, the seven-tone ramp and the form kit.',
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Hachure — Design System',
     description: 'Relief drawn by density, never by shadow.',
-    images: ['/brand/hachure/hachure-brandkit.png'],
+    images: ['/brand/hachure/hachure-brandkit.webp'],
   },
 }
 
@@ -1292,10 +1292,10 @@ export default function HachurePage() {
                 <a href="/brand/hachure/hachure-tokens.css" download>
                   Tokens CSS ↓
                 </a>
-                <a href="/brand/hachure/hachure-tokens.json" download>
+                <a href="/brand/hachure/tokens.json" download>
                   Tokens JSON ↓
                 </a>
-                <a href="/brand/hachure/hachure-brandkit.png" download>
+                <a href="/brand/hachure/hachure-brandkit.webp" download>
                   Brand board ↓
                 </a>
                 <a href="/brand/hachure/mark.svg" download>
@@ -1380,7 +1380,7 @@ export default function HachurePage() {
                     </li>
                     <li>
                       Board: <code>design/brand/hachure/brandkit.html</code> →{' '}
-                      <code>hachure-brandkit.png</code> at 1500 × 1125.
+                      <code>hachure-brandkit.webp</code> at 1500 × 1125.
                     </li>
                     <li>
                       Component:{' '}
@@ -1436,7 +1436,7 @@ export default function HachurePage() {
                 <a href="/brand/hachure/hachure-figma.html">Figma HTML sheet</a>
                 <Link href="/design-engineering">Design engineering</Link>
                 <a href="/design-system/hachure/llms.txt">Markdown twin</a>
-                <a href="/brand/hachure/hachure-tokens.json">Tokens</a>
+                <a href="/brand/hachure/tokens.json">Tokens</a>
                 <a href="#top">Back to top ↑</a>
               </div>
             </div>

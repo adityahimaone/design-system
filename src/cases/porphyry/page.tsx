@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     url: '/design-system/porphyry',
     images: [
       {
-        url: '/brand/porphyry/porphyry-brandkit.png',
+        url: '/brand/porphyry/porphyry-brandkit.webp',
         width: 1500,
         height: 1125,
         alt: 'The Porphyry brand board: the stone block with its gold threshold, the porphyry and marble palette, the Cinzel wordmark and the stage palette.',
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: 'Porphyry — Case 10 | Design System',
     description:
       'One stone, one light, one cast. A classical stage for modern interfaces.',
-    images: ['/brand/porphyry/porphyry-brandkit.png'],
+    images: ['/brand/porphyry/porphyry-brandkit.webp'],
   },
 }
 

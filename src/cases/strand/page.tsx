@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     url: '/design-system/strand',
     images: [
       {
-        url: '/brand/strand/strand-brandkit.png',
+        url: '/brand/strand/strand-brandkit.webp',
         width: 1500,
         height: 1125,
         alt: 'The Strand brand board: two sheared planes with a six-unit channel, the outlined strand wordmark, six inks and the sea-glass recipe.',
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Strand — Case 07 | Design System',
     description: 'Two planes, and the strand between them.',
-    images: ['/brand/strand/strand-brandkit.png'],
+    images: ['/brand/strand/strand-brandkit.webp'],
   },
 }
 

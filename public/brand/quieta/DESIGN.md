@@ -71,3 +71,12 @@ light pools and chart marks, and is never set as text.
    mark, one 1px hairline in the interface. No second decorative motif.
 4. **Hero, stage and footer are one material.** The threshold elevation opens the page,
    the hillside vista carries the refraction stage, the travertine stair closes it.
+
+## CVD Safety Gate
+
+Deuteranopia, Protanopia, and Tritanopia simulated in OKLab across 2 pair(s) (threshold: ΔE_OK ≥ 0.045). Minimum ΔE_OK = **0.272** — **PASS**.
+
+| Pair | Deuteranopia ΔE_OK | Protanopia ΔE_OK | Tritanopia ΔE_OK | Min ΔE_OK | Status |
+|---|---:|---:|---:|---:|---|
+| Accent vs Ink | 0.282 | 0.272 | 0.285 | 0.272 | PASS |
+| Accent vs Ground | 0.452 | 0.462 | 0.455 | 0.452 | PASS |

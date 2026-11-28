@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     url: LEDGER.href,
     images: [
       {
-        url: '/brand/ledger/ledger-brandkit.png',
+        url: '/brand/ledger/ledger-brandkit.webp',
         width: 1500,
         height: 1125,
         alt: 'The Ledger brand board: the grid mark with one lifted tile, the indigo harbor ramp, the glass recipe and a dashboard specimen.',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Ledger — Design System',
     description: LEDGER.tagline,
-    images: ['/brand/ledger/ledger-brandkit.png'],
+    images: ['/brand/ledger/ledger-brandkit.webp'],
   },
 }
 

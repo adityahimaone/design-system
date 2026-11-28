@@ -93,3 +93,12 @@ Six tried, five shipped, one rejected.
 | `tokens.json` | source of truth for the board and the page |
 | `arete-panorama.webp` | hero plate, 1672×941 |
 | `arete-closing.webp` | footer plate, 1672×941 |
+
+## CVD Safety Gate
+
+Deuteranopia, Protanopia, and Tritanopia simulated in OKLab across 2 pair(s) (threshold: ΔE_OK ≥ 0.045). Minimum ΔE_OK = **0.568** — **PASS**.
+
+| Pair | Deuteranopia ΔE_OK | Protanopia ΔE_OK | Tritanopia ΔE_OK | Min ΔE_OK | Status |
+|---|---:|---:|---:|---:|---|
+| Accent vs Ink | 0.588 | 0.587 | 0.568 | 0.568 | PASS |
+| Accent vs Ground | 0.588 | 0.587 | 0.568 | 0.568 | PASS |

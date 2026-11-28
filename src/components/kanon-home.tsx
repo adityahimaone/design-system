@@ -616,7 +616,7 @@ export function KanonHome({ facts }: { facts: SystemFacts }) {
                   occasion.
                 </p>
                 <code className="kn-method__ref">
-                  sunnyside-brand-system · public/brand/&lt;slug&gt;/&lt;slug&gt;-brandkit.png
+                  sunnyside-brand-system · public/brand/&lt;slug&gt;/&lt;slug&gt;-brandkit.webp
                 </code>
               </div>
 

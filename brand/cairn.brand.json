@@ -1,0 +1,45 @@
+{
+  "name": "Cairn",
+  "slug": "cairn",
+  "namespace": "--cn-",
+  "case": "27",
+  "polarity": "dark",
+  "collection": "stone",
+  "fonts": {
+    "display": "Cormorant Garamond",
+    "reading": "IBM Plex Sans",
+    "mono": "IBM Plex Mono"
+  },
+  "primitives": [
+    { "name": "ground", "value": "#0C1718", "role": "Deep sea-basalt page ground" },
+    { "name": "plate", "value": "#152426", "role": "Split slate reading plate" },
+    { "name": "wash", "value": "#1F3437", "role": "Wet cairn shadow band" },
+    { "name": "muted", "value": "#6A8284", "role": "Lichen mist secondary caption" },
+    { "name": "ink", "value": "#ECF5F5", "role": "Quartz chalk primary ink" },
+    { "name": "signal", "value": "#42C4C1", "role": "Verdigris survey beacon — primary accent" },
+    { "name": "ochre", "value": "#D49B4B", "role": "Brass survey pin — graphic only" },
+    { "name": "danger", "value": "#E06C65", "role": "Gale warning status" },
+    { "name": "success", "value": "#7EE7D2", "role": "Clear ridge pass" }
+  ],
+  "contrast": [
+    { "label": "Quartz ink on Basalt ground", "fg": "#ECF5F5", "bg": "#0C1718", "use": "Primary body copy" },
+    { "label": "Quartz ink on Slate plate", "fg": "#ECF5F5", "bg": "#152426", "use": "Card & table copy" },
+    { "label": "Verdigris signal on Basalt ground", "fg": "#42C4C1", "bg": "#0C1718", "use": "Active beacon & links" },
+    { "label": "Basalt ground on Verdigris signal", "fg": "#0C1718", "bg": "#42C4C1", "use": "Primary action button" },
+    { "label": "Lichen muted on Wet wash", "fg": "#6A8284", "bg": "#1F3437", "use": "Decorative grid rule (published FAIL)" },
+    { "label": "Brass ochre on Quartz ink", "fg": "#D49B4B", "bg": "#ECF5F5", "use": "Pin graphic (published FAIL)" }
+  ],
+  "mark": {
+    "geometry": "stacked-stones",
+    "compact": "capstone",
+    "description": "Three stacked survey stones on a 64×64 grid with a 4u datum gap"
+  },
+  "synthesis": {
+    "essence": "Every summit marker is a bearing, not an ornament.",
+    "oneSentence": "A highland trail and survey-marker archive in deep sea-basalt, quartz ink, and one verdigris beacon.",
+    "surface": "Carved Stone & Slate",
+    "material": "Sea-basalt + quartz chalk + verdigris beacon",
+    "edge": "1px mineral hairline",
+    "track": "constructed"
+  }
+}

@@ -18,7 +18,7 @@ export const META = {
   href: '/design-system/vesper',
   specimen: '/brand/vesper/specimen.html',
   audit: '/brand/vesper/audit.md',
-  board: '/brand/vesper/vesper-brandkit.png',
+  board: '/brand/vesper/vesper-brandkit.webp',
   boardAlt:
     'The Vesper brand board: the four-point star resting on a horizon bar, the cobalt and cream palette, the type specimens and six companion marks.',
   title: 'Vesper — a two-ink design system',

@@ -4,6 +4,11 @@
    ========================================================================== */
 
 :root {
+  --tv-night-muted: #B3A898;
+  --tv-night-ink: #F5F1E8;
+  --tv-night-elevated: #2C2522;
+  --tv-night-surface: #201B18;
+  --tv-night-canvas: #161311;
   /* 1 · Primitives (The Material) */
   --tv-ivory: #FAF6EE;
   --tv-terrace: #F2ECE0;

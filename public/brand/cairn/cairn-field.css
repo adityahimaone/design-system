@@ -1,0 +1,5 @@
+/* Cairn — Field, Scrim & Duotone Surface Recipes (--cn-) */
+.fieldStage { position: relative; overflow: hidden; background-color: var(--cn-surface-page, #0C1718); background-image: url('/brand/cairn/field-mesh.svg'); background-size: cover; background-position: center; }
+.fieldScrim { background: linear-gradient(180deg, color-mix(in oklab, var(--cn-surface-page, #0C1718) 32%, transparent) 0%, color-mix(in oklab, var(--cn-surface-page, #0C1718) 86%, transparent) 72%, var(--cn-surface-page, #0C1718) 100%); }
+.heroScrimDirectional { background: linear-gradient(96deg, var(--cn-surface-page, #0C1718) 96%, color-mix(in oklab, var(--cn-surface-page, #0C1718) 90%, transparent) 45%, transparent 72%); }
+.readingPlate { background: var(--cn-surface-plate, #152426); color: var(--cn-text-primary, #ECF5F5); border: 1px solid color-mix(in oklab, var(--cn-text-primary, #ECF5F5) 12%, transparent); }

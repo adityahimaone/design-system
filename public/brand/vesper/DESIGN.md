@@ -158,3 +158,33 @@ public/brand/vesper/bakeoff/scores.json  the scorer's output, 11 concepts × 8 c
 - Do not round a card. Do not add a shadow. Do not blur a surface.
 - Do not scale the primary mark below 24px — switch to `mark-compact.svg`.
 - Do not use the cast marks as logos.
+
+## Honest Contrast Ledger
+
+14 pairs computed from hex (3 published FAIL pair(s) < 4.5:1):
+
+| Pair | Ratio | Verdict | Permitted Job |
+|---|---:|---|---|
+| Lampblack on chalk — body and display (`#0D1526` on `#F6EFE1`) | 15.93:1 | PASS | text |
+| Muted on chalk — captions (`#565D73` on `#F6EFE1`) | 5.72:1 | PASS | text |
+| Muted on plate — captions in a card (`#565D73` on `#FCF8EF`) | 6.17:1 | PASS | text |
+| Cobalt on chalk — accent text and links (`#1B3FA2` on `#F6EFE1`) | 8.05:1 | PASS | text |
+| Cobalt on plate — accent in a card (`#1B3FA2` on `#FCF8EF`) | 8.69:1 | PASS | text |
+| Cobalt on stock — accent on the wash (`#1B3FA2` on `#E6CFA8`) | 6.08:1 | PASS | text |
+| Chalk on cobalt — the button label (`#F6EFE1` on `#1B3FA2`) | 8.05:1 | PASS | text |
+| Chalk on night — body after dark (`#F6EFE1` on `#0A2A6B`) | 11.79:1 | PASS | text |
+| Dusk on night — captions after dark (`#C9D2E4` on `#0A2A6B`) | 8.88:1 | PASS | text |
+| Stock on night — the accent after dark (`#E6CFA8` on `#0A2A6B`) | 8.90:1 | PASS | text |
+| Lampblack on stock — type on the cream field (`#0D1526` on `#E6CFA8`) | 12.02:1 | PASS | text |
+| Stock on chalk — the wash against the page (`#E6CFA8` on `#F6EFE1`) | 1.32:1 | FAIL | surface |
+| Dusk on chalk — the second impression (`#C9D2E4` on `#F6EFE1`) | 1.33:1 | FAIL | graphic |
+| Cobalt on night — cobalt inside the sky (`#1B3FA2` on `#0A2A6B`) | 1.46:1 | FAIL | graphic |
+
+## CVD Safety Gate
+
+Deuteranopia, Protanopia, and Tritanopia simulated in OKLab across 2 pair(s) (threshold: ΔE_OK ≥ 0.045). Minimum ΔE_OK = **0.473** — **PASS**.
+
+| Pair | Deuteranopia ΔE_OK | Protanopia ΔE_OK | Tritanopia ΔE_OK | Min ΔE_OK | Status |
+|---|---:|---:|---:|---:|---|
+| Accent vs Ink | 0.476 | 0.476 | 0.473 | 0.473 | PASS |
+| Accent vs Ground | 0.476 | 0.476 | 0.473 | 0.473 | PASS |

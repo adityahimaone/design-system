@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     url: '/design-system/clearing',
     images: [
       {
-        url: '/brand/clearing/clearing-brandkit.png',
+        url: '/brand/clearing/clearing-brandkit.webp',
         width: 3000,
         height: 2250,
         alt: 'The Clearing brand board: the stag on a tapered horizon, the outlined clearing wordmark with a disc tittle, six inks, and the glass recipe.',
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     title: 'Clearing — Case 08 | Design System',
     description:
       'Painted emerald, one pane of glass, a drawn stag on a horizon line. A field journal for people who watch wildlife.',
-    images: ['/brand/clearing/clearing-brandkit.png'],
+    images: ['/brand/clearing/clearing-brandkit.webp'],
   },
 }
 
@@ -1131,7 +1131,7 @@ export default function ClearingPage() {
                 </div>
                 <div>
                   <div className={styles.codeHead}>
-                    <span>clearing-tokens.json</span>
+                    <span>tokens.json</span>
                     <CopyButton text={TOKENS_JSON} />
                   </div>
                   <pre>
@@ -1144,8 +1144,8 @@ export default function ClearingPage() {
                 Full files:{' '}
                 <a href={`${BRAND}/clearing-tokens.css`}>clearing-tokens.css</a>{' '}
                 ·{' '}
-                <a href={`${BRAND}/clearing-tokens.json`}>
-                  clearing-tokens.json
+                <a href={`${BRAND}/tokens.json`}>
+                  tokens.json
                 </a>{' '}
                 · <a href="/design-system/clearing/llms.txt">llms.txt</a>
               </p>
@@ -1209,7 +1209,7 @@ export default function ClearingPage() {
           </span>
           <span>
             <a href="/design-system/clearing/llms.txt">llms.txt</a> ·{' '}
-            <a href={`${BRAND}/clearing-brandkit.png`}>brand board</a> ·{' '}
+            <a href={`${BRAND}/clearing-brandkit.webp`}>brand board</a> ·{' '}
             <a href={`${BRAND}/clearing-figma.html`}>Figma HTML sheet</a> ·{' '}
             <a href={`${BRAND}/clearing-tokens.css`}>tokens</a>
           </span>

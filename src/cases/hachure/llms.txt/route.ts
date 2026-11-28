@@ -143,7 +143,7 @@ ${failing.length ? `The failing pair is kept visible as a rule rather than fixed
 
 - Tokens: \`features/hachure/tokens.json\` → \`features/hachure/hachure-tokens.css\`, \`public/brand/hachure/hachure-tokens.{css,json}\`.
 - Marks: \`public/brand/hachure/\` — mark, mark-mono, wordmark, lockup, favicons at 16/32/180 and SVG.
-- Board: \`design/brand/hachure/brandkit.html\` → \`public/brand/hachure/hachure-brandkit.png\` (1500 × 1125).
+- Board: \`design/brand/hachure/brandkit.html\` → \`public/brand/hachure/hachure-brandkit.webp\` (1500 × 1125).
 - Generators: \`scripts/build-hachure-brand.mjs\`, \`scripts/hachure-wordmark.py\`, \`scripts/render-hachure-board.mjs\`.
 - Case notes: \`design/brand/hachure/brief.md\`, \`design/brand/hachure/explorations/directions.md\`, \`docs/hachure-design-system-audit.md\`.
 

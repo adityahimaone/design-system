@@ -163,11 +163,11 @@ const SURFACES = [
 ]
 
 const TYPE_SCALE = [
-  { role: 'Display / 01', face: 'Inter 300', size: 'clamp(38–68)', lead: '1.02', track: '-0.028em', sample: 'Daybook', cls: 'db-t-display', px: 68 },
-  { role: 'Display / 02', face: 'Inter 300', size: 'clamp(26–38)', lead: '1.1', track: '-0.024em', sample: 'Section headings', cls: 'db-t-display', px: 38 },
-  { role: 'Display / 03', face: 'Inter 300', size: '24px', lead: '1.15', track: '-0.02em', sample: 'A number worth a page', cls: 'db-t-display', px: 24 },
-  { role: 'Reading / 01', face: 'Inter 400', size: '16.5px', lead: '1.62', track: '0', sample: 'The engagement ends when the work is written down.', cls: 'db-t-reading', px: 16.5 },
-  { role: 'Reading / 02', face: 'Inter 500', size: '13px', lead: '1.5', track: '0.01em', sample: 'Labels, chips and row heads carry weight, never size.', cls: 'db-t-reading', px: 13 },
+  { role: 'Display / 01', face: 'IBM Plex Sans 300', size: 'clamp(38–68)', lead: '1.02', track: '-0.028em', sample: 'Daybook', cls: 'db-t-display', px: 68 },
+  { role: 'Display / 02', face: 'IBM Plex Sans 300', size: 'clamp(26–38)', lead: '1.1', track: '-0.024em', sample: 'Section headings', cls: 'db-t-display', px: 38 },
+  { role: 'Display / 03', face: 'IBM Plex Sans 300', size: '24px', lead: '1.15', track: '-0.02em', sample: 'A number worth a page', cls: 'db-t-display', px: 24 },
+  { role: 'Reading / 01', face: 'IBM Plex Sans 400', size: '16.5px', lead: '1.62', track: '0', sample: 'The engagement ends when the work is written down.', cls: 'db-t-reading', px: 16.5 },
+  { role: 'Reading / 02', face: 'IBM Plex Sans 500', size: '13px', lead: '1.5', track: '0.01em', sample: 'Labels, chips and row heads carry weight, never size.', cls: 'db-t-reading', px: 13 },
   { role: 'Mono / 01', face: 'DM Mono 400', size: '11px', lead: '1.7', track: '0.13em', sample: 'DB-2204 · ENGAGEMENT · 14 WK', cls: 'db-t-mono', px: 11 },
 ]
 
@@ -249,13 +249,13 @@ const ledgerRows = [
 ]
 ---
 
-<Layout title={title} description={description} canonical="/design-system/daybook" image={`${B}/daybook-brandkit.png`}>
+<Layout title={title} description={description} canonical="/design-system/daybook" image={`${B}/daybook-brandkit.webp`}>
   <link rel="icon" type="image/svg+xml" href={`${B}/icon.svg`} />
   <link rel="apple-touch-icon" href={`${B}/icon.svg`} />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,200..600;1,14..32,300..500&family=DM+Mono:wght@400;500&display=swap"
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap"
     rel="stylesheet"
   />
 
@@ -428,8 +428,8 @@ const ledgerRows = [
 
             <div class="db-wordmark">
               <div class="db-wordmark__row">
-                <img src={`${B}/wordmark.svg`} alt="Daybook wordmark, Inter Light outlined" width="298" height="98" />
-                <span>Outlined Inter 300 · no live type</span>
+                <img src={`${B}/wordmark.svg`} alt="Daybook wordmark, IBM Plex Sans Light outlined" width="298" height="98" />
+                <span>Outlined IBM Plex Sans 300 · no live type</span>
               </div>
               <div class="db-wordmark__row db-wordmark__row--rev">
                 <img src={`${B}/wordmark-reverse.svg`} alt="Daybook reverse wordmark on deep" width="298" height="98" />
@@ -621,7 +621,7 @@ const ledgerRows = [
           <div class="db-body">
             <h2>Two voices, and no serif.</h2>
             <p class="big">
-              Inter carries everything — headings at weight 300, reading at 400, labels at 500. A
+              IBM Plex Sans carries everything — headings at weight 300, reading at 400, labels at 500. A
               frosted surface has no serif: a serif at any size makes the pane look like a document
               printed on glass, which is the one thing this material cannot be. DM Mono carries
               anything a machine wrote, and figures are always tabular.
@@ -816,7 +816,7 @@ const ledgerRows = [
           <nav class="db-foot__links" aria-label="Footer">
             <a href="#mark">The mark</a>
             <a href="#tokens">Tokens</a>
-            <a href="/brand/daybook/daybook-brandkit.png">Brand kit</a>
+            <a href="/brand/daybook/daybook-brandkit.webp">Brand kit</a>
             <a href="/brand/daybook/daybook-figma.html">Figma HTML sheet</a>
             <a href="/">All cases</a>
           </nav>

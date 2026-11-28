@@ -1,0 +1,20 @@
+/* Cairn Design System Tokens (v7.0) */
+:root {
+  --cn-ground: #0C1718;
+  --cn-plate: #152426;
+  --cn-wash: #1F3437;
+  --cn-muted: #6A8284;
+  --cn-ink: #ECF5F5;
+  --cn-signal: #42C4C1;
+  --cn-ochre: #D49B4B;
+  --cn-danger: #E06C65;
+  --cn-success: #7EE7D2;
+  /* Semantic Day Scope */
+  --cn-surface-page: var(--cn-ground);
+  --cn-surface-plate: var(--cn-plate);
+  --cn-text-primary: var(--cn-ink);
+  --cn-accent: var(--cn-signal);
+  --cn-font-display: 'Cormorant Garamond', serif;
+  --cn-font-reading: 'IBM Plex Sans', sans-serif;
+  --cn-font-mono: 'IBM Plex Mono', monospace;
+}

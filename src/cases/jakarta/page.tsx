@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     url: '/design-system/jakarta',
     images: [
       {
-        url: '/brand/jakarta/jakarta-brandkit.png',
+        url: '/brand/jakarta/jakarta-brandkit.webp',
         width: 1500,
         height: 1125,
         alt: 'The Jakarta brand board: the junction mark, nine district ramps, the outlined wordmark and the night scope.',
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Jakarta — Case 11 | Design System',
     description: 'A city of junctions, not a city of monuments.',
-    images: ['/brand/jakarta/jakarta-brandkit.png'],
+    images: ['/brand/jakarta/jakarta-brandkit.webp'],
   },
 }
 
@@ -1024,7 +1024,7 @@ export default function JakartaCasePage() {
                   <a href="/brand/jakarta/lockup.svg">lockup.svg</a>
                 </li>
                 <li>
-                  <a href="/brand/jakarta/jakarta-brandkit.png">brand board</a>
+                  <a href="/brand/jakarta/jakarta-brandkit.webp">brand board</a>
                 </li>
                 <li>
                   <a href="/brand/jakarta/jakarta-figma.html">Figma HTML sheet</a>

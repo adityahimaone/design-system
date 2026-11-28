@@ -43,9 +43,9 @@
   --db-field-border: color-mix(in srgb, var(--db-ink) 22%, transparent);
   --db-field-bg: var(--db-field-field);
 
-  /* type — neutral sans only. Glass has no serif. */
-  --db-font-display: 'Inter', system-ui, sans-serif;
-  --db-font-reading: 'Inter', system-ui, sans-serif;
+  /* type — IBM Plex Sans + DM Mono. Glass has no serif. */
+  --db-font-display: 'IBM Plex Sans', system-ui, sans-serif;
+  --db-font-reading: 'IBM Plex Sans', system-ui, sans-serif;
   --db-font-mono: 'DM Mono', ui-monospace, monospace;
 
   /* physics — cast light, not printed ink */

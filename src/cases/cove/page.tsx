@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     url: '/design-system/cove',
     images: [
       {
-        url: '/brand/cove/cove-brandkit.png',
+        url: '/brand/cove/cove-brandkit.webp',
         width: 3000,
         height: 2250,
         alt: 'The Cove brand board: the carved-corner mark, the outlined cove wordmark, the night and day ramps, and the gauge.',
@@ -74,7 +74,7 @@ export const metadata: Metadata = {
     title: 'Cove — Case 09 | Design System',
     description:
       'A night-first instrument for reading water: one signal, mono figures, a mark cut from two blocks.',
-    images: ['/brand/cove/cove-brandkit.png'],
+    images: ['/brand/cove/cove-brandkit.webp'],
   },
 }
 
@@ -973,7 +973,7 @@ export default function CovePage() {
                 </div>
                 <div>
                   <div className={styles.codeHead}>
-                    <span>cove-tokens.json · excerpt</span>
+                    <span>tokens.json · excerpt</span>
                     <CopyButton text={TOKENS_JSON} />
                   </div>
                   <pre>
@@ -985,7 +985,7 @@ export default function CovePage() {
               <p className={styles.note}>
                 Full files:{' '}
                 <a href={`${BRAND}/cove-tokens.css`}>cove-tokens.css</a> ·{' '}
-                <a href={`${BRAND}/cove-tokens.json`}>cove-tokens.json</a> ·{' '}
+                <a href={`${BRAND}/tokens.json`}>tokens.json</a> ·{' '}
                 <a href="/design-system/cove/llms.txt">llms.txt</a>
               </p>
 
@@ -1147,7 +1147,7 @@ export default function CovePage() {
                     </a>
                   </li>
                   <li>
-                    <a href={`${BRAND}/cove-brandkit.png`}>brand board</a>
+                    <a href={`${BRAND}/cove-brandkit.webp`}>brand board</a>
                   </li>
                   <li>
                     <a href={`${BRAND}/cove-figma.html`}>Figma HTML sheet</a>

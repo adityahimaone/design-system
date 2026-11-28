@@ -66,8 +66,8 @@ export function GET() {
     '',
     '- `/brand/wildflower-wind/specimen.html` — the full ten-section specimen',
     '- `/brand/wildflower-wind/mark.svg` — the primary mark (and compact, glyph, mono, reverse)',
-    '- `/brand/wildflower-wind/wildflower-wind-brandkit.png` — the board, 1500 × 1125',
-    '- `/brand/wildflower-wind/wildflower-wind-tokens.json` — the token sheet',
+    '- `/brand/wildflower-wind/wildflower-wind-brandkit.webp` — the board, 1500 × 1125',
+    '- `/brand/wildflower-wind/tokens.json` — the token sheet',
     '- `/brand/wildflower-wind/audit.md` — what is proved and what is not',
     '',
   ].join('\n')

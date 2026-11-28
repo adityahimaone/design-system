@@ -34,7 +34,7 @@
   --mf-field-bg: var(--mf-chalk);
 
   /* type */
-  --mf-font-display: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --mf-font-display: 'Archivo', 'Helvetica Neue', system-ui, sans-serif;
   --mf-font-reading: 'Instrument Sans', 'Archivo', system-ui, sans-serif;
   --mf-font-mono: 'DM Mono', 'IBM Plex Mono', ui-monospace, monospace;
 

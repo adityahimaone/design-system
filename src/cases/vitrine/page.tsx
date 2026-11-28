@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     url: '/design-system/vitrine',
     images: [
       {
-        url: '/brand/vitrine/vitrine-brandkit.png',
+        url: '/brand/vitrine/vitrine-brandkit.webp',
         width: 1500,
         height: 1125,
         alt: 'Vitrine brand board: the half-light V mark, one glass arm and one Signal arm, Case and Frost palette, Signal field, type and form specimen',
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
       'Glass is the container. Dither is the label. The form is the proof.',
     images: [
       {
-        url: '/brand/vitrine/vitrine-brandkit.png',
+        url: '/brand/vitrine/vitrine-brandkit.webp',
         width: 1500,
         height: 1125,
         alt: 'Vitrine brand board: the half-light V mark, one glass arm and one Signal arm, Case and Frost palette, Signal field, type and form specimen',
@@ -344,7 +344,7 @@ export default function DesignSystemPage() {
               </dl>
               <div className={styles.plateFoot}>
                 <span>Case 02</span>
-                <a href="/brand/vitrine/vitrine-brandkit.png" download>
+                <a href="/brand/vitrine/vitrine-brandkit.webp" download>
                   Board <span aria-hidden>↗</span>
                 </a>
               </div>
@@ -1098,7 +1098,7 @@ export default function DesignSystemPage() {
                   <div key={size}>
                     <span className={styles.iconChip}>
                       <Image
-                        src={`/brand/vitrine/favicon-${size}.png`}
+                        src="/brand/vitrine/icon.svg"
                         width={size}
                         height={size}
                         alt={`Vitrine favicon at ${size} pixels`}
@@ -1109,13 +1109,13 @@ export default function DesignSystemPage() {
                 ))}
                 <div>
                   <Image
-                    src="/brand/vitrine/icon-192.png"
+                    src="/brand/vitrine/icon.svg"
                     width={72}
                     height={72}
                     alt="Vitrine app icon"
                     style={{ display: 'block' }}
                   />
-                  <p className={styles.applicationLabel}>App / 192</p>
+                  <p className={styles.applicationLabel}>App / SVG</p>
                 </div>
               </div>
               <p className={styles.applicationNote}>
@@ -1129,9 +1129,6 @@ export default function DesignSystemPage() {
                 </a>
                 <a href="/brand/vitrine/icon.svg" download>
                   Icon SVG
-                </a>
-                <a href="/brand/vitrine/icon-192.png" download>
-                  Icon 192
                 </a>
               </div>
             </article>
@@ -1281,13 +1278,13 @@ export default function DesignSystemPage() {
             <a href="/brand/vitrine/vitrine-tokens.css" download>
               Download CSS <span aria-hidden>↓</span>
             </a>
-            <a href="/brand/vitrine/vitrine-tokens.json" download>
+            <a href="/brand/vitrine/tokens.json" download>
               Download JSON <span aria-hidden>↓</span>
             </a>
             <a href="/brand/vitrine/vitrine-forms.css" download>
               Download forms <span aria-hidden>↓</span>
             </a>
-            <a href="/brand/vitrine/vitrine-brandkit.png" download>
+            <a href="/brand/vitrine/vitrine-brandkit.webp" download>
               Download board <span aria-hidden>↓</span>
             </a>
             <span className={styles.tokenTotal}>
@@ -1570,7 +1567,7 @@ export default function DesignSystemPage() {
             <a href="/brand/vitrine/favicon.ico" download>
               Favicon ICO
             </a>
-            <a href="/brand/vitrine/vitrine-brandkit.png" download>
+            <a href="/brand/vitrine/vitrine-brandkit.webp" download>
               Brand board
             </a>
             <a href="/brand/vitrine/vitrine-figma.html">
@@ -1582,7 +1579,7 @@ export default function DesignSystemPage() {
             <a href="/brand/vitrine/vitrine-tokens.css" download>
               Tokens CSS
             </a>
-            <a href="/brand/vitrine/vitrine-tokens.json" download>
+            <a href="/brand/vitrine/tokens.json" download>
               Tokens JSON
             </a>
             <a href="/brand/vitrine/vitrine-forms.css" download>

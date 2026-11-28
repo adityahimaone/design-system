@@ -41,6 +41,9 @@ export type DesignCase = {
     | 'serenica'
     | 'setout'
     | 'gloaming'
+    | 'kanon'
+    | 'meniscus'
+    | 'cairn'
 }
 
 export const SUNNYSIDE_URL =
@@ -56,6 +59,39 @@ export const SUNNYSIDE_URL =
  */
 export const DESIGN_CASES: readonly DesignCase[] = [
   {
+    slug: 'cairn',
+    number: '27',
+    name: 'Cairn',
+    href: '/design-system/cairn',
+    tagline: 'Every summit marker is a bearing, not an ornament.',
+    description:
+      'A highland trail and survey-marker archive in deep sea-basalt, quartz ink, and one verdigris beacon.',
+    status: 'Shipped · 2026',
+    role: 'Identity · design system · parametric mark · tokens · docs',
+    material: 'Sea-basalt + quartz chalk + verdigris beacon',
+    cover: '/brand/cairn/cairn-brandkit.webp',
+    coverAlt: 'Cairn 6-panel brand board.',
+    tags: ['Carved Stone & Slate', 'Single scope', 'V7'],
+    tone: 'cairn',
+  },
+  {
+    slug: 'kanon',
+    number: '26',
+    name: 'Kanon',
+    href: '/design-system/kanon',
+    tagline: 'The studio index — the shelf that holds every case.',
+    description:
+      'The studio’s own identity and index shell, inheriting Serenica’s warm-paper and oxblood palette while introducing a dedicated Kanon logomark, glyph, wordmark, six-mark cast, and case-routing architecture.',
+    status: 'Shipped · 2026',
+    role: 'Studio identity · index shell · inherited token contract',
+    material: 'Warm paper + oxblood ink (inherits Serenica)',
+    cover: '/brand/kanon/kanon-brandkit.webp',
+    coverAlt:
+      'The Kanon 6-panel brand board: the studio shell mark, inherited Serenica palette, type specimen, and six-mark cast.',
+    tags: ['Studio shell', 'Inherited', 'Index', 'Print'],
+    tone: 'kanon',
+  },
+  {
     slug: 'gloaming',
     number: '25',
     name: 'Gloaming',
@@ -66,7 +102,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · parametric mark · liquid-glass surfaces · image-derived plates · docs',
     material: 'Blue-hour plate + 26px pane + solid oat reading plates',
-    cover: '/brand/gloaming/gloaming-brandkit.png',
+    cover: '/brand/gloaming/gloaming-brandkit.webp',
     coverAlt:
       'The Gloaming 6-panel brand board: the blue-hour pastoral plate under a refracting pane with the reverse lockup and the headline, the hill-and-horizon mark at five sizes, twelve sampled primitives, three type voices, six meadow cast marks, and the four architectural laws.',
   tags: ['Liquid glass', 'Blue hour', 'Rangeland', 'Image-sampled'],
@@ -84,7 +120,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · parametric mark · blueprint surfaces · setout kit · docs',
     material: 'Blueprint blue + 24px grid + one hi-vis orange',
-    cover: '/brand/setout/setout-brandkit.png',
+    cover: '/brand/setout/setout-brandkit.webp',
     coverAlt:
       'The Setout 6-panel brand board: a construction worker setting out a roof beneath the reverse lockup, the two-offset-block mark, twelve primitives, three type voices, six site cast marks and four architectural laws.',
     tags: ['Construction', 'Blueprint', 'Grid', 'Setting out'],
@@ -101,7 +137,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · parametric mark · printed surfaces · live canvas · docs',
     material: 'Uncoated stock + six ridge inks + one marigold',
-    cover: '/brand/serenica/serenica-brandkit.png',
+    cover: '/brand/serenica/serenica-brandkit.webp',
     coverAlt:
       'The Serenica 6-panel brand board: the printed six-ridge field with the ink lockup and the headline, the petal rosette at four sizes, twelve primitives, three type voices, six cast marks, and the law that a printed sheet casts nothing.',
     tags: ['Support', 'Print', 'Meadow', 'Canvas'],
@@ -118,7 +154,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · parametric mark · glass surfaces · floor kit · docs',
     material: 'Hazy sky + translucent pane + one bus red',
-    cover: '/brand/mullion/mullion-brandkit.png',
+    cover: '/brand/mullion/mullion-brandkit.webp',
     coverAlt:
       'The Mullion 6-panel brand board: the glass towers seen from below with the reverse lockup, the two-mass mark at four sizes, twelve primitives, three type voices, six cast marks, and the law that glass has no contrast of its own.',
     tags: ['Glass', 'Towers', 'Liquid glass', 'Workspace'],
@@ -135,7 +171,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · parametric mark · carton surfaces · waybill kit · docs',
     material: 'Kraft board + galvanised steel + frame green',
-    cover: '/brand/causeway/causeway-brandkit.png',
+    cover: '/brand/causeway/causeway-brandkit.webp',
     coverAlt:
       'The Causeway 6-panel brand board: the green bicycle by the water with the reverse lockup and the headline, the bar-and-arch mark at four sizes, ten primitives, three type voices, six cast marks, and the four laws.',
     tags: ['Bicycle', 'Kraft', 'Waybill', 'Commuter'],
@@ -152,7 +188,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · frontend · docs',
     material: 'Paper + ink + cobalt',
-    cover: '/brand/sunnyside-brandkit.png',
+    cover: '/brand/sunnyside/sunnyside-brandkit.webp',
     coverAlt:
       'The Sunnyside brand kit: paper and ink identity board with the sun mark, palette, type specimens and favicon sizes.',
     tags: ['Paper', 'Cobalt', 'Marker', 'Stickers'],
@@ -169,7 +205,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · parametric mark · paper surfaces · engagement kit · docs',
     material: 'Uncoated report stock + form ink + rubber seal',
-    cover: '/brand/daybook/daybook-brandkit.png',
+    cover: '/brand/daybook/daybook-brandkit.webp',
     coverAlt:
       'The Daybook 6-panel brand board: a loft-office plate with the reverse lockup, the nine-cell mark and its Daybook wordmark, ten OKLCH primitives, three type voices, six companion cast marks, and the four laws.',
     tags: ['Consulting', 'Paper', 'Ledger', 'Matrix'],
@@ -186,7 +222,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · parametric mark · shipping surfaces · waybill kit · docs',
     material: 'Corrugated kraft + brick oxide + chambray indigo',
-    cover: '/brand/manifest/manifest-brandkit.png',
+    cover: '/brand/manifest/manifest-brandkit.webp',
     coverAlt:
       'The Manifest 6-panel brand board: a chambray-shirt parcel handoff against a red brick wall with the reverse lockup, the boolean carton mark and its MANIFEST wordmark, ten OKLCH primitives, three type voices, six companion cast marks, and the four laws.',
     tags: ['Logistics', 'Kraft', 'Brick', 'Counter-form'],
@@ -203,7 +239,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · parametric mark · paper surfaces · interactive route workbench · docs',
     material: 'Ivory cartridge stock + ultramarine ink + one oxide blaze',
-    cover: '/brand/arete/arete-brandkit.png',
+    cover: '/brand/arete/arete-brandkit.webp',
     coverAlt:
       'The Arête 6-panel brand board: the traversed ridge photograph with the paper lockup plate, the layered-ridge Kuwayama mark with its ARÊTE lockup and 96/48/24/16 scale strip, twelve OKLCH primitives, three type voices, six companion cut marks, and the four paper laws.',
     tags: ['Paper-cut', 'Alpine', 'Ultramarine', 'Cartography'],
@@ -220,7 +256,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · parametric mark · property workbench · docs',
     material: 'Lime plaster + honed travertine + terracotta clay',
-    cover: '/brand/quieta/quieta-brandkit.png',
+    cover: '/brand/quieta/quieta-brandkit.webp',
     coverAlt:
       'The Quieta 6-panel brand board: a lime-plastered threshold elevation with the reverse lockup, the Kuwayama 64-unit roof-and-wall mark, 7 warm-stone OKLCH primitives, three type voices, six architectural cast marks, and the four laws.',
     tags: ['Warm Stone', 'Property', 'Threshold Mark', 'OKLCH Dusk'],
@@ -237,7 +273,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · parametric mark · interactive workbench · docs',
     material: 'Woven ivory linen + sunlit terracotta + sea cobalt',
-    cover: '/brand/tavola/tavola-brandkit.png',
+    cover: '/brand/tavola/tavola-brandkit.webp',
     coverAlt:
       'The Tavola 6-panel brand board: sunlit coastal lunch table with reverse lockup, Kuwayama 64-grid mark scale strip, 7 OKLCH primitives, 3 voices, 6-mark coastal cast, and architectural laws.',
     tags: ['Coastal Dining', 'Ivory Linen', 'Parametric Mark', 'OKLCH Daylight'],
@@ -254,7 +290,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · mark family · tokens · docs',
     material: 'Reeded glass + porcelain + one coral spill',
-    cover: '/brand/halation/halation-brandkit.png',
+    cover: '/brand/halation/halation-brandkit.webp',
     coverAlt:
       'The Halation board: the ribbed pane mark with its coral spill on a wine plate, six primitives, the Syne display line, and the mark at 48, 32 and 16.',
     tags: ['Reeded glass', 'Liquid glass', 'Dual scope', 'Computed contrast'],
@@ -271,7 +307,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · mark family · scorer · docs',
     material: 'Cobalt + cream on uncoated stock, one second impression',
-    cover: '/brand/vesper/vesper-brandkit.png',
+    cover: '/brand/vesper/vesper-brandkit.webp',
     coverAlt:
       'The Vesper board: the four-point star resting on a horizon bar in cobalt and cream, the eight primitives, the type specimens and six companion marks.',
     tags: ['Two inks', 'Stipple', 'Computed contrast', 'Scored bake-off'],
@@ -288,7 +324,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · mark family · docs',
     material: 'Frosted glass + haze + one refracted violet',
-    cover: '/brand/wildflower-wind/wildflower-wind-brandkit.png',
+    cover: '/brand/wildflower-wind/wildflower-wind-brandkit.webp',
     coverAlt:
       'The Wildflower Wind board: five translucent glass petals with one taken, the wordmark in Instrument Serif, nine swatches from haze to refracted violet, and two plates of the same meadow.',
     tags: ['Glass', 'Seed house', 'Blur', 'Computed contrast'],
@@ -339,7 +375,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · stage · form kit',
     material: 'Porphyry + marble + gold leaf + one dark stage',
-    cover: '/brand/porphyry/porphyry-brandkit.png',
+    cover: '/brand/porphyry/porphyry-brandkit.webp',
     coverAlt:
       'The Porphyry brand board: the stone block with its gold threshold, the porphyry and marble palette, the outlined Cinzel wordmark, the keyed statue and the stage tokens.',
     tags: ['Porphyry', 'Marble', 'Gold Leaf', 'Stage'],
@@ -355,7 +391,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: LEDGER.status,
     role: LEDGER.role,
     material: LEDGER.material,
-    cover: '/brand/ledger/ledger-brandkit.png',
+    cover: '/brand/ledger/ledger-brandkit.webp',
     coverAlt:
       'The Ledger brand board: the grid mark with one lifted tile, the indigo harbor ramp, the glass recipe, the type scale and a dashboard specimen.',
     tags: LEDGER.tags,
@@ -372,7 +408,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · marks · docs',
     material: 'Painted emerald + cream + glass',
-    cover: '/brand/clearing/clearing-brandkit.png',
+    cover: '/brand/clearing/clearing-brandkit.webp',
     coverAlt:
       'The Clearing brand board: the stag on a tapered horizon, the outlined clearing wordmark with a disc tittle, six inks sampled from the painting, and the glass recipe.',
     tags: ['Painted', 'Emerald', 'Glass', 'Wildlife'],
@@ -389,7 +425,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · marks · form kit',
     material: 'Quartz sand + marine basalt + shallow tide',
-    cover: '/brand/strand/strand-brandkit.png',
+    cover: '/brand/strand/strand-brandkit.webp',
     coverAlt:
       'The Strand brand board: the architectural S mark, coastal shoreline palette, quartz reading plates and form kit.',
     tags: ['Coastal', 'Minimalist', 'Monogram', 'Forms'],
@@ -406,7 +442,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · forms · liquid glass',
     material: 'Blue glass + ice',
-    cover: '/brand/cove/cove-brandkit.png',
+    cover: '/brand/cove/cove-brandkit.webp',
     coverAlt:
       'The Cove brand board: the squared C mark with an ice inlay, the Abyss and Foam palette, Instrument Serif and Sans, the glass recipe and the form kit.',
     tags: ['Liquid Glass', 'Blue', 'Instrument Serif', 'Forms'],
@@ -423,7 +459,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · dither engine · form kit',
     material: 'Survey paper + lichen + ordered dither',
-    cover: '/brand/hachure/hachure-brandkit.png',
+    cover: '/brand/hachure/hachure-brandkit.webp',
     coverAlt:
       'The Hachure brand board: a 3 × 3 identity deck on a night table — the solid ridge mark, the outlined mono wordmark, the dither plate, the seven-tone ramp, the field sheet and the form kit.',
     tags: ['Hachure', 'Bayer Dither', 'Survey', 'Altimeter'],
@@ -441,7 +477,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · form kit · print proof',
     material: 'Vellum + two drums + one pin',
-    cover: '/brand/riso/riso-brandkit.png',
+    cover: '/brand/riso/riso-brandkit.webp',
     coverAlt:
       'The Riso Co. brand board: the pinned sheet torn from the pin, the orange and blue drums, the outlined wordmark at three favicon sizes, and a torn edge cut from one polygon.',
     tags: ['Risograph', 'Pinned Sheet', 'Two Drums', 'Tear'],
@@ -458,7 +494,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · marks · dither',
     material: 'Vermilion field + ink + bone',
-    cover: '/brand/huginn/huginn-brandkit.png',
+    cover: '/brand/huginn/huginn-brandkit.webp',
     coverAlt:
       'The Huginn brand board: the vermilion field with the cell-drawn wordmark, the cell mark with one cell off the grid, and the painting dissolving into the field through an ordered dither.',
     tags: ['Cells', 'Dither', 'Vermilion', 'Print'],
@@ -475,10 +511,27 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     status: 'Shipped · 2026',
     role: 'Identity · design system · forms · dither',
     material: 'Glass + dither + Signal',
-    cover: '/brand/vitrine/vitrine-brandkit.png',
+    cover: '/brand/vitrine/vitrine-brandkit.webp',
     coverAlt:
       'The Vitrine brand board: the half-light V mark, one glass arm and one Signal arm, Case and Frost palette, Signal field, type specimens, favicon and form specimen.',
     tags: ['Glass', 'Dither', 'Case', 'Forms'],
     tone: 'vitrine',
+  },
+  {
+    slug: 'meniscus',
+    number: '00',
+    name: 'Meniscus',
+    href: '/design-system/meniscus',
+    tagline: 'A still line at the edge of the glass.',
+    description:
+      'Case 00 — the baseline studio specimen for optical glass and hairline geometry. Built with Instrument Serif, Plus Jakarta Sans, and JetBrains Mono on a cool studio-paper ground with deep ink and cobalt.',
+    status: 'Shipped · 2026',
+    role: 'Baseline specimen · glass · hairline geometry',
+    material: 'Studio paper + optical glass + cobalt hairline',
+    cover: '/brand/meniscus/meniscus-brandkit.webp',
+    coverAlt:
+      'The Meniscus 6-panel brand board: the meniscus mark, studio paper and cobalt palette, type specimen, and six-mark cast.',
+    tags: ['Glass', 'Baseline', 'Specimen', 'Hairline'],
+    tone: 'meniscus',
   },
 ]

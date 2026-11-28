@@ -327,7 +327,7 @@ export const OUTPUT_CONTRACT: readonly { path: string; role: string }[] = [
   { path: 'public/brand/cove/icon.svg', role: 'App tile: mark on the abyss' },
   { path: 'public/brand/cove/favicon.ico', role: '16 / 32 / 48 multi-resolution favicon' },
   { path: 'public/brand/cove/cove-tokens.css', role: '112 token declarations' },
-  { path: 'public/brand/cove/cove-tokens.json', role: 'The same source, machine-readable' },
+  { path: 'public/brand/cove/tokens.json', role: 'The same source, machine-readable' },
   { path: 'public/brand/cove/hero.webp', role: 'Full-bleed hero photograph' },
   { path: 'public/brand/cove/footer.webp', role: 'Full-bleed footer photograph' },
 ]

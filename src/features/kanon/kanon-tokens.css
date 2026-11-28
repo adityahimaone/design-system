@@ -16,6 +16,16 @@
 :root {
   /* ── surfaces ─────────────────────────────────────────────────────────── */
   --kn-paper: var(--sr-bg-canvas);
+  --kn-chalk: var(--sr-chalk);
+  --kn-haze: var(--sr-haze);
+  --kn-sage: var(--sr-sage);
+  --kn-moss: var(--sr-moss);
+  --kn-clover: var(--sr-clover);
+  --kn-deep: var(--sr-deep);
+  --kn-ground: var(--sr-ground);
+  --kn-umber: var(--sr-umber);
+  --kn-marigold: var(--sr-marigold);
+  --kn-glow: var(--sr-glow);
   --kn-plate: var(--sr-bg-plate);
   --kn-band: var(--sr-bg-band);
   --kn-loud: var(--sr-bg-loud);

@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     url: '/design-system/riso',
     images: [
       {
-        url: '/brand/riso/riso-brandkit.png',
+        url: '/brand/riso/riso-brandkit.webp',
         width: 1500,
         height: 1125,
         alt: 'The Riso Co. brand board: the pinned sheet torn from the pin, the two drums, the outlined wordmark and the tear edge.',
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     title: 'Riso Co. — Case 04 | Design System',
     description:
       'Two drums, one sheet, one tear. A print system that does not use a single filter.',
-    images: ['/brand/riso/riso-brandkit.png'],
+    images: ['/brand/riso/riso-brandkit.webp'],
   },
 }
 

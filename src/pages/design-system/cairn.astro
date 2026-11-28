@@ -1,0 +1,51 @@
+---
+import Layout from '@/layouts/Layout.astro'
+import tokens from '@/features/cairn/tokens.json'
+import '@/features/cairn/cairn-tokens.css'
+
+const B = '/brand/cairn'
+const primitives = tokens.primitives || []
+const contrast = tokens.contrast || []
+const fails = contrast.filter((c: any) => !c.pass)
+const ns = tokens.meta?.namespace || '--ca-'
+const disp = tokens.type?.[0]?.family || 'Sora'
+const read = tokens.type?.[1]?.family || 'IBM Plex Sans'
+const mono = tokens.type?.[2]?.family || 'IBM Plex Mono'
+---
+<Layout title="Cairn — Design System" description={tokens.meta?.oneSentence || 'Cairn design system'} canonical="/design-system/cairn" image={`${B}/cairn-brandkit.webp`}>
+  <main style="max-width:1120px;margin:0 auto;padding:48px 24px;font-family:var(--ca-font-reading, sans-serif);">
+    <header style="padding-bottom:40px;border-bottom:1px solid rgba(0,0,0,0.12);">
+      <img src={`${B}/lockup.svg`} alt="Cairn" height="40" style="height:40px;width:auto;margin-bottom:24px;" />
+      <h1 style="font-family:var(--ca-font-display, serif);font-size:clamp(2.4rem,5vw,4rem);line-height:1;margin:0 0 12px;">Cairn</h1>
+      <p style="max-width:62ch;font-size:1.1rem;line-height:1.6;margin:0 0 20px;">{tokens.meta?.oneSentence}</p>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <a href={`${B}/cairn-figma.html`} style="font-weight:600;text-decoration:underline;">Figma HTML sheet ↗</a>
+        <a href={`${B}/DESIGN.md`} style="font-weight:600;text-decoration:underline;">DESIGN.md →</a>
+      </div>
+    </header>
+    <section id="mark" style="padding:40px 0;border-bottom:1px solid rgba(0,0,0,0.12);">
+      <h2>02 / The Mark &amp; 6-Mark Cast</h2>
+      <div style="display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin:20px 0;">
+        <img src={`${B}/mark.svg`} alt="Mark" width="64" height="64" />
+        <img src={`${B}/mark-compact.svg`} alt="Compact" width="16" height="16" />
+        <img src={`${B}/wordmark.svg`} alt="Wordmark" height="32" />
+      </div>
+    </section>
+    <section id="colour" style="padding:40px 0;border-bottom:1px solid rgba(0,0,0,0.12);">
+      <h2>03 / Colour &amp; Contrast ({primitives.length} primitives · {fails.length} published fails)</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:20px 0;">
+        {primitives.map((p: any) => (
+          <div style="border:1px solid rgba(0,0,0,0.12);border-radius:8px;overflow:hidden;">
+            <div style={`height:64px;background:${p.value};`}></div>
+            <div style="padding:8px;font-size:12px;"><b>{p.name}</b><br /><code>{p.value}</code></div>
+          </div>
+        ))}
+      </div>
+    </section>
+    <section id="type" style="padding:40px 0;">
+      <h2>05 / Type Stack</h2>
+      <p>Display: <b>{disp}</b> · Reading: <b>{read}</b> · Mono: <b>{mono}</b></p>
+      <p style="font-size:12px;opacity:0.7;">Namespace: <code>{ns}</code></p>
+    </section>
+  </main>
+</Layout>

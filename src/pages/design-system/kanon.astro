@@ -1,0 +1,236 @@
+---
+import Layout from '../../layouts/Layout.astro'
+import '../../features/kanon/kanon-tokens.css'
+
+const B = '/brand/kanon'
+const title = 'Kanon — Case 26 · Studio Identity & Index Shell'
+const description =
+  'Kanon is the studio index shell that holds all design-system cases, inheriting Serenica’s warm-paper and oxblood palette.'
+---
+
+<Layout title={title} description={description} canonical="/design-system/kanon" image={`${B}/kanon-brandkit.webp`}>
+  <main class="kn-page">
+    <header class="kn-bar">
+      <div class="kn-wrap kn-bar__in">
+        <a class="kn-bar__brand" href="/" aria-label="Kanon studio index">
+          <img src={`${B}/mark.svg`} width="24" height="24" alt="" />
+          <span class="kn-bar__name">Kanon</span>
+          <span class="kn-bar__case">Case 26</span>
+        </a>
+        <nav class="kn-bar__nav" aria-label="Kanon sections">
+          <a href="#mark">Mark</a>
+          <a href="#cast">Cast</a>
+          <a href="#board">Board</a>
+          <a href="/">All cases</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="kn-hero kn-wrap">
+      <p class="kn-meta">CASE 26 · STUDIO SHELL · INHERITS SERENICA</p>
+      <h1 class="kn-h1">Kanon</h1>
+      <p class="kn-lead">
+        The studio index — the shelf that holds every case. Inherits Serenica’s warm-paper ground and oxblood ink while
+        establishing its own mark, glyph, wordmark, and six-mark cast.
+      </p>
+      <div class="kn-links">
+        <a href={`${B}/kanon-brandkit.webp`}>Brand board (WebP)</a>
+        <a href={`${B}/kanon-figma.html`}>Figma HTML</a>
+        <a href={`${B}/tokens.json`}>tokens.json</a>
+        <a href={`${B}/DESIGN.md`}>DESIGN.md</a>
+      </div>
+    </section>
+
+    <section id="mark" class="kn-sec kn-wrap">
+      <h2>01 · Mark &amp; Lockups</h2>
+      <div class="kn-grid-3">
+        <figure class="kn-card">
+          <img src={`${B}/mark.svg`} width="96" height="96" alt="Kanon primary mark" />
+          <figcaption>mark.svg</figcaption>
+        </figure>
+        <figure class="kn-card">
+          <img src={`${B}/mark-compact.svg`} width="96" height="96" alt="Kanon compact mark" />
+          <figcaption>mark-compact.svg</figcaption>
+        </figure>
+        <figure class="kn-card">
+          <img src={`${B}/glyph.svg`} width="96" height="96" alt="Kanon glyph" />
+          <figcaption>glyph.svg</figcaption>
+        </figure>
+      </div>
+      <div class="kn-grid-2">
+        <figure class="kn-card kn-card--wide">
+          <img src={`${B}/lockup-horizontal.svg`} alt="Kanon horizontal lockup" />
+          <figcaption>lockup-horizontal.svg</figcaption>
+        </figure>
+        <figure class="kn-card kn-card--wide">
+          <img src={`${B}/lockup-stacked.svg`} alt="Kanon stacked lockup" />
+          <figcaption>lockup-stacked.svg</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="cast" class="kn-sec kn-wrap">
+      <h2>02 · Six-Mark Cast</h2>
+      <div class="kn-grid-6">
+        {[1, 2, 3, 4, 5, 6].map((n) => (
+          <figure class="kn-card">
+            <img src={`${B}/cast/cast-0${n}.svg`} width="56" height="56" alt={`Kanon cast mark ${n}`} />
+            <figcaption>{`cast-0${n}.svg`}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </section>
+
+    <section id="board" class="kn-sec kn-wrap">
+      <h2>03 · Brand Board (3000 × 2250)</h2>
+      <figure class="kn-board">
+        <img src={`${B}/kanon-brandkit.webp`} width="1500" height="1125" alt="Kanon 6-panel brand board" />
+      </figure>
+    </section>
+  </main>
+</Layout>
+
+<style>
+  .kn-page {
+    min-height: 100vh;
+    background: var(--sr-ground, #f6f3ee);
+    color: var(--sr-ink, #171614);
+    font-family: var(--sr-body, 'Plus Jakarta Sans', system-ui, sans-serif);
+    padding-bottom: 5rem;
+  }
+  .kn-wrap {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 clamp(1.25rem, 4vw, 3rem);
+  }
+  .kn-bar {
+    border-bottom: 1px solid color-mix(in srgb, currentColor 14%, transparent);
+    padding: 1rem 0;
+  }
+  .kn-bar__in {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+  .kn-bar__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    text-decoration: none;
+    color: inherit;
+    font-weight: 600;
+  }
+  .kn-bar__case {
+    font-family: var(--sr-mono, 'JetBrains Mono', monospace);
+    font-size: 0.75rem;
+    opacity: 0.65;
+  }
+  .kn-bar__nav {
+    display: flex;
+    gap: 1.25rem;
+    font-size: 0.875rem;
+  }
+  .kn-bar__nav a {
+    color: inherit;
+    text-decoration: none;
+    opacity: 0.8;
+  }
+  .kn-bar__nav a:hover {
+    opacity: 1;
+    text-decoration: underline;
+  }
+  .kn-hero {
+    padding-top: 4rem;
+    padding-bottom: 3rem;
+  }
+  .kn-meta {
+    font-family: var(--sr-mono, 'JetBrains Mono', monospace);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    opacity: 0.7;
+  }
+  .kn-h1 {
+    font-family: var(--sr-display, 'Cormorant Garamond', Georgia, serif);
+    font-size: clamp(2.75rem, 6vw, 4.5rem);
+    font-weight: 500;
+    line-height: 1.02;
+    margin: 0.5rem 0 1rem;
+  }
+  .kn-lead {
+    max-width: 62ch;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    opacity: 0.86;
+  }
+  .kn-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    font-family: var(--sr-mono, 'JetBrains Mono', monospace);
+    font-size: 0.8125rem;
+  }
+  .kn-links a {
+    color: inherit;
+    text-underline-offset: 3px;
+  }
+  .kn-sec {
+    padding-top: 3rem;
+    border-top: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+    margin-top: 2rem;
+  }
+  .kn-sec h2 {
+    font-family: var(--sr-mono, 'JetBrains Mono', monospace);
+    font-size: 0.8125rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 1.25rem;
+    opacity: 0.75;
+  }
+  .kn-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  .kn-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+  }
+  .kn-grid-6 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 0.75rem;
+  }
+  .kn-card {
+    margin: 0;
+    padding: 1.5rem;
+    border: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+  }
+  .kn-card--wide img {
+    max-width: 100%;
+    height: auto;
+  }
+  .kn-card figcaption {
+    font-family: var(--sr-mono, 'JetBrains Mono', monospace);
+    font-size: 0.75rem;
+    opacity: 0.65;
+  }
+  .kn-board {
+    margin: 0;
+  }
+  .kn-board img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+  }
+</style>

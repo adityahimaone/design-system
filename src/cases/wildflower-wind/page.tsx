@@ -454,7 +454,7 @@ export default function WildflowerWindPage() {
             <h4>Elsewhere</h4>
             <div className={styles.footerLinks}>
               <Link href="/design-system">← Case library</Link>
-              <a href="/brand/wildflower-wind/wildflower-wind-brandkit.png">The board ↗</a>
+              <a href="/brand/wildflower-wind/wildflower-wind-brandkit.webp">The board ↗</a>
             </div>
           </div>
         </footer>

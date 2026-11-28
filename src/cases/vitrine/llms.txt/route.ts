@@ -322,13 +322,13 @@ ${GAPS.map((gap) => `- ${gap}`).join('\n')}
 | Brand brief | \`design/brand/vitrine/brief.md\` |
 | Story | \`design/brand/vitrine/story.md\` |
 | Bake-off | \`design/brand/vitrine/explorations/marks-v2.5.html\` |
-| Brand board | \`design/brand/vitrine/vitrine-brandkit.png\` |
+| Brand board | \`design/brand/vitrine/vitrine-brandkit.webp\` |
 | Board source | \`design/brand/vitrine/brandkit.html\` |
 | Guide | \`design/brand/vitrine/README.md\` |
 | Audit | \`docs/vitrine-design-system-audit.md\` |
 | Logo SVGs | \`public/brand/vitrine/\` |
 | Favicon | \`public/brand/vitrine/favicon.ico\` |
-| Tokens download | \`public/brand/vitrine/vitrine-tokens.json\` |
+| Tokens download | \`public/brand/vitrine/tokens.json\` |
 
 ## 12. Verification
 
@@ -349,7 +349,7 @@ ${GAPS.map((gap) => `- ${gap}`).join('\n')}
 ---
 
 Source: https://adityahimaone.space/design-system/vitrine
-Brand board: https://adityahimaone.space/brand/vitrine/vitrine-brandkit.png
+Brand board: https://adityahimaone.space/brand/vitrine/vitrine-brandkit.webp
 Engine: https://dithercn.dev
 `
 

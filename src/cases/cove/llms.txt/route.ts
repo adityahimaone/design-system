@@ -172,7 +172,7 @@ One source, two exports. \`features/cove/tokens.json\` generates
 \`features/cove/cove-tokens.css\` and the two files in \`public/brand/cove/\`.
 
 - CSS: https://adityahimaone.space/brand/cove/cove-tokens.css
-- JSON: https://adityahimaone.space/brand/cove/cove-tokens.json
+- JSON: https://adityahimaone.space/brand/cove/tokens.json
 
 ## 12. Audit
 

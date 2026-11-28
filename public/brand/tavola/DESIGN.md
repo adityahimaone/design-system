@@ -26,3 +26,31 @@ The mark synthesizes a communal round table intersecting an afternoon sun arc wi
 - **Display:** Fraunces (warm, optical-sized humanist serif)
 - **UI Sans:** Plus Jakarta Sans (crisp, modern legible neutral)
 - **Mono:** JetBrains Mono (cellar ledger & table coordinates)
+
+## Honest Contrast Ledger
+
+12 pairs computed from hex (4 published FAIL pair(s) < 4.5:1):
+
+| Pair | Ratio | Verdict | Permitted Job |
+|---|---:|---|---|
+| #221A15 on #FAF6EE (`#221A15` on `#FAF6EE`) | 15.88:1 | PASS | Text at any size |
+| #221A15 on #F2ECE0 (`#221A15` on `#F2ECE0`) | 14.55:1 | PASS | Text at any size |
+| #6E5D52 on #FAF6EE (`#6E5D52` on `#FAF6EE`) | 5.81:1 | PASS | Text at any size |
+| #D85A38 on #FAF6EE (`#D85A38` on `#FAF6EE`) | 3.58:1 | FAIL | Wash / fill / graphic only — never body type |
+| #2A62B6 on #FAF6EE (`#2A62B6` on `#FAF6EE`) | 5.53:1 | PASS | Text at any size |
+| #587545 on #FAF6EE (`#587545` on `#FAF6EE`) | 4.82:1 | PASS | Text at any size |
+| #F5F1E8 on #161311 (`#F5F1E8` on `#161311`) | 16.41:1 | PASS | Text at any size |
+| #B3A898 on #161311 (`#B3A898` on `#161311`) | 7.90:1 | PASS | Text at any size |
+| #D85A38 on #161311 (`#D85A38` on `#161311`) | 4.79:1 | PASS | Text at any size |
+| #2A62B6 on #161311 (`#2A62B6` on `#161311`) | 3.10:1 | FAIL | Wash / fill / graphic only — never body type |
+| #D85A38 on #221A15 (`#D85A38` on `#221A15`) | 4.43:1 | FAIL | Wash / fill / graphic only — never body type |
+| #E6A817 on #FAF6EE (`#E6A817` on `#FAF6EE`) | 1.95:1 | FAIL | Wash / fill / graphic only — never body type |
+
+## CVD Safety Gate
+
+Deuteranopia, Protanopia, and Tritanopia simulated in OKLab across 2 pair(s) (threshold: ΔE_OK ≥ 0.045). Minimum ΔE_OK = **0.361** — **PASS**.
+
+| Pair | Deuteranopia ΔE_OK | Protanopia ΔE_OK | Tritanopia ΔE_OK | Min ΔE_OK | Status |
+|---|---:|---:|---:|---:|---|
+| Accent vs Ink | 0.407 | 0.392 | 0.417 | 0.392 | PASS |
+| Accent vs Ground | 0.361 | 0.377 | 0.375 | 0.361 | PASS |

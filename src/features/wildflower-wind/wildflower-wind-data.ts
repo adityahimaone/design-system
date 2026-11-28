@@ -15,7 +15,7 @@ export const META = {
   intro:
     'A seed house sells a future it cannot photograph. So the identity does not show the flower. It shows the flower through glass: four petals still holding, one already gone, and the crossing where they overlap gone dark.',
   backdrop: '/brand/wildflower-wind/photos/field-main.webp',
-  board: '/brand/wildflower-wind/wildflower-wind-brandkit.png',
+  board: '/brand/wildflower-wind/wildflower-wind-brandkit.webp',
   boardAlt:
     'The Wildflower Wind board: five translucent petals with one taken, the wordmark in Instrument Serif, nine swatches and two plates of the same meadow.',
   specimen: '/brand/wildflower-wind/specimen.html',

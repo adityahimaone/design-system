@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Cairn stepped bands field">
+  <rect width="1600" height="1000" fill="#0C1718"/>
+  <g transform="rotate(-22 800 500)">
+    <rect x="-300" y="-300" width="317" height="1600" fill="#dae3e3"/>
+    <rect x="14" y="-300" width="317" height="1600" fill="#c7eaea"/>
+    <rect x="329" y="-300" width="317" height="1600" fill="#a5e0df"/>
+    <rect x="643" y="-300" width="317" height="1600" fill="#42C4C1"/>
+    <rect x="957" y="-300" width="317" height="1600" fill="#379c9a"/>
+    <rect x="1271" y="-300" width="317" height="1600" fill="#1F3437"/>
+    <rect x="1586" y="-300" width="317" height="1600" fill="#0C1718"/>
+  </g>
+</svg>

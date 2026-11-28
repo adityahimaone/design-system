@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     url: '/design-system/huginn',
     images: [
       {
-        url: '/brand/huginn/huginn-brandkit.png',
+        url: '/brand/huginn/huginn-brandkit.webp',
         width: 1500,
         height: 1125,
         alt: 'The Huginn brand board: the cell mark with one cell leaving the grid, the cell-drawn wordmark, the vermilion field and the ordered dither.',
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     title: 'Huginn — Case 03 | Design System',
     description:
       'One cell draws the painting, the name and the mark. The sixth one leaves.',
-    images: ['/brand/huginn/huginn-brandkit.png'],
+    images: ['/brand/huginn/huginn-brandkit.webp'],
   },
 }
 

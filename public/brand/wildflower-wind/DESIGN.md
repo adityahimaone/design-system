@@ -109,3 +109,33 @@ Role aliases added for tooling: `primary` = ink, `neutral` = plate, `tertiary` =
 - **mono:** IBM Plex Mono.
 - **figure:** Instrument Sans.
 
+## Honest Contrast Ledger
+
+15 pairs computed from hex (2 published FAIL pair(s) < 4.5:1):
+
+| Pair | Ratio | Verdict | Permitted Job |
+|---|---:|---|---|
+| ink on the pane — body and display (`#2A1E33` on `#FBF9FF`) | 15.09:1 | PASS | text |
+| ink on haze — body and display (`#2A1E33` on `#E7E3EE`) | 12.48:1 | PASS | text |
+| muted on the pane — metadata (`#6B5E77` on `#FBF9FF`) | 5.75:1 | PASS | text |
+| muted on haze — metadata (`#6B5E77` on `#E7E3EE`) | 4.76:1 | PASS | text |
+| signal on the pane — accent text (`#8F2A90` on `#FBF9FF`) | 6.93:1 | PASS | text |
+| signal on haze — accent text (`#8F2A90` on `#E7E3EE`) | 5.73:1 | PASS | text |
+| glass on signal — button label (`#FBF9FF` on `#8F2A90`) | 6.93:1 | PASS | text |
+| ink on petal — text on the tinted pane (`#2A1E33` on `#F4D9E8`) | 11.97:1 | PASS | text |
+| haze on ink — type on the night field (`#E7E3EE` on `#2A1E33`) | 12.48:1 | PASS | text |
+| leaf on haze — second tint, text-safe (`#4E6B52` on `#E7E3EE`) | 4.68:1 | PASS | text |
+| gold on haze — graphic only (`#C8913F` on `#E7E3EE`) | 2.19:1 | FAIL | graphic |
+| sky on haze — surface only (`#9EC3E0` on `#E7E3EE`) | 1.47:1 | FAIL | surface |
+| ink on haze — dark scope body (`#F3ECF6` on `#141019`) | 16.23:1 | PASS | text |
+| muted on the pane — dark scope metadata (`#B0A3BD` on `#241C2E`) | 6.89:1 | PASS | text |
+| signal on haze — dark scope accent (`#D98AD8` on `#141019`) | 7.67:1 | PASS | text |
+
+## CVD Safety Gate
+
+Deuteranopia, Protanopia, and Tritanopia simulated in OKLab across 2 pair(s) (threshold: ΔE_OK ≥ 0.045). Minimum ΔE_OK = **0.215** — **PASS**.
+
+| Pair | Deuteranopia ΔE_OK | Protanopia ΔE_OK | Tritanopia ΔE_OK | Min ΔE_OK | Status |
+|---|---:|---:|---:|---:|---|
+| Accent vs Ink | 0.230 | 0.215 | 0.253 | 0.215 | PASS |
+| Accent vs Ground | 0.450 | 0.467 | 0.465 | 0.450 | PASS |

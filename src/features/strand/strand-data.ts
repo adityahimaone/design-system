@@ -444,6 +444,6 @@ export const OUTPUT_CONTRACT = [
   { path: 'public/brand/strand/icon.svg', role: 'App tile: mark on dune ground' },
   { path: 'public/brand/strand/favicon.ico', role: '16 / 32 / 48 multi-resolution favicon' },
   { path: 'public/brand/strand/strand-tokens.css', role: '127 token declarations' },
-  { path: 'public/brand/strand/strand-tokens.json', role: 'The same source, machine-readable' },
+  { path: 'public/brand/strand/tokens.json', role: 'The same source, machine-readable' },
   { path: 'public/brand/strand/dune-quiet-divider.webp', role: 'Full-bleed footer photograph' },
 ]

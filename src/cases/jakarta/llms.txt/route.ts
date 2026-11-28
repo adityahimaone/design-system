@@ -210,7 +210,7 @@ ${SHIP_CONDITIONS.map((item) => `${item.n} **${item.title}** — ${item.body}`).
 ## 13. Files
 
 - \`/brand/jakarta/mark.svg\`, \`mark-compact.svg\`, \`glyph.svg\`, \`wordmark.svg\`, \`lockup.svg\`
-- \`/brand/jakarta/jakarta-brandkit.png\` — the brand board, 1500 × 1125
+- \`/brand/jakarta/jakarta-brandkit.webp\` — the brand board, 1500 × 1125
 - \`/brand/jakarta/jaklingko-card.png\` — the ID-1 card, 1000 × 630, captured from the component
 - \`/brand/jakarta/photos/\` — five plates, WebP
 - \`/design-system/jakarta\` — the specimen page

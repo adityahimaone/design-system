@@ -1,0 +1,377 @@
+{
+  "name": "Setout",
+  "slug": "setout",
+  "namespace": "--so-",
+  "case": "24",
+  "polarity": "light",
+  "collection": "press",
+  "fonts": {
+    "display": "Space Grotesk",
+    "reading": "Archivo",
+    "mono": "IBM Plex Mono"
+  },
+  "primitives": [
+    {
+      "name": "blueprint",
+      "value": "#071E46",
+      "role": "Deep blueprint blue — the day ground, sampled from the blue hard hat"
+    },
+    {
+      "name": "plate",
+      "value": "#0D2C5C",
+      "role": "One step lighter — the drawing plate and footer field"
+    },
+    {
+      "name": "chalk",
+      "value": "#F4F7FF",
+      "role": "Paper white — type and dimension ticks"
+    },
+    {
+      "name": "grid",
+      "value": "#FFFFFF",
+      "role": "The 24px grid ink, used only as a rule or graphic"
+    },
+    {
+      "name": "signal",
+      "value": "#2D6BFF",
+      "role": "Blue hard hat — dimension ticks only, never body text"
+    },
+    {
+      "name": "hivis",
+      "value": "#FF6B1A",
+      "role": "Hi-vis orange — the one accent, on the primary action"
+    },
+    {
+      "name": "lime",
+      "value": "#C8F000",
+      "role": "Hi-vis lime from the vest — pass pairs only"
+    },
+    {
+      "name": "concrete",
+      "value": "#8C949E",
+      "role": "Cool concrete grey — captions and rules"
+    },
+    {
+      "name": "graphite",
+      "value": "#121826",
+      "role": "Near-black steel — reverse type ground"
+    },
+    {
+      "name": "kraft",
+      "value": "#C8A46A",
+      "role": "Kraft tape and timber — pass pairs only"
+    },
+    {
+      "name": "steel",
+      "value": "#6E7C8C",
+      "role": "Scaffold steel — graphic rules only"
+    },
+    {
+      "name": "ink",
+      "value": "#06152F",
+      "role": "Ink on the hi-vis button — never pure black"
+    }
+  ],
+  "synthesis": {
+    "essence": "The drawing becomes a line on the ground.",
+    "oneSentence": "Setout turns a construction drawing into measured points, grids and levels on a live site, so the building starts from a datum everyone can check rather than from a render nobody can.",
+    "surface": "paper & ink",
+    "material": "paper & ink",
+    "edge": "1px hairline",
+    "track": "CONSTRUCTED"
+  },
+  "mark": {
+    "geometry": "custom-shipped-svg",
+    "wordmark": "SETOUT"
+  },
+  "overrides": {
+    "reason": "Retrofitted v7.0 case (setout) — preserves exact shipped marks, CSS scopes, token schema, and editorial DESIGN.md without redesign.",
+    "deviations": [
+      "hand-tuned brand SVGs & wordmarks preserved from shipped case",
+      "6-mark companion cast SVGs preserved",
+      "shipped DESIGN.md narrative & contrast/CVD tables preserved",
+      "legacy token schema & multi-layer CSS preserved without redesign",
+      "canonical tokens.json lives in src/features/<slug>/ only (no public copy)"
+    ],
+    "skipGeneratedFields": true,
+    "skipBrandkitHtml": false,
+    "publicTokensCopy": false,
+    "tokensJson": {
+      "meta": {
+        "slug": "setout",
+        "name": "Setout",
+        "version": "V1.0",
+        "track": "CONSTRUCTED",
+        "primaryAccent": "hivis",
+        "essence": "The drawing becomes a line on the ground.",
+        "promise": "Setout turns a construction drawing into measured points, grids and levels on a live site, so the building starts from a datum everyone can check rather than from a render nobody can.",
+        "case": "24",
+        "surfaceContract": "#4 Blueprint grid",
+        "rail": "A · 176px per-section rail",
+        "hero": "E · full-screen photo · relation on · recipe R8",
+        "footer": "F2 · split · top scrim · 38/62 columns",
+        "polarity": "light",
+        "styleReason": "Q1 was an explicit named pick of #4 Blueprint grid. The photographs agree: one holds a printed plan, one is a lattice of steel scaffolding, and one carries a blue hard hat. Glass, paper and mesh would contradict the site.",
+        "fonts": {
+          "display": "Space Grotesk",
+          "reading": "Archivo",
+          "mono": "IBM Plex Mono"
+        },
+        "assets": [
+          "hero-roof-setout.jpg",
+          "plate-blueprint.jpg",
+          "plate-scaffold.jpg"
+        ],
+        "namespace": "--so-",
+        "legacy": true
+      },
+      "primitives": [
+        {
+          "name": "blueprint",
+          "value": "#071E46",
+          "oklch": "oklch(0.245 0.081 260.5)",
+          "role": "Deep blueprint blue — the day ground, sampled from the blue hard hat"
+        },
+        {
+          "name": "plate",
+          "value": "#0D2C5C",
+          "oklch": "oklch(0.301 0.094 259.2)",
+          "role": "One step lighter — the drawing plate and footer field"
+        },
+        {
+          "name": "chalk",
+          "value": "#F4F7FF",
+          "oklch": "oklch(0.976 0.011 269.6)",
+          "role": "Paper white — type and dimension ticks"
+        },
+        {
+          "name": "grid",
+          "value": "#FFFFFF",
+          "oklch": "oklch(1.000 0.000 89.9)",
+          "role": "The 24px grid ink, used only as a rule or graphic"
+        },
+        {
+          "name": "signal",
+          "value": "#2D6BFF",
+          "oklch": "oklch(0.580 0.229 263.6)",
+          "role": "Blue hard hat — dimension ticks only, never body text"
+        },
+        {
+          "name": "hivis",
+          "value": "#FF6B1A",
+          "oklch": "oklch(0.703 0.198 43.4)",
+          "role": "Hi-vis orange — the one accent, on the primary action"
+        },
+        {
+          "name": "lime",
+          "value": "#C8F000",
+          "oklch": "oklch(0.894 0.215 121.1)",
+          "role": "Hi-vis lime from the vest — pass pairs only"
+        },
+        {
+          "name": "concrete",
+          "value": "#8C949E",
+          "oklch": "oklch(0.663 0.017 254.0)",
+          "role": "Cool concrete grey — captions and rules"
+        },
+        {
+          "name": "graphite",
+          "value": "#121826",
+          "oklch": "oklch(0.210 0.029 266.1)",
+          "role": "Near-black steel — reverse type ground"
+        },
+        {
+          "name": "kraft",
+          "value": "#C8A46A",
+          "oklch": "oklch(0.738 0.087 78.7)",
+          "role": "Kraft tape and timber — pass pairs only"
+        },
+        {
+          "name": "steel",
+          "value": "#6E7C8C",
+          "oklch": "oklch(0.580 0.030 251.8)",
+          "role": "Scaffold steel — graphic rules only"
+        },
+        {
+          "name": "ink",
+          "value": "#06152F",
+          "oklch": "oklch(0.200 0.056 260.0)",
+          "role": "Ink on the hi-vis button — never pure black"
+        }
+      ],
+      "contrast": [
+        {
+          "a": "chalk",
+          "b": "blueprint",
+          "note": "Body and headings on the blueprint ground",
+          "kind": "text",
+          "ratio": 15.27,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "chalk",
+          "b": "plate",
+          "note": "Type on the lighter drawing plate",
+          "kind": "text",
+          "ratio": 12.79,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "concrete",
+          "b": "blueprint",
+          "note": "Captions, notes and figure labels",
+          "kind": "text",
+          "ratio": 5.33,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "hivis",
+          "b": "blueprint",
+          "note": "The hi-vis accent as a measured link",
+          "kind": "text",
+          "ratio": 5.74,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "ink",
+          "b": "hivis",
+          "note": "Button ink on the hi-vis action",
+          "kind": "text",
+          "ratio": 6.38,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "lime",
+          "b": "blueprint",
+          "note": "Hi-vis lime on the blueprint ground",
+          "kind": "text",
+          "ratio": 12.41,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "kraft",
+          "b": "blueprint",
+          "note": "Kraft tape as a measured label",
+          "kind": "text",
+          "ratio": 6.99,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "chalk",
+          "b": "graphite",
+          "note": "Reverse type on near-black steel",
+          "kind": "text",
+          "ratio": 16.54,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "chalk",
+          "b": "hivis",
+          "note": "Chalk on the hi-vis orange — a failing pair",
+          "kind": "text",
+          "ratio": 2.66,
+          "pass": false,
+          "job": "Wash / fill / graphic only — never type"
+        },
+        {
+          "a": "signal",
+          "b": "blueprint",
+          "note": "Blue hard hat on the blueprint ground — a failing pair",
+          "kind": "text",
+          "ratio": 3.63,
+          "pass": false,
+          "job": "Grid / dimension tick only — never body text"
+        },
+        {
+          "a": "steel",
+          "b": "blueprint",
+          "note": "Scaffold steel as a 1px rule",
+          "kind": "graphic",
+          "ratio": 3.84,
+          "pass": true,
+          "job": "Rules, fills, graphic marks"
+        },
+        {
+          "a": "grid",
+          "b": "blueprint",
+          "note": "The 24px grid itself",
+          "kind": "graphic",
+          "ratio": 16.37,
+          "pass": true,
+          "job": "Rules, fills, graphic marks"
+        },
+        {
+          "a": "plate",
+          "b": "blueprint",
+          "note": "A plate lifted off the ground — a failing pair",
+          "kind": "graphic",
+          "ratio": 1.19,
+          "pass": false,
+          "job": "Plate separation only — never type; rules carry it"
+        }
+      ],
+      "semantic": {
+        "scope": "single",
+        "surfacePage": "blueprint",
+        "surfacePlate": "plate",
+        "surfaceInvert": "chalk",
+        "textPrimary": "chalk",
+        "textSecondary": "concrete",
+        "textInvert": "ink",
+        "signal": "hivis",
+        "lineStrong": "grid",
+        "lineSubtle": "steel",
+        "grid": "grid"
+      },
+      "type": [
+        {
+          "name": "font-display",
+          "value": "'Space Grotesk', sans-serif",
+          "family": "Space Grotesk"
+        },
+        {
+          "name": "font-reading",
+          "value": "'Archivo', sans-serif",
+          "family": "Archivo"
+        },
+        {
+          "name": "font-mono",
+          "value": "'IBM Plex Mono', monospace",
+          "family": "IBM Plex Mono"
+        }
+      ]
+    },
+    "tokensCss": "/* Setout — case 24. Surface: #4 Blueprint grid.\n   Layer 1 primitives never flip. Layer 2 is one daylight scope: the deep blue\n   is the drawing paper, not a night mode. Layer 3 knows the controls. */\n.so-scope {\n  --so-blueprint: #071E46; /* oklch(0.245 0.081 260.5) */\n  --so-plate: #0D2C5C; /* oklch(0.301 0.094 259.2) */\n  --so-chalk: #F4F7FF; /* oklch(0.976 0.011 269.6) */\n  --so-grid: #FFFFFF; /* oklch(1.000 0.000 89.9) */\n  --so-signal: #2D6BFF; /* oklch(0.580 0.229 263.6) */\n  --so-hivis: #FF6B1A; /* oklch(0.703 0.198 43.4) */\n  --so-lime: #C8F000; /* oklch(0.894 0.215 121.1) */\n  --so-concrete: #8C949E; /* oklch(0.663 0.017 254.0) */\n  --so-graphite: #121826; /* oklch(0.210 0.029 266.1) */\n  --so-kraft: #C8A46A; /* oklch(0.738 0.087 78.7) */\n  --so-steel: #6E7C8C; /* oklch(0.580 0.030 251.8) */\n  --so-ink: #06152F; /* oklch(0.200 0.056 260.0) */\n\n  /* 2 · semantic scope — one scope, no night block, no toggle */\n  --so-surface-page: var(--so-blueprint);\n  --so-surface-plate: var(--so-plate);\n  --so-surface-invert: var(--so-chalk);\n  --so-text-primary: var(--so-chalk);\n  --so-text-secondary: color-mix(in srgb, var(--so-chalk) 72%, var(--so-blueprint));\n  --so-text-invert: var(--so-ink);\n  --so-signal: var(--so-hivis);\n  --so-grid-ink: color-mix(in srgb, var(--so-grid) 10%, transparent);\n  --so-line-strong: color-mix(in srgb, var(--so-grid) 22%, transparent);\n  --so-line-subtle: color-mix(in srgb, var(--so-grid) 12%, transparent);\n\n  /* 3 · component tokens — the only layer that knows a recipe */\n  --so-btn-bg: var(--so-hivis);\n  --so-btn-text: var(--so-ink);\n  --so-btn-bg-hover: var(--so-lime);\n  --so-field-bg: var(--so-plate);\n  --so-field-border: var(--so-line-strong);\n  --so-row-active: color-mix(in srgb, var(--so-hivis) 14%, transparent);\n\n  /* type */\n  --so-font-display: 'Space Grotesk', system-ui, sans-serif;\n  --so-font-reading: 'Archivo', system-ui, sans-serif;\n  --so-font-mono: 'IBM Plex Mono', ui-monospace, monospace;\n\n  /* physics */\n  --so-radius: 0px;\n  --so-hair: 1px;\n  --so-grid-size: 24px;\n  --so-dur: 160ms;\n  --so-ease: linear;\n  --so-wrap: 1280px;\n  --so-gutter: clamp(20px, 4vw, 56px);\n}\n",
+    "designMd": "# Setout — Case 24 · test build\n\n**3-Axis Synthesis:** Surface: Blueprint grid · Style: `#4 Blueprint grid` · Rail: A (176px per-section) · Hero: the drawing sheet (grid 24, major 120) · Footer: F2 · Physics: 0px radius, 1px rules, 24px grid, 160ms linear.\n\n**Essence.** The drawing becomes a line on the ground.\n\n**Promise.** Setout turns a construction drawing into measured points, grids and levels on a live site, so the building starts from a datum everyone can check rather than from a render nobody can.\n\n## The nine slots\n\n- `ground` `#071E46` deep blueprint blue\n- `plate` `#0D2C5C` one step lighter, derived from the ground\n- `text` `#F4F7FF` paper white\n- `text2` chalk at 72% on the blue ground\n- `rule` 1px white at 22%\n- `radius` 0px, one value everywhere\n- `texture` a 24px white SVG grid, never a CSS gradient\n- `type` Space Grotesk display / Archivo reading / IBM Plex Mono figures\n- `motion` 160ms linear, one physical response\n\n## Scope\n\nQ5 was **Light only / one scope**. A blueprint is a daylight document; a dark one is a different product. The deep blue is the paper. There is no theme toggle, no night token block, no second token sheet and no second set of audit rows.\n\n## Hero and footer\n\nHero E, relation `on`, recipe R8: plate 01 (`plate-scaffold.jpg`) bleeds to the viewport edge at `object-position 68% 56%`, one 90° blueprint scrim runs .97 → .06 left to right with a short bottom fall for the stamp rule, and the page's own 24px / 120px grid is printed over the photograph at 70% opacity. Type sits on the scrim at 78% measure; no panel, no card, no eyebrow.\n\nSection 01 closes with plate 02 (`hero-roof-setout.jpg`) in `.so-plate`, a `clamp(240px, 34vw, 420px)` band at `object-position 50% 30%` under a 1px rule, captioned in mono. The photographs are matched to their clauses: the lattice is the grid made physical, the nailing is the check.\n\nFooter F2: the blueprint photograph sits on the left in a 38/62 split, the statement on the right, with a top scrim and a 26px reverse lockup at the upper-right of the plate. Cases 21 and 22 used bottom/left lockups and bottom scrims; this variation does not repeat them. The footer image is never the hero image.\n\n## Mark and cast\n\nTwo offset blocks on a 64-unit grid: a 22×26 mass at x8/y10 and a 22×28 mass at x36/y28, with a 6-unit channel between them. Fill only. The 16px compact and glyph are separate, heavier drawings.\n\nCast nouns: `datum`, `grid`, `level`, `formwork`, `pin`, `survey`. All share the same cut weight and sit inside Section 02, not at the end of the page.\n\n## Honest contrast ledger\n\n13 pairs computed from the same hex the CSS loads. 3 fail and are published rather than corrected:\n\n- `chalk` on `hivis` = 2.66:1 — Wash / fill / graphic only — never type\n- `signal` on `blueprint` = 3.63:1 — Grid / dimension tick only — never body text\n- `plate` on `blueprint` = 1.19:1 — Plate separation only — never type; rules carry it\n\nThe hi-vis orange is the one accent and appears on the primary action only. `chalk on hivis` cannot carry type, so the button uses `ink on hivis` at 6.38:1.\n\n## Assets\n\n- `hero-roof-setout.jpg` — worker kneeling on a green roof deck, blue hard hat, hammer and nail — now the section 01 field band, not the hero\n\nThe top bar carries `lockup-reverse.svg` at 32px tall (mark 28, letters 16.8): the bar uses the drawn lockup, never a mark beside typeset text.\n- `plate-blueprint.jpg` — worker holding a printed plan against pink insulation\n- `plate-scaffold.jpg` — worker under a lattice of steel scaffolding\n\nThe page is a standalone static route at `/design-system/setout`. Because \"List it on the site\" was not selected, `cases.ts`, `collections.ts`, the landing shelf and the thumbnails are untouched. Because \"Export spec files\" was not selected, no separate export bundle is produced; the core `DESIGN.md`, `tokens.json` and `setout-tokens.css` above are the feature files the page needs.\n\n## CVD Safety Gate\n\nDeuteranopia, Protanopia, and Tritanopia simulated in OKLab across 2 pair(s) (threshold: ΔE_OK ≥ 0.045). Minimum ΔE_OK = **0.484** — **PASS**.\n\n| Pair | Deuteranopia ΔE_OK | Protanopia ΔE_OK | Tritanopia ΔE_OK | Min ΔE_OK | Status |\n|---|---:|---:|---:|---:|---|\n| Accent vs Ink | 0.538 | 0.521 | 0.526 | 0.521 | PASS |\n| Accent vs Ground | 0.506 | 0.489 | 0.484 | 0.484 | PASS |\n",
+    "svgs": {
+      "glyph.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Setout glyph\">\n<g fill=\"#06152F\"><path d=\"M2 4H26V36H2Z M34 28H62V62H34Z\"/></g>\n</svg>\n",
+      "icon.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Setout app icon\">\n<rect width=\"64\" height=\"64\" fill=\"#071E46\"/><g fill=\"#F4F7FF\"><path d=\"M8 10H30V36H8Z M36 28H58V56H36Z\"/></g>\n</svg>\n",
+      "lockup-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 64\" width=\"220\" height=\"64\" role=\"img\" aria-label=\"Setout lockup\">\n<g transform=\"translate(0 4) scale(0.875)\" fill=\"#F4F7FF\"><path d=\"M8 10H30V36H8Z M36 28H58V56H36Z\"/></g><g transform=\"translate(70 15.2) scale(0.24)\"><g fill=\"#F4F7FF\"><path d=\"M20 14h14v14h-14z M36 14h14v14h-14z M52 14h14v14h-14z M68 14h14v14h-14z M84 14h14v14h-14z M20 30h14v14h-14z M20 46h14v14h-14z M20 62h14v14h-14z M36 62h14v14h-14z M52 62h14v14h-14z M68 62h14v14h-14z M84 62h14v14h-14z M84 78h14v14h-14z M84 94h14v14h-14z M20 110h14v14h-14z M36 110h14v14h-14z M52 110h14v14h-14z M68 110h14v14h-14z M84 110h14v14h-14z M112 14h14v14h-14z M128 14h14v14h-14z M144 14h14v14h-14z M160 14h14v14h-14z M176 14h14v14h-14z M112 30h14v14h-14z M112 46h14v14h-14z M112 62h14v14h-14z M128 62h14v14h-14z M144 62h14v14h-14z M160 62h14v14h-14z M112 78h14v14h-14z M112 94h14v14h-14z M112 110h14v14h-14z M128 110h14v14h-14z M144 110h14v14h-14z M160 110h14v14h-14z M176 110h14v14h-14z M204 14h14v14h-14z M220 14h14v14h-14z M236 14h14v14h-14z M252 14h14v14h-14z M268 14h14v14h-14z M236 30h14v14h-14z M236 46h14v14h-14z M236 62h14v14h-14z M236 78h14v14h-14z M236 94h14v14h-14z M236 110h14v14h-14z M296 14h14v14h-14z M312 14h14v14h-14z M328 14h14v14h-14z M344 14h14v14h-14z M360 14h14v14h-14z M296 30h14v14h-14z M360 30h14v14h-14z M296 46h14v14h-14z M360 46h14v14h-14z M296 62h14v14h-14z M360 62h14v14h-14z M296 78h14v14h-14z M360 78h14v14h-14z M296 94h14v14h-14z M360 94h14v14h-14z M296 110h14v14h-14z M312 110h14v14h-14z M328 110h14v14h-14z M344 110h14v14h-14z M360 110h14v14h-14z M388 14h14v14h-14z M452 14h14v14h-14z M388 30h14v14h-14z M452 30h14v14h-14z M388 46h14v14h-14z M452 46h14v14h-14z M388 62h14v14h-14z M452 62h14v14h-14z M388 78h14v14h-14z M452 78h14v14h-14z M388 94h14v14h-14z M452 94h14v14h-14z M388 110h14v14h-14z M404 110h14v14h-14z M420 110h14v14h-14z M436 110h14v14h-14z M452 110h14v14h-14z M480 14h14v14h-14z M496 14h14v14h-14z M512 14h14v14h-14z M528 14h14v14h-14z M544 14h14v14h-14z M512 30h14v14h-14z M512 46h14v14h-14z M512 62h14v14h-14z M512 78h14v14h-14z M512 94h14v14h-14z M512 110h14v14h-14z\"/></g></g>\n</svg>\n",
+      "lockup-stacked.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 150\" width=\"240\" height=\"150\" role=\"img\" aria-label=\"Setout lockup, stacked\">\n<g transform=\"translate(92 4) scale(0.875)\" fill=\"#06152F\"><path d=\"M8 10H30V36H8Z M36 28H58V56H36Z\"/></g><g transform=\"translate(21.74 82) scale(0.34)\"><g fill=\"#06152F\"><path d=\"M20 14h14v14h-14z M36 14h14v14h-14z M52 14h14v14h-14z M68 14h14v14h-14z M84 14h14v14h-14z M20 30h14v14h-14z M20 46h14v14h-14z M20 62h14v14h-14z M36 62h14v14h-14z M52 62h14v14h-14z M68 62h14v14h-14z M84 62h14v14h-14z M84 78h14v14h-14z M84 94h14v14h-14z M20 110h14v14h-14z M36 110h14v14h-14z M52 110h14v14h-14z M68 110h14v14h-14z M84 110h14v14h-14z M112 14h14v14h-14z M128 14h14v14h-14z M144 14h14v14h-14z M160 14h14v14h-14z M176 14h14v14h-14z M112 30h14v14h-14z M112 46h14v14h-14z M112 62h14v14h-14z M128 62h14v14h-14z M144 62h14v14h-14z M160 62h14v14h-14z M112 78h14v14h-14z M112 94h14v14h-14z M112 110h14v14h-14z M128 110h14v14h-14z M144 110h14v14h-14z M160 110h14v14h-14z M176 110h14v14h-14z M204 14h14v14h-14z M220 14h14v14h-14z M236 14h14v14h-14z M252 14h14v14h-14z M268 14h14v14h-14z M236 30h14v14h-14z M236 46h14v14h-14z M236 62h14v14h-14z M236 78h14v14h-14z M236 94h14v14h-14z M236 110h14v14h-14z M296 14h14v14h-14z M312 14h14v14h-14z M328 14h14v14h-14z M344 14h14v14h-14z M360 14h14v14h-14z M296 30h14v14h-14z M360 30h14v14h-14z M296 46h14v14h-14z M360 46h14v14h-14z M296 62h14v14h-14z M360 62h14v14h-14z M296 78h14v14h-14z M360 78h14v14h-14z M296 94h14v14h-14z M360 94h14v14h-14z M296 110h14v14h-14z M312 110h14v14h-14z M328 110h14v14h-14z M344 110h14v14h-14z M360 110h14v14h-14z M388 14h14v14h-14z M452 14h14v14h-14z M388 30h14v14h-14z M452 30h14v14h-14z M388 46h14v14h-14z M452 46h14v14h-14z M388 62h14v14h-14z M452 62h14v14h-14z M388 78h14v14h-14z M452 78h14v14h-14z M388 94h14v14h-14z M452 94h14v14h-14z M388 110h14v14h-14z M404 110h14v14h-14z M420 110h14v14h-14z M436 110h14v14h-14z M452 110h14v14h-14z M480 14h14v14h-14z M496 14h14v14h-14z M512 14h14v14h-14z M528 14h14v14h-14z M544 14h14v14h-14z M512 30h14v14h-14z M512 46h14v14h-14z M512 62h14v14h-14z M512 78h14v14h-14z M512 94h14v14h-14z M512 110h14v14h-14z\"/></g></g>\n</svg>\n",
+      "lockup.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 64\" width=\"220\" height=\"64\" role=\"img\" aria-label=\"Setout lockup\">\n<g transform=\"translate(0 4) scale(0.875)\" fill=\"#06152F\"><path d=\"M8 10H30V36H8Z M36 28H58V56H36Z\"/></g><g transform=\"translate(70 15.2) scale(0.24)\"><g fill=\"#06152F\"><path d=\"M20 14h14v14h-14z M36 14h14v14h-14z M52 14h14v14h-14z M68 14h14v14h-14z M84 14h14v14h-14z M20 30h14v14h-14z M20 46h14v14h-14z M20 62h14v14h-14z M36 62h14v14h-14z M52 62h14v14h-14z M68 62h14v14h-14z M84 62h14v14h-14z M84 78h14v14h-14z M84 94h14v14h-14z M20 110h14v14h-14z M36 110h14v14h-14z M52 110h14v14h-14z M68 110h14v14h-14z M84 110h14v14h-14z M112 14h14v14h-14z M128 14h14v14h-14z M144 14h14v14h-14z M160 14h14v14h-14z M176 14h14v14h-14z M112 30h14v14h-14z M112 46h14v14h-14z M112 62h14v14h-14z M128 62h14v14h-14z M144 62h14v14h-14z M160 62h14v14h-14z M112 78h14v14h-14z M112 94h14v14h-14z M112 110h14v14h-14z M128 110h14v14h-14z M144 110h14v14h-14z M160 110h14v14h-14z M176 110h14v14h-14z M204 14h14v14h-14z M220 14h14v14h-14z M236 14h14v14h-14z M252 14h14v14h-14z M268 14h14v14h-14z M236 30h14v14h-14z M236 46h14v14h-14z M236 62h14v14h-14z M236 78h14v14h-14z M236 94h14v14h-14z M236 110h14v14h-14z M296 14h14v14h-14z M312 14h14v14h-14z M328 14h14v14h-14z M344 14h14v14h-14z M360 14h14v14h-14z M296 30h14v14h-14z M360 30h14v14h-14z M296 46h14v14h-14z M360 46h14v14h-14z M296 62h14v14h-14z M360 62h14v14h-14z M296 78h14v14h-14z M360 78h14v14h-14z M296 94h14v14h-14z M360 94h14v14h-14z M296 110h14v14h-14z M312 110h14v14h-14z M328 110h14v14h-14z M344 110h14v14h-14z M360 110h14v14h-14z M388 14h14v14h-14z M452 14h14v14h-14z M388 30h14v14h-14z M452 30h14v14h-14z M388 46h14v14h-14z M452 46h14v14h-14z M388 62h14v14h-14z M452 62h14v14h-14z M388 78h14v14h-14z M452 78h14v14h-14z M388 94h14v14h-14z M452 94h14v14h-14z M388 110h14v14h-14z M404 110h14v14h-14z M420 110h14v14h-14z M436 110h14v14h-14z M452 110h14v14h-14z M480 14h14v14h-14z M496 14h14v14h-14z M512 14h14v14h-14z M528 14h14v14h-14z M544 14h14v14h-14z M512 30h14v14h-14z M512 46h14v14h-14z M512 62h14v14h-14z M512 78h14v14h-14z M512 94h14v14h-14z M512 110h14v14h-14z\"/></g></g>\n</svg>\n",
+      "mark-compact-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Setout compact mark, reverse\">\n<g fill=\"#F4F7FF\"><path d=\"M4 6H28V34H4Z M36 30H60V60H36Z\"/></g>\n</svg>\n",
+      "mark-compact.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Setout compact mark\">\n<g fill=\"#06152F\"><path d=\"M4 6H28V34H4Z M36 30H60V60H36Z\"/></g>\n</svg>\n",
+      "mark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Setout mark, reverse\">\n<g fill=\"#F4F7FF\"><path d=\"M8 10H30V36H8Z M36 28H58V56H36Z\"/></g>\n</svg>\n",
+      "mark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Setout mark\">\n<g fill=\"#06152F\"><path d=\"M8 10H30V36H8Z M36 28H58V56H36Z\"/></g>\n</svg>\n",
+      "wordmark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 578 140\" width=\"300\" height=\"73\" role=\"img\" aria-label=\"Setout wordmark, reverse\">\n<g fill=\"#F4F7FF\"><path d=\"M20 14h14v14h-14z M36 14h14v14h-14z M52 14h14v14h-14z M68 14h14v14h-14z M84 14h14v14h-14z M20 30h14v14h-14z M20 46h14v14h-14z M20 62h14v14h-14z M36 62h14v14h-14z M52 62h14v14h-14z M68 62h14v14h-14z M84 62h14v14h-14z M84 78h14v14h-14z M84 94h14v14h-14z M20 110h14v14h-14z M36 110h14v14h-14z M52 110h14v14h-14z M68 110h14v14h-14z M84 110h14v14h-14z M112 14h14v14h-14z M128 14h14v14h-14z M144 14h14v14h-14z M160 14h14v14h-14z M176 14h14v14h-14z M112 30h14v14h-14z M112 46h14v14h-14z M112 62h14v14h-14z M128 62h14v14h-14z M144 62h14v14h-14z M160 62h14v14h-14z M112 78h14v14h-14z M112 94h14v14h-14z M112 110h14v14h-14z M128 110h14v14h-14z M144 110h14v14h-14z M160 110h14v14h-14z M176 110h14v14h-14z M204 14h14v14h-14z M220 14h14v14h-14z M236 14h14v14h-14z M252 14h14v14h-14z M268 14h14v14h-14z M236 30h14v14h-14z M236 46h14v14h-14z M236 62h14v14h-14z M236 78h14v14h-14z M236 94h14v14h-14z M236 110h14v14h-14z M296 14h14v14h-14z M312 14h14v14h-14z M328 14h14v14h-14z M344 14h14v14h-14z M360 14h14v14h-14z M296 30h14v14h-14z M360 30h14v14h-14z M296 46h14v14h-14z M360 46h14v14h-14z M296 62h14v14h-14z M360 62h14v14h-14z M296 78h14v14h-14z M360 78h14v14h-14z M296 94h14v14h-14z M360 94h14v14h-14z M296 110h14v14h-14z M312 110h14v14h-14z M328 110h14v14h-14z M344 110h14v14h-14z M360 110h14v14h-14z M388 14h14v14h-14z M452 14h14v14h-14z M388 30h14v14h-14z M452 30h14v14h-14z M388 46h14v14h-14z M452 46h14v14h-14z M388 62h14v14h-14z M452 62h14v14h-14z M388 78h14v14h-14z M452 78h14v14h-14z M388 94h14v14h-14z M452 94h14v14h-14z M388 110h14v14h-14z M404 110h14v14h-14z M420 110h14v14h-14z M436 110h14v14h-14z M452 110h14v14h-14z M480 14h14v14h-14z M496 14h14v14h-14z M512 14h14v14h-14z M528 14h14v14h-14z M544 14h14v14h-14z M512 30h14v14h-14z M512 46h14v14h-14z M512 62h14v14h-14z M512 78h14v14h-14z M512 94h14v14h-14z M512 110h14v14h-14z\"/></g>\n</svg>\n",
+      "wordmark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 578 140\" width=\"300\" height=\"73\" role=\"img\" aria-label=\"Setout wordmark\">\n<g fill=\"#06152F\"><path d=\"M20 14h14v14h-14z M36 14h14v14h-14z M52 14h14v14h-14z M68 14h14v14h-14z M84 14h14v14h-14z M20 30h14v14h-14z M20 46h14v14h-14z M20 62h14v14h-14z M36 62h14v14h-14z M52 62h14v14h-14z M68 62h14v14h-14z M84 62h14v14h-14z M84 78h14v14h-14z M84 94h14v14h-14z M20 110h14v14h-14z M36 110h14v14h-14z M52 110h14v14h-14z M68 110h14v14h-14z M84 110h14v14h-14z M112 14h14v14h-14z M128 14h14v14h-14z M144 14h14v14h-14z M160 14h14v14h-14z M176 14h14v14h-14z M112 30h14v14h-14z M112 46h14v14h-14z M112 62h14v14h-14z M128 62h14v14h-14z M144 62h14v14h-14z M160 62h14v14h-14z M112 78h14v14h-14z M112 94h14v14h-14z M112 110h14v14h-14z M128 110h14v14h-14z M144 110h14v14h-14z M160 110h14v14h-14z M176 110h14v14h-14z M204 14h14v14h-14z M220 14h14v14h-14z M236 14h14v14h-14z M252 14h14v14h-14z M268 14h14v14h-14z M236 30h14v14h-14z M236 46h14v14h-14z M236 62h14v14h-14z M236 78h14v14h-14z M236 94h14v14h-14z M236 110h14v14h-14z M296 14h14v14h-14z M312 14h14v14h-14z M328 14h14v14h-14z M344 14h14v14h-14z M360 14h14v14h-14z M296 30h14v14h-14z M360 30h14v14h-14z M296 46h14v14h-14z M360 46h14v14h-14z M296 62h14v14h-14z M360 62h14v14h-14z M296 78h14v14h-14z M360 78h14v14h-14z M296 94h14v14h-14z M360 94h14v14h-14z M296 110h14v14h-14z M312 110h14v14h-14z M328 110h14v14h-14z M344 110h14v14h-14z M360 110h14v14h-14z M388 14h14v14h-14z M452 14h14v14h-14z M388 30h14v14h-14z M452 30h14v14h-14z M388 46h14v14h-14z M452 46h14v14h-14z M388 62h14v14h-14z M452 62h14v14h-14z M388 78h14v14h-14z M452 78h14v14h-14z M388 94h14v14h-14z M452 94h14v14h-14z M388 110h14v14h-14z M404 110h14v14h-14z M420 110h14v14h-14z M436 110h14v14h-14z M452 110h14v14h-14z M480 14h14v14h-14z M496 14h14v14h-14z M512 14h14v14h-14z M528 14h14v14h-14z M544 14h14v14h-14z M512 30h14v14h-14z M512 46h14v14h-14z M512 62h14v14h-14z M512 78h14v14h-14z M512 94h14v14h-14z M512 110h14v14h-14z\"/></g>\n</svg>\n"
+    },
+    "castSvgs": {
+      "datum.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Setout cast mark: datum\">\n<g fill=\"#F4F7FF\"><path d=\"M6 50H58V56H6Z M28 8H36V50H28Z M16 18H48V22H16Z\"/></g>\n</svg>\n",
+      "formwork.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Setout cast mark: formwork\">\n<g fill=\"#F4F7FF\"><path d=\"M8 6H20V58H8Z M44 6H56V58H44Z M20 18H44V22H20Z M20 40H44V44H20Z\"/></g>\n</svg>\n",
+      "grid.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Setout cast mark: grid\">\n<g fill=\"#F4F7FF\"><path d=\"M6 6H20V20H6Z M26 6H40V20H26Z M46 6H60V20H46Z M6 26H20V40H6Z M26 26H40V40H26Z M48 44H62V58H48Z M6 46H20V60H6Z M26 46H40V60H26Z\"/></g>\n</svg>\n",
+      "level.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Setout cast mark: level\">\n<g fill=\"#F4F7FF\"><path d=\"M6 28H58V36H6Z M10 14H18V50H10Z M46 14H54V50H46Z M28 10H36V54H28Z\"/></g>\n</svg>\n",
+      "pin.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Setout cast mark: pin\">\n<g fill=\"#F4F7FF\"><path d=\"M20 8H44V18H20Z M28 18H36V56H28Z M24 56H40V60H24Z\"/></g>\n</svg>\n",
+      "survey.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Setout cast mark: survey\">\n<g fill=\"#F4F7FF\"><path d=\"M8 52H56V58H8Z M14 40H26V52H14Z M30 28H42V52H30Z M46 14H58V52H46Z\"/></g>\n</svg>\n"
+    },
+    "boardNote": "Board verified at 3000x2250 WebP <= 750KB; historical Playwright/photographic boards retain their custom visual composition."
+  }
+}

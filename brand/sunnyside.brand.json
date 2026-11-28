@@ -1,0 +1,327 @@
+{
+  "name": "Sunnyside",
+  "slug": "sunnyside",
+  "namespace": "--ss-",
+  "case": "01",
+  "polarity": "light",
+  "collection": "press",
+  "fonts": {
+    "display": "Syne",
+    "reading": "Geist",
+    "mono": "Geist Mono"
+  },
+  "primitives": [
+    {
+      "name": "paper",
+      "value": "#f3ecdf",
+      "role": "Warm paper ground"
+    },
+    {
+      "name": "paper-hi",
+      "value": "#fffaf1",
+      "role": "Raised sticker sheet & card"
+    },
+    {
+      "name": "paper-lo",
+      "value": "#e9dfcf",
+      "role": "Underlay & quiet media well"
+    },
+    {
+      "name": "ink",
+      "value": "#191a2e",
+      "role": "Body copy, outlines, hard offset shadows"
+    },
+    {
+      "name": "muted",
+      "value": "#5f5b6e",
+      "role": "Secondary captions & metadata"
+    },
+    {
+      "name": "cobalt",
+      "value": "#3d53d6",
+      "role": "One loud field per page"
+    },
+    {
+      "name": "cobalt-ink",
+      "value": "#2c3cae",
+      "role": "Hover & pressed cobalt state"
+    },
+    {
+      "name": "cobalt-wash",
+      "value": "#e8ebff",
+      "role": "Quiet blue tint"
+    },
+    {
+      "name": "tangerine",
+      "value": "#ff6a2b",
+      "role": "Annotations & large marks only"
+    },
+    {
+      "name": "butter",
+      "value": "#ffd23f",
+      "role": "Tape, sun, focus ring"
+    },
+    {
+      "name": "pink",
+      "value": "#ffb6e1",
+      "role": "Sticker accent"
+    },
+    {
+      "name": "mint",
+      "value": "#b7e4c7",
+      "role": "Open status & healthy state"
+    },
+    {
+      "name": "sky",
+      "value": "#a9c8ff",
+      "role": "Lighter cool note"
+    }
+  ],
+  "synthesis": {
+    "essence": "Warm paper, one loud cobalt, and a smiling sun.",
+    "oneSentence": "The design system behind Side A: warm paper, dark ink, one loud cobalt field, and a drawn sun cast with hard offset shadows.",
+    "surface": "paper + ink + hard offset",
+    "material": "paper + ink + hard offset",
+    "edge": "2px ink outline",
+    "track": "drawn"
+  },
+  "mark": {
+    "geometry": "drawn smiling sun",
+    "wordmark": "SUNNYSIDE"
+  },
+  "overrides": {
+    "reason": "Retrofitted v7.0 case (sunnyside) — preserves exact shipped marks, CSS scopes, token schema, and editorial DESIGN.md without redesign.",
+    "deviations": [
+      "hand-tuned brand SVGs & wordmarks preserved from shipped case",
+      "6-mark companion cast SVGs preserved",
+      "shipped DESIGN.md narrative & contrast/CVD tables preserved",
+      "legacy token schema & multi-layer CSS preserved without redesign",
+      "canonical tokens.json lives in src/features/<slug>/ only (no public copy)"
+    ],
+    "skipGeneratedFields": true,
+    "skipBrandkitHtml": false,
+    "publicTokensCopy": false,
+    "tokensJson": {
+      "meta": {
+        "name": "Sunnyside",
+        "version": "1.0.0",
+        "year": 2026,
+        "case": "Case 01",
+        "namespace": "--ss-",
+        "archetype": "minimal",
+        "primaryAccent": "cobalt",
+        "essence": "Warm paper, one loud cobalt, and a smiling sun.",
+        "promise": "A design-engineer portfolio and specimen built from warm paper, hard ink offsets, restrained cobalt, and sticker-like artwork.",
+        "family": "drawn-sun",
+        "track": "drawn",
+        "gate": "v3.6",
+        "oneSentence": "The design system behind Side A: warm paper, dark ink, one loud cobalt field, and a drawn sun cast with hard offset shadows.",
+        "legacy": true
+      },
+      "theme": {
+        "family": "drawn-sun",
+        "material": "paper + ink + hard offset",
+        "edge": "2px ink outline",
+        "offset": "9px 10px ink shadow",
+        "stroke": "2.4px ink cut line",
+        "tile": "halftone dot 15px",
+        "radius": "14px",
+        "ring": "3px butter",
+        "density": "editorial",
+        "label": "500 mono caps 0.16em",
+        "field-recipe": "paper grain + halftone",
+        "mark-form": "drawn smiling sun"
+      },
+      "sections": [
+        "foundation",
+        "marks",
+        "colour",
+        "type",
+        "parts",
+        "motion",
+        "voice",
+        "applications",
+        "tokens"
+      ],
+      "primitives": [
+        {
+          "name": "paper",
+          "value": "#f3ecdf",
+          "role": "Warm paper ground"
+        },
+        {
+          "name": "paper-hi",
+          "value": "#fffaf1",
+          "role": "Raised sticker sheet & card"
+        },
+        {
+          "name": "paper-lo",
+          "value": "#e9dfcf",
+          "role": "Underlay & quiet media well"
+        },
+        {
+          "name": "ink",
+          "value": "#191a2e",
+          "role": "Body copy, outlines, hard offset shadows"
+        },
+        {
+          "name": "muted",
+          "value": "#5f5b6e",
+          "role": "Secondary captions & metadata"
+        },
+        {
+          "name": "cobalt",
+          "value": "#3d53d6",
+          "role": "One loud field per page"
+        },
+        {
+          "name": "cobalt-ink",
+          "value": "#2c3cae",
+          "role": "Hover & pressed cobalt state"
+        },
+        {
+          "name": "cobalt-wash",
+          "value": "#e8ebff",
+          "role": "Quiet blue tint"
+        },
+        {
+          "name": "tangerine",
+          "value": "#ff6a2b",
+          "role": "Annotations & large marks only"
+        },
+        {
+          "name": "butter",
+          "value": "#ffd23f",
+          "role": "Tape, sun, focus ring"
+        },
+        {
+          "name": "pink",
+          "value": "#ffb6e1",
+          "role": "Sticker accent"
+        },
+        {
+          "name": "mint",
+          "value": "#b7e4c7",
+          "role": "Open status & healthy state"
+        },
+        {
+          "name": "sky",
+          "value": "#a9c8ff",
+          "role": "Lighter cool note"
+        }
+      ],
+      "type": [
+        {
+          "name": "font-display",
+          "value": "var(--font-syne), 'Syne', sans-serif",
+          "size": "76px",
+          "weight": 800
+        },
+        {
+          "name": "font-reading",
+          "value": "var(--font-geist), 'Geist', sans-serif",
+          "size": "16px",
+          "weight": 400
+        },
+        {
+          "name": "font-mono",
+          "value": "var(--font-geist-mono), 'Geist Mono', monospace",
+          "size": "10px",
+          "weight": 500
+        }
+      ],
+      "contrast": [
+        {
+          "label": "Ink on Paper",
+          "fg": "#191a2e",
+          "bg": "#f3ecdf",
+          "ratio": 14.55
+        },
+        {
+          "label": "Cream on Cobalt",
+          "fg": "#fffaf1",
+          "bg": "#3d53d6",
+          "ratio": 5.93
+        },
+        {
+          "label": "Muted on Paper",
+          "fg": "#5f5b6e",
+          "bg": "#f3ecdf",
+          "ratio": 5.57
+        },
+        {
+          "label": "Ink on Butter",
+          "fg": "#191a2e",
+          "bg": "#ffd23f",
+          "ratio": 11.84
+        },
+        {
+          "label": "Ink on Pink",
+          "fg": "#191a2e",
+          "bg": "#ffb6e1",
+          "ratio": 10.61
+        },
+        {
+          "label": "Cream on Cobalt Ink",
+          "fg": "#fffaf1",
+          "bg": "#2c3cae",
+          "ratio": 8.54
+        },
+        {
+          "label": "Butter on Cobalt (large only)",
+          "fg": "#ffd23f",
+          "bg": "#3d53d6",
+          "ratio": 4.27
+        },
+        {
+          "label": "Tangerine on Paper (decorative / mark only)",
+          "fg": "#ff6a2b",
+          "bg": "#f3ecdf",
+          "ratio": 2.43
+        }
+      ],
+      "radius": {
+        "xs": "4px",
+        "sm": "8px",
+        "md": "14px",
+        "lg": "20px",
+        "xl": "28px",
+        "pill": "999px"
+      },
+      "space": [
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        48,
+        64
+      ]
+    },
+    "tokensCss": "/* Sunnyside — Case 01 token sheet (namespaced --ss-* and local aliases) */\n:root {\n  --ss-paper: #f3ecdf;\n  --ss-paper-hi: #fffaf1;\n  --ss-paper-lo: #e9dfcf;\n  --ss-ink: #191a2e;\n  --ss-muted: #5f5b6e;\n  --ss-cobalt: #3d53d6;\n  --ss-cobalt-ink: #2c3cae;\n  --ss-cobalt-wash: #e8ebff;\n  --ss-tangerine: #ff6a2b;\n  --ss-butter: #ffd23f;\n  --ss-pink: #ffb6e1;\n  --ss-mint: #b7e4c7;\n  --ss-sky: #a9c8ff;\n\n  --ss-font-display: var(--font-syne), system-ui, sans-serif;\n  --ss-font-reading: var(--font-geist), system-ui, sans-serif;\n  --ss-font-mono: var(--font-geist-mono), ui-monospace, monospace;\n}\n",
+    "designMd": "---\nversion: alpha\nname: \"Sunnyside\"\ndescription: \"The design system behind Side A: warm paper, dark ink, one loud cobalt field, and a drawn sun cast with hard offset shadows.\"\ncolors:\n  paper: \"#F3ECDF\"\n  paper-hi: \"#FFFAF1\"\n  paper-lo: \"#E9DFCF\"\n  ink: \"#191A2E\"\n  muted: \"#5F5B6E\"\n  cobalt: \"#3D53D6\"\n  cobalt-ink: \"#2C3CAE\"\n  cobalt-wash: \"#E8EBFF\"\n  tangerine: \"#FF6A2B\"\n  butter: \"#FFD23F\"\n  pink: \"#FFB6E1\"\n  mint: \"#B7E4C7\"\n  sky: \"#A9C8FF\"\n  primary: \"#191A2E\"\n  neutral: \"#FFFAF1\"\n  tertiary: \"#3D53D6\"\n  secondary: \"#5F5B6E\"\ntypography:\n  font-display:\n    fontFamily: \"Syne\"\n    fontSize: \"76px\"\n    fontWeight: 800\n  font-reading:\n    fontFamily: \"Geist\"\n    fontSize: \"16px\"\n    fontWeight: 400\n  font-mono:\n    fontFamily: \"Geist Mono\"\n    fontSize: \"10px\"\n    fontWeight: 500\nrounded:\n  xs: \"4px\"\n  sm: \"8px\"\n  md: \"14px\"\n  lg: \"20px\"\n  xl: \"28px\"\n  pill: \"999px\"\nspacing:\n  1: \"4px\"\n  2: \"8px\"\n  3: \"12px\"\n  4: \"16px\"\n  5: \"24px\"\n  6: \"32px\"\n  7: \"48px\"\n  8: \"64px\"\n---\n\n# Sunnyside\n\n## Overview\n\nThe design system behind Side A: warm paper, dark ink, one loud cobalt field, and a drawn sun cast with hard offset shadows.\n\nGenerated from `src/features/sunnyside/tokens.json` (or `features/sunnyside/tokens.json`); edit the spec or tokens, not this file.\n\n## Colors\n\n- **paper (#F3ECDF):** Warm paper ground\n- **paper-hi (#FFFAF1):** Raised sticker sheet & card\n- **paper-lo (#E9DFCF):** Underlay & quiet media well\n- **ink (#191A2E):** Body copy, outlines, hard offset shadows\n- **muted (#5F5B6E):** Secondary captions & metadata\n- **cobalt (#3D53D6):** One loud field per page\n- **cobalt-ink (#2C3CAE):** Hover & pressed cobalt state\n- **cobalt-wash (#E8EBFF):** Quiet blue tint\n- **tangerine (#FF6A2B):** Annotations & large marks only\n- **butter (#FFD23F):** Tape, sun, focus ring\n- **pink (#FFB6E1):** Sticker accent\n- **mint (#B7E4C7):** Open status & healthy state\n- **sky (#A9C8FF):** Lighter cool note\n\n## Typography\n\n- **font-display:** Syne at 76px\n- **font-reading:** Geist at 16px\n- **font-mono:** Geist Mono at 10px\n\n## Honest Contrast Ledger\n\n8 pairs computed from hex (2 published FAIL pair(s) < 4.5:1):\n\n| Pair | Ratio | Verdict | Permitted Job |\n|---|---:|---|---|\n| Ink on Paper (`#191A2E` on `#F3ECDF`) | 14.55:1 | PASS | Text at any size |\n| Cream on Cobalt (`#FFFAF1` on `#3D53D6`) | 5.93:1 | PASS | Text at any size |\n| Muted on Paper (`#5F5B6E` on `#F3ECDF`) | 5.57:1 | PASS | Text at any size |\n| Ink on Butter (`#191A2E` on `#FFD23F`) | 11.84:1 | PASS | Text at any size |\n| Ink on Pink (`#191A2E` on `#FFB6E1`) | 10.61:1 | PASS | Text at any size |\n| Cream on Cobalt Ink (`#FFFAF1` on `#2C3CAE`) | 8.54:1 | PASS | Text at any size |\n| Butter on Cobalt (large only) (`#FFD23F` on `#3D53D6`) | 4.27:1 | FAIL | Wash / fill / graphic only — never body type |\n| Tangerine on Paper (decorative / mark only) (`#FF6A2B` on `#F3ECDF`) | 2.43:1 | FAIL | Wash / fill / graphic only — never body type |\n\n## CVD Safety Gate\n\nDeuteranopia, Protanopia, and Tritanopia simulated in OKLab across 2 pair(s) (threshold: ΔE_OK ≥ 0.045). Minimum ΔE_OK = **0.280** — **PASS**.\n\n| Pair | Deuteranopia ΔE_OK | Protanopia ΔE_OK | Tritanopia ΔE_OK | Min ΔE_OK | Status |\n|---|---:|---:|---:|---:|---|\n| Accent vs Ink | 0.324 | 0.325 | 0.280 | 0.280 | PASS |\n| Accent vs Ground | 0.490 | 0.489 | 0.437 | 0.437 | PASS |\n\n",
+    "svgs": {
+      "glyph.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Sunnyside sun\">\n  <g stroke=\"#191a2e\" stroke-width=\"3.2\" stroke-linecap=\"round\">\n      <line x1=\"32.0\" y1=\"10.5\" x2=\"32.0\" y2=\"2.0\"/>\n      <line x1=\"42.75\" y1=\"13.38\" x2=\"47.0\" y2=\"6.02\"/>\n      <line x1=\"50.62\" y1=\"21.25\" x2=\"57.98\" y2=\"17.0\"/>\n      <line x1=\"53.5\" y1=\"32.0\" x2=\"62.0\" y2=\"32.0\"/>\n      <line x1=\"50.62\" y1=\"42.75\" x2=\"57.98\" y2=\"47.0\"/>\n      <line x1=\"42.75\" y1=\"50.62\" x2=\"47.0\" y2=\"57.98\"/>\n      <line x1=\"32.0\" y1=\"53.5\" x2=\"32.0\" y2=\"62.0\"/>\n      <line x1=\"21.25\" y1=\"50.62\" x2=\"17.0\" y2=\"57.98\"/>\n      <line x1=\"13.38\" y1=\"42.75\" x2=\"6.02\" y2=\"47.0\"/>\n      <line x1=\"10.5\" y1=\"32.0\" x2=\"2.0\" y2=\"32.0\"/>\n      <line x1=\"13.38\" y1=\"21.25\" x2=\"6.02\" y2=\"17.0\"/>\n      <line x1=\"21.25\" y1=\"13.38\" x2=\"17.0\" y2=\"6.02\"/>\n  </g>\n  <circle cx=\"32\" cy=\"32\" r=\"17.5\" fill=\"#ffd23f\" stroke=\"#191a2e\" stroke-width=\"3.2\"/>\n    <g fill=\"#191a2e\"><rect x=\"25.2\" y=\"27\" width=\"2.6\" height=\"6.4\" rx=\"1.3\"/><rect x=\"36.2\" y=\"27\" width=\"2.6\" height=\"6.4\" rx=\"1.3\"/></g>\n    <path d=\"M24.5 35Q32 41.8 39.5 35\" fill=\"none\" stroke=\"#191a2e\" stroke-width=\"2.7\" stroke-linecap=\"round\"/>\n    <ellipse cx=\"21.2\" cy=\"34.2\" rx=\"3.2\" ry=\"2.1\" fill=\"#ff6a2b\" opacity=\".55\"/>\n    <ellipse cx=\"42.8\" cy=\"34.2\" rx=\"3.2\" ry=\"2.1\" fill=\"#ff6a2b\" opacity=\".55\"/>\n</svg>\n",
+      "icon.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Sunnyside sun\">\n  <g stroke=\"#191a2e\" stroke-width=\"3.2\" stroke-linecap=\"round\">\n      <line x1=\"32.0\" y1=\"10.5\" x2=\"32.0\" y2=\"2.0\"/>\n      <line x1=\"42.75\" y1=\"13.38\" x2=\"47.0\" y2=\"6.02\"/>\n      <line x1=\"50.62\" y1=\"21.25\" x2=\"57.98\" y2=\"17.0\"/>\n      <line x1=\"53.5\" y1=\"32.0\" x2=\"62.0\" y2=\"32.0\"/>\n      <line x1=\"50.62\" y1=\"42.75\" x2=\"57.98\" y2=\"47.0\"/>\n      <line x1=\"42.75\" y1=\"50.62\" x2=\"47.0\" y2=\"57.98\"/>\n      <line x1=\"32.0\" y1=\"53.5\" x2=\"32.0\" y2=\"62.0\"/>\n      <line x1=\"21.25\" y1=\"50.62\" x2=\"17.0\" y2=\"57.98\"/>\n      <line x1=\"13.38\" y1=\"42.75\" x2=\"6.02\" y2=\"47.0\"/>\n      <line x1=\"10.5\" y1=\"32.0\" x2=\"2.0\" y2=\"32.0\"/>\n      <line x1=\"13.38\" y1=\"21.25\" x2=\"6.02\" y2=\"17.0\"/>\n      <line x1=\"21.25\" y1=\"13.38\" x2=\"17.0\" y2=\"6.02\"/>\n  </g>\n  <circle cx=\"32\" cy=\"32\" r=\"17.5\" fill=\"#ffd23f\" stroke=\"#191a2e\" stroke-width=\"3.2\"/>\n    <g fill=\"#191a2e\"><rect x=\"25.2\" y=\"27\" width=\"2.6\" height=\"6.4\" rx=\"1.3\"/><rect x=\"36.2\" y=\"27\" width=\"2.6\" height=\"6.4\" rx=\"1.3\"/></g>\n    <path d=\"M24.5 35Q32 41.8 39.5 35\" fill=\"none\" stroke=\"#191a2e\" stroke-width=\"2.7\" stroke-linecap=\"round\"/>\n    <ellipse cx=\"21.2\" cy=\"34.2\" rx=\"3.2\" ry=\"2.1\" fill=\"#ff6a2b\" opacity=\".55\"/>\n    <ellipse cx=\"42.8\" cy=\"34.2\" rx=\"3.2\" ry=\"2.1\" fill=\"#ff6a2b\" opacity=\".55\"/>\n</svg>\n",
+      "lockup-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128.67 34\" role=\"img\" aria-label=\"Sunnyside\">\n  <g transform=\"scale(0.53)\">\n    <defs><clipPath id=\"ss-mark-tile\"><path d=\"M19 3H45A16 16 0 0 1 61 19V45A16 16 0 0 1 45 61H19A16 16 0 0 1 3 45V19A16 16 0 0 1 19 3Z\"/></clipPath></defs>\n    <path d=\"M19 3H45A16 16 0 0 1 61 19V45A16 16 0 0 1 45 61H19A16 16 0 0 1 3 45V19A16 16 0 0 1 19 3Z\" transform=\"translate(2.5 2.5)\" fill=\"#191a2e\"/>\n    <path d=\"M19 3H45A16 16 0 0 1 61 19V45A16 16 0 0 1 45 61H19A16 16 0 0 1 3 45V19A16 16 0 0 1 19 3Z\" fill=\"#3d53d6\" stroke=\"#191a2e\" stroke-width=\"2.6\"/>\n    <g clip-path=\"url(#ss-mark-tile)\" stroke=\"#191a2e\" stroke-width=\"2.6\" stroke-linecap=\"round\">\n      <line x1=\"31.0\" y1=\"10.1\" x2=\"31.0\" y2=\"-2.5\"/>\n      <line x1=\"40.7\" y1=\"12.7\" x2=\"47.0\" y2=\"1.79\"/>\n      <line x1=\"47.8\" y1=\"19.8\" x2=\"58.71\" y2=\"13.5\"/>\n      <line x1=\"50.4\" y1=\"29.5\" x2=\"63.0\" y2=\"29.5\"/>\n      <line x1=\"47.8\" y1=\"39.2\" x2=\"58.71\" y2=\"45.5\"/>\n      <line x1=\"40.7\" y1=\"46.3\" x2=\"47.0\" y2=\"57.21\"/>\n      <line x1=\"31.0\" y1=\"48.9\" x2=\"31.0\" y2=\"61.5\"/>\n      <line x1=\"21.3\" y1=\"46.3\" x2=\"15.0\" y2=\"57.21\"/>\n      <line x1=\"14.2\" y1=\"39.2\" x2=\"3.29\" y2=\"45.5\"/>\n      <line x1=\"11.6\" y1=\"29.5\" x2=\"-1.0\" y2=\"29.5\"/>\n      <line x1=\"14.2\" y1=\"19.8\" x2=\"3.29\" y2=\"13.5\"/>\n      <line x1=\"21.3\" y1=\"12.7\" x2=\"15.0\" y2=\"1.79\"/>\n    </g>\n  <circle cx=\"31\" cy=\"29.5\" r=\"16.5\" fill=\"#ffd23f\" stroke=\"#191a2e\" stroke-width=\"2.6\"/>\n    <g fill=\"#191a2e\"><rect x=\"24.2\" y=\"24.5\" width=\"2.6\" height=\"6.4\" rx=\"1.3\"/><rect x=\"35.2\" y=\"24.5\" width=\"2.6\" height=\"6.4\" rx=\"1.3\"/></g>\n    <path d=\"M23.5 32.5Q31 39.3 38.5 32.5\" fill=\"none\" stroke=\"#191a2e\" stroke-width=\"2.7\" stroke-linecap=\"round\"/>\n    <ellipse cx=\"20.2\" cy=\"31.7\" rx=\"3.2\" ry=\"2.1\" fill=\"#ff6a2b\" opacity=\".55\"/>\n    <ellipse cx=\"41.8\" cy=\"31.7\" rx=\"3.2\" ry=\"2.1\" fill=\"#ff6a2b\" opacity=\".55\"/>\n  </g>\n  <g transform=\"translate(40.94 4.5) scale(0.76) translate(3.65 21.25)\">\n    <g transform=\"skewX(-9)\" fill=\"none\" stroke=\"#fffaf1\" stroke-width=\"3.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n      <path d=\"M0 -1C1.95 -2 3.66 -7 5.37 -10.2C6.83 -8 9.03 -6 9.03 -3.6C9.03 -1.2 6.83 0 4.39 0C2.44 0 1.22 -0.6 0.73 -1.6C1.22 -0.6 2.44 0 4.39 0C6.83 0 8.3 -0.8 10.25 -1L11.25 -1C12.71 -1.6 13.2 -6 13.44 -9.6L13.44 -3.6C13.44 -1 14.91 0 16.86 0C18.81 0 20.28 -1.4 20.52 -4L20.52 -9.8L20.52 -3C20.52 -0.8 21.74 -1 23.45 -1L24.45 -1C25.91 -1.6 26.4 -6 26.64 -9.6L26.64 -1L26.64 -5.6C27.38 -8.6 28.6 -10 30.3 -10C32.26 -10 33.23 -9 33.23 -7L33.23 -3C33.23 -0.8 34.45 -1 36.16 -1L37.16 -1C38.62 -1.6 39.11 -6 39.36 -9.6L39.36 -1L39.36 -5.6C40.09 -8.6 41.31 -10 43.02 -10C44.97 -10 45.94 -9 45.94 -7L45.94 -3C45.94 -0.8 47.16 -1 48.87 -1L49.87 -1C51.34 -1.6 51.82 -6 52.07 -9.6L52.07 -3.6C52.07 -1 53.53 0 55.48 0C57.44 0 58.9 -1.4 59.14 -4L59.14 -9.8L59.14 4.4C59.14 9 56.7 9.6 55 9.6C52.31 9.6 51.58 7.6 53.29 6C55.48 4 58.9 1.6 61.58 -1L62.58 -1C64.54 -2 66.24 -7 67.95 -10.2C69.42 -8 71.61 -6 71.61 -3.6C71.61 -1.2 69.42 0 66.98 0C65.02 0 63.8 -0.6 63.32 -1.6C63.8 -0.6 65.02 0 66.98 0C69.42 0 70.88 -0.8 72.83 -1L73.83 -1C75.3 -1.4 76.27 -6 76.52 -10L76.52 -3C76.52 -0.8 77.98 -1 79.93 -1L80.93 -1C82.64 -1.4 82.64 -9.6 86.18 -10C83.98 -10 82.15 -7.8 82.15 -5C82.15 -2.2 83.98 0 86.18 0C88.37 0 90.2 -2.2 90.2 -5L90.45 -19L90.45 -3C90.45 -0.8 91.67 -1 93.38 -1L94.38 -1C98.52 -2.4 104.14 -4.4 104.14 -7.6C104.14 -9.4 102.43 -10.4 100.23 -10.4C97.06 -10.4 95.35 -7.8 95.35 -5C95.35 -1.8 97.55 0 100.48 0C102.67 0 104.14 -1 105.84 -1\"/>\n      <path d=\"M76.76 -15.2L76.88 -15.3\"/>\n    </g>\n  </g>\n</svg>\n",
+      "lockup-stacked.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 72 88.0\" role=\"img\" aria-label=\"Sunnyside\">\n  <g transform=\"translate(4 0) scale(0.875)\">\n    <defs><clipPath id=\"ss-mark-tile\"><path d=\"M19 3H45A16 16 0 0 1 61 19V45A16 16 0 0 1 45 61H19A16 16 0 0 1 3 45V19A16 16 0 0 1 19 3Z\"/></clipPath></defs>\n    <path d=\"M19 3H45A16 16 0 0 1 61 19V45A16 16 0 0 1 45 61H19A16 16 0 0 1 3 45V19A16 16 0 0 1 19 3Z\" transform=\"translate(2.5 2.5)\" fill=\"#191a2e\"/>\n    <path d=\"M19 3H45A16 16 0 0 1 61 19V45A16 16 0 0 1 45 61H19A16 16 0 0 1 3 45V19A16 16 0 0 1 19 3Z\" fill=\"#3d53d6\" stroke=\"#191a2e\" stroke-width=\"2.6\"/>\n    <g clip-path=\"url(#ss-mark-tile)\" stroke=\"#191a2e\" stroke-width=\"2.6\" stroke-linecap=\"round\">\n      <line x1=\"31.0\" y1=\"10.1\" x2=\"31.0\" y2=\"-2.5\"/>\n      <line x1=\"40.7\" y1=\"12.7\" x2=\"47.0\" y2=\"1.79\"/>\n      <line x1=\"47.8\" y1=\"19.8\" x2=\"58.71\" y2=\"13.5\"/>\n      <line x1=\"50.4\" y1=\"29.5\" x2=\"63.0\" y2=\"29.5\"/>\n      <line x1=\"47.8\" y1=\"39.2\" x2=\"58.71\" y2=\"45.5\"/>\n      <line x1=\"40.7\" y1=\"46.3\" x2=\"47.0\" y2=\"57.21\"/>\n      <line x1=\"31.0\" y1=\"48.9\" x2=\"31.0\" y2=\"61.5\"/>\n      <line x1=\"21.3\" y1=\"46.3\" x2=\"15.0\" y2=\"57.21\"/>\n      <line x1=\"14.2\" y1=\"39.2\" x2=\"3.29\" y2=\"45.5\"/>\n      <line x1=\"11.6\" y1=\"29.5\" x2=\"-1.0\" y2=\"29.5\"/>\n      <line x1=\"14.2\" y1=\"19.8\" x2=\"3.29\" y2=\"13.5\"/>\n      <line x1=\"21.3\" y1=\"12.7\" x2=\"15.0\" y2=\"1.79\"/>\n    </g>\n  <circle cx=\"31\" cy=\"29.5\" r=\"16.5\" fill=\"#ffd23f\" stroke=\"#191a2e\" stroke-width=\"2.6\"/>\n    <g fill=\"#191a2e\"><rect x=\"24.2\" y=\"24.5\" width=\"2.6\" height=\"6.4\" rx=\"1.3\"/><rect x=\"35.2\" y=\"24.5\" width=\"2.6\" height=\"6.4\" rx=\"1.3\"/></g>\n    <path d=\"M23.5 32.5Q31 39.3 38.5 32.5\" fill=\"none\" stroke=\"#191a2e\" stroke-width=\"2.7\" stroke-linecap=\"round\"/>\n    <ellipse cx=\"20.2\" cy=\"31.7\" rx=\"3.2\" ry=\"2.1\" fill=\"#ff6a2b\" opacity=\".55\"/>\n    <ellipse cx=\"41.8\" cy=\"31.7\" rx=\"3.2\" ry=\"2.1\" fill=\"#ff6a2b\" opacity=\".55\"/>\n  </g>\n  <g transform=\"translate(0.91 68.0) scale(0.6) translate(3.65 21.25)\">\n    <g transform=\"skewX(-9)\" fill=\"none\" stroke=\"#191a2e\" stroke-width=\"3.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n      <path d=\"M0 -1C1.95 -2 3.66 -7 5.37 -10.2C6.83 -8 9.03 -6 9.03 -3.6C9.03 -1.2 6.83 0 4.39 0C2.44 0 1.22 -0.6 0.73 -1.6C1.22 -0.6 2.44 0 4.39 0C6.83 0 8.3 -0.8 10.25 -1L11.25 -1C12.71 -1.6 13.2 -6 13.44 -9.6L13.44 -3.6C13.44 -1 14.91 0 16.86 0C18.81 0 20.28 -1.4 20.52 -4L20.52 -9.8L20.52 -3C20.52 -0.8 21.74 -1 23.45 -1L24.45 -1C25.91 -1.6 26.4 -6 26.64 -9.6L26.64 -1L26.64 -5.6C27.38 -8.6 28.6 -10 30.3 -10C32.26 -10 33.23 -9 33.23 -7L33.23 -3C33.23 -0.8 34.45 -1 36.16 -1L37.16 -1C38.62 -1.6 39.11 -6 39.36 -9.6L39.36 -1L39.36 -5.6C40.09 -8.6 41.31 -10 43.02 -10C44.97 -10 45.94 -9 45.94 -7L45.94 -3C45.94 -0.8 47.16 -1 48.87 -1L49.87 -1C51.34 -1.6 51.82 -6 52.07 -9.6L52.07 -3.6C52.07 -1 53.53 0 55.48 0C57.44 0 58.9 -1.4 59.14 -4L59.14 -9.8L59.14 4.4C59.14 9 56.7 9.6 55 9.6C52.31 9.6 51.58 7.6 53.29 6C55.48 4 58.9 1.6 61.58 -1L62.58 -1C64.54 -2 66.24 -7 67.95 -10.2C69.42 -8 71.61 -6 71.61 -3.6C71.61 -1.2 69.42 0 66.98 0C65.02 0 63.8 -0.6 63.32 -1.6C63.8 -0.6 65.02 0 66.98 0C69.42 0 70.88 -0.8 72.83 -1L73.83 -1C75.3 -1.4 76.27 -6 76.52 -10L76.52 -3C76.52 -0.8 77.98 -1 79.93 -1L80.93 -1C82.64 -1.4 82.64 -9.6 86.18 -10C83.98 -10 82.15 -7.8 82.15 -5C82.15 -2.2 83.98 0 86.18 0C88.37 0 90.2 -2.2 90.2 -5L90.45 -19L90.45 -3C90.45 -0.8 91.67 -1 93.38 -1L94.38 -1C98.52 -2.4 104.14 -4.4 104.14 -7.6C104.14 -9.4 102.43 -10.4 100.23 -10.4C97.06 -10.4 95.35 -7.8 95.35 -5C95.35 -1.8 97.55 0 100.48 0C102.67 0 104.14 -1 105.84 -1\"/>\n      <path d=\"M76.76 -15.2L76.88 -15.3\"/>\n    </g>\n  </g>\n</svg>\n",
+      "lockup.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128.67 34\" role=\"img\" aria-label=\"Sunnyside\">\n  <g transform=\"scale(0.53)\">\n    <defs><clipPath id=\"ss-mark-tile\"><path d=\"M19 3H45A16 16 0 0 1 61 19V45A16 16 0 0 1 45 61H19A16 16 0 0 1 3 45V19A16 16 0 0 1 19 3Z\"/></clipPath></defs>\n    <path d=\"M19 3H45A16 16 0 0 1 61 19V45A16 16 0 0 1 45 61H19A16 16 0 0 1 3 45V19A16 16 0 0 1 19 3Z\" transform=\"translate(2.5 2.5)\" fill=\"#191a2e\"/>\n    <path d=\"M19 3H45A16 16 0 0 1 61 19V45A16 16 0 0 1 45 61H19A16 16 0 0 1 3 45V19A16 16 0 0 1 19 3Z\" fill=\"#3d53d6\" stroke=\"#191a2e\" stroke-width=\"2.6\"/>\n    <g clip-path=\"url(#ss-mark-tile)\" stroke=\"#191a2e\" stroke-width=\"2.6\" stroke-linecap=\"round\">\n      <line x1=\"31.0\" y1=\"10.1\" x2=\"31.0\" y2=\"-2.5\"/>\n      <line x1=\"40.7\" y1=\"12.7\" x2=\"47.0\" y2=\"1.79\"/>\n      <line x1=\"47.8\" y1=\"19.8\" x2=\"58.71\" y2=\"13.5\"/>\n      <line x1=\"50.4\" y1=\"29.5\" x2=\"63.0\" y2=\"29.5\"/>\n      <line x1=\"47.8\" y1=\"39.2\" x2=\"58.71\" y2=\"45.5\"/>\n      <line x1=\"40.7\" y1=\"46.3\" x2=\"47.0\" y2=\"57.21\"/>\n      <line x1=\"31.0\" y1=\"48.9\" x2=\"31.0\" y2=\"61.5\"/>\n      <line x1=\"21.3\" y1=\"46.3\" x2=\"15.0\" y2=\"57.21\"/>\n      <line x1=\"14.2\" y1=\"39.2\" x2=\"3.29\" y2=\"45.5\"/>\n      <line x1=\"11.6\" y1=\"29.5\" x2=\"-1.0\" y2=\"29.5\"/>\n      <line x1=\"14.2\" y1=\"19.8\" x2=\"3.29\" y2=\"13.5\"/>\n      <line x1=\"21.3\" y1=\"12.7\" x2=\"15.0\" y2=\"1.79\"/>\n    </g>\n  <circle cx=\"31\" cy=\"29.5\" r=\"16.5\" fill=\"#ffd23f\" stroke=\"#191a2e\" stroke-width=\"2.6\"/>\n    <g fill=\"#191a2e\"><rect x=\"24.2\" y=\"24.5\" width=\"2.6\" height=\"6.4\" rx=\"1.3\"/><rect x=\"35.2\" y=\"24.5\" width=\"2.6\" height=\"6.4\" rx=\"1.3\"/></g>\n    <path d=\"M23.5 32.5Q31 39.3 38.5 32.5\" fill=\"none\" stroke=\"#191a2e\" stroke-width=\"2.7\" stroke-linecap=\"round\"/>\n    <ellipse cx=\"20.2\" cy=\"31.7\" rx=\"3.2\" ry=\"2.1\" fill=\"#ff6a2b\" opacity=\".55\"/>\n    <ellipse cx=\"41.8\" cy=\"31.7\" rx=\"3.2\" ry=\"2.1\" fill=\"#ff6a2b\" opacity=\".55\"/>\n  </g>\n  <g transform=\"translate(40.94 4.5) scale(0.76) translate(3.65 21.25)\">\n    <g transform=\"skewX(-9)\" fill=\"none\" stroke=\"#191a2e\" stroke-width=\"3.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n      <path d=\"M0 -1C1.95 -2 3.66 -7 5.37 -10.2C6.83 -8 9.03 -6 9.03 -3.6C9.03 -1.2 6.83 0 4.39 0C2.44 0 1.22 -0.6 0.73 -1.6C1.22 -0.6 2.44 0 4.39 0C6.83 0 8.3 -0.8 10.25 -1L11.25 -1C12.71 -1.6 13.2 -6 13.44 -9.6L13.44 -3.6C13.44 -1 14.91 0 16.86 0C18.81 0 20.28 -1.4 20.52 -4L20.52 -9.8L20.52 -3C20.52 -0.8 21.74 -1 23.45 -1L24.45 -1C25.91 -1.6 26.4 -6 26.64 -9.6L26.64 -1L26.64 -5.6C27.38 -8.6 28.6 -10 30.3 -10C32.26 -10 33.23 -9 33.23 -7L33.23 -3C33.23 -0.8 34.45 -1 36.16 -1L37.16 -1C38.62 -1.6 39.11 -6 39.36 -9.6L39.36 -1L39.36 -5.6C40.09 -8.6 41.31 -10 43.02 -10C44.97 -10 45.94 -9 45.94 -7L45.94 -3C45.94 -0.8 47.16 -1 48.87 -1L49.87 -1C51.34 -1.6 51.82 -6 52.07 -9.6L52.07 -3.6C52.07 -1 53.53 0 55.48 0C57.44 0 58.9 -1.4 59.14 -4L59.14 -9.8L59.14 4.4C59.14 9 56.7 9.6 55 9.6C52.31 9.6 51.58 7.6 53.29 6C55.48 4 58.9 1.6 61.58 -1L62.58 -1C64.54 -2 66.24 -7 67.95 -10.2C69.42 -8 71.61 -6 71.61 -3.6C71.61 -1.2 69.42 0 66.98 0C65.02 0 63.8 -0.6 63.32 -1.6C63.8 -0.6 65.02 0 66.98 0C69.42 0 70.88 -0.8 72.83 -1L73.83 -1C75.3 -1.4 76.27 -6 76.52 -10L76.52 -3C76.52 -0.8 77.98 -1 79.93 -1L80.93 -1C82.64 -1.4 82.64 -9.6 86.18 -10C83.98 -10 82.15 -7.8 82.15 -5C82.15 -2.2 83.98 0 86.18 0C88.37 0 90.2 -2.2 90.2 -5L90.45 -19L90.45 -3C90.45 -0.8 91.67 -1 93.38 -1L94.38 -1C98.52 -2.4 104.14 -4.4 104.14 -7.6C104.14 -9.4 102.43 -10.4 100.23 -10.4C97.06 -10.4 95.35 -7.8 95.35 -5C95.35 -1.8 97.55 0 100.48 0C102.67 0 104.14 -1 105.84 -1\"/>\n      <path d=\"M76.76 -15.2L76.88 -15.3\"/>\n    </g>\n  </g>\n</svg>\n",
+      "mark-compact-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Sunnyside\">\n  <defs>\n    <clipPath id=\"ss-mark-compact-tile\"><path d=\"M19 2H45A17 17 0 0 1 62 19V45A17 17 0 0 1 45 62H19A17 17 0 0 1 2 45V19A17 17 0 0 1 19 2Z\"/></clipPath>\n  </defs>\n  <path d=\"M19 2H45A17 17 0 0 1 62 19V45A17 17 0 0 1 45 62H19A17 17 0 0 1 2 45V19A17 17 0 0 1 19 2Z\" fill=\"#3d53d6\" stroke=\"#f3ecdf\" stroke-width=\"3.2\"/>\n  <g clip-path=\"url(#ss-mark-compact-tile)\" stroke=\"#f3ecdf\" stroke-width=\"3.2\" stroke-linecap=\"round\">\n      <line x1=\"32.0\" y1=\"11.6\" x2=\"32.0\" y2=\"-2.0\"/>\n      <line x1=\"45.72\" y1=\"17.28\" x2=\"55.33\" y2=\"7.67\"/>\n      <line x1=\"51.4\" y1=\"31.0\" x2=\"65.0\" y2=\"31.0\"/>\n      <line x1=\"45.72\" y1=\"44.72\" x2=\"55.33\" y2=\"54.33\"/>\n      <line x1=\"32.0\" y1=\"50.4\" x2=\"32.0\" y2=\"64.0\"/>\n      <line x1=\"18.28\" y1=\"44.72\" x2=\"8.67\" y2=\"54.33\"/>\n      <line x1=\"12.6\" y1=\"31.0\" x2=\"-1.0\" y2=\"31.0\"/>\n      <line x1=\"18.28\" y1=\"17.28\" x2=\"8.67\" y2=\"7.67\"/>\n  </g>\n  <circle cx=\"32\" cy=\"31\" r=\"16.8\" fill=\"#ffd23f\" stroke=\"#f3ecdf\" stroke-width=\"3.2\"/>\n    <g fill=\"#f3ecdf\"><circle cx=\"26.8\" cy=\"29.2\" r=\"1.8\"/><circle cx=\"37.2\" cy=\"29.2\" r=\"1.8\"/></g>\n    <path d=\"M24.5 34Q32 40.8 39.5 34\" fill=\"none\" stroke=\"#f3ecdf\" stroke-width=\"2.7\" stroke-linecap=\"round\"/>\n    <ellipse cx=\"21.2\" cy=\"33.2\" rx=\"3.2\" ry=\"2.1\" fill=\"#ff6a2b\" opacity=\".55\"/>\n    <ellipse cx=\"42.8\" cy=\"33.2\" rx=\"3.2\" ry=\"2.1\" fill=\"#ff6a2b\" opacity=\".55\"/>\n</svg>\n",
+      "mark-compact.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Sunnyside\">\n  <defs>\n    <clipPath id=\"ss-mark-compact-tile\"><path d=\"M19 2H45A17 17 0 0 1 62 19V45A17 17 0 0 1 45 62H19A17 17 0 0 1 2 45V19A17 17 0 0 1 19 2Z\"/></clipPath>\n  </defs>\n  <path d=\"M19 2H45A17 17 0 0 1 62 19V45A17 17 0 0 1 45 62H19A17 17 0 0 1 2 45V19A17 17 0 0 1 19 2Z\" fill=\"#3d53d6\" stroke=\"#191a2e\" stroke-width=\"3.2\"/>\n  <g clip-path=\"url(#ss-mark-compact-tile)\" stroke=\"#191a2e\" stroke-width=\"3.2\" stroke-linecap=\"round\">\n      <line x1=\"32.0\" y1=\"11.6\" x2=\"32.0\" y2=\"-2.0\"/>\n      <line x1=\"45.72\" y1=\"17.28\" x2=\"55.33\" y2=\"7.67\"/>\n      <line x1=\"51.4\" y1=\"31.0\" x2=\"65.0\" y2=\"31.0\"/>\n      <line x1=\"45.72\" y1=\"44.72\" x2=\"55.33\" y2=\"54.33\"/>\n      <line x1=\"32.0\" y1=\"50.4\" x2=\"32.0\" y2=\"64.0\"/>\n      <line x1=\"18.28\" y1=\"44.72\" x2=\"8.67\" y2=\"54.33\"/>\n      <line x1=\"12.6\" y1=\"31.0\" x2=\"-1.0\" y2=\"31.0\"/>\n      <line x1=\"18.28\" y1=\"17.28\" x2=\"8.67\" y2=\"7.67\"/>\n  </g>\n  <circle cx=\"32\" cy=\"31\" r=\"16.8\" fill=\"#ffd23f\" stroke=\"#191a2e\" stroke-width=\"3.2\"/>\n    <g fill=\"#191a2e\"><circle cx=\"26.8\" cy=\"29.2\" r=\"1.8\"/><circle cx=\"37.2\" cy=\"29.2\" r=\"1.8\"/></g>\n    <path d=\"M24.5 34Q32 40.8 39.5 34\" fill=\"none\" stroke=\"#191a2e\" stroke-width=\"2.7\" stroke-linecap=\"round\"/>\n    <ellipse cx=\"21.2\" cy=\"33.2\" rx=\"3.2\" ry=\"2.1\" fill=\"#ff6a2b\" opacity=\".55\"/>\n    <ellipse cx=\"42.8\" cy=\"33.2\" rx=\"3.2\" ry=\"2.1\" fill=\"#ff6a2b\" opacity=\".55\"/>\n</svg>\n",
+      "mark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Sunnyside\">\n  <defs>\n    <clipPath id=\"ss-mark-tile\"><path d=\"M19 3H45A16 16 0 0 1 61 19V45A16 16 0 0 1 45 61H19A16 16 0 0 1 3 45V19A16 16 0 0 1 19 3Z\"/></clipPath>\n  </defs>\n  <path d=\"M19 3H45A16 16 0 0 1 61 19V45A16 16 0 0 1 45 61H19A16 16 0 0 1 3 45V19A16 16 0 0 1 19 3Z\" transform=\"translate(2.5 2.5)\" fill=\"#f3ecdf\"/>\n  <path d=\"M19 3H45A16 16 0 0 1 61 19V45A16 16 0 0 1 45 61H19A16 16 0 0 1 3 45V19A16 16 0 0 1 19 3Z\" fill=\"#3d53d6\" stroke=\"#f3ecdf\" stroke-width=\"2.6\"/>\n  <g clip-path=\"url(#ss-mark-tile)\" stroke=\"#f3ecdf\" stroke-width=\"2.6\" stroke-linecap=\"round\">\n      <line x1=\"31.0\" y1=\"10.1\" x2=\"31.0\" y2=\"-2.5\"/>\n      <line x1=\"40.7\" y1=\"12.7\" x2=\"47.0\" y2=\"1.79\"/>\n      <line x1=\"47.8\" y1=\"19.8\" x2=\"58.71\" y2=\"13.5\"/>\n      <line x1=\"50.4\" y1=\"29.5\" x2=\"63.0\" y2=\"29.5\"/>\n      <line x1=\"47.8\" y1=\"39.2\" x2=\"58.71\" y2=\"45.5\"/>\n      <line x1=\"40.7\" y1=\"46.3\" x2=\"47.0\" y2=\"57.21\"/>\n      <line x1=\"31.0\" y1=\"48.9\" x2=\"31.0\" y2=\"61.5\"/>\n      <line x1=\"21.3\" y1=\"46.3\" x2=\"15.0\" y2=\"57.21\"/>\n      <line x1=\"14.2\" y1=\"39.2\" x2=\"3.29\" y2=\"45.5\"/>\n      <line x1=\"11.6\" y1=\"29.5\" x2=\"-1.0\" y2=\"29.5\"/>\n      <line x1=\"14.2\" y1=\"19.8\" x2=\"3.29\" y2=\"13.5\"/>\n      <line x1=\"21.3\" y1=\"12.7\" x2=\"15.0\" y2=\"1.79\"/>\n  </g>\n  <circle cx=\"31\" cy=\"29.5\" r=\"16.5\" fill=\"#ffd23f\" stroke=\"#f3ecdf\" stroke-width=\"2.6\"/>\n    <g fill=\"#f3ecdf\"><rect x=\"24.2\" y=\"24.5\" width=\"2.6\" height=\"6.4\" rx=\"1.3\"/><rect x=\"35.2\" y=\"24.5\" width=\"2.6\" height=\"6.4\" rx=\"1.3\"/></g>\n    <path d=\"M23.5 32.5Q31 39.3 38.5 32.5\" fill=\"none\" stroke=\"#f3ecdf\" stroke-width=\"2.7\" stroke-linecap=\"round\"/>\n    <ellipse cx=\"20.2\" cy=\"31.7\" rx=\"3.2\" ry=\"2.1\" fill=\"#ff6a2b\" opacity=\".55\"/>\n    <ellipse cx=\"41.8\" cy=\"31.7\" rx=\"3.2\" ry=\"2.1\" fill=\"#ff6a2b\" opacity=\".55\"/>\n</svg>\n",
+      "mark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Sunnyside\">\n  <defs>\n    <clipPath id=\"ss-mark-tile\"><path d=\"M19 3H45A16 16 0 0 1 61 19V45A16 16 0 0 1 45 61H19A16 16 0 0 1 3 45V19A16 16 0 0 1 19 3Z\"/></clipPath>\n  </defs>\n  <path d=\"M19 3H45A16 16 0 0 1 61 19V45A16 16 0 0 1 45 61H19A16 16 0 0 1 3 45V19A16 16 0 0 1 19 3Z\" transform=\"translate(2.5 2.5)\" fill=\"#191a2e\"/>\n  <path d=\"M19 3H45A16 16 0 0 1 61 19V45A16 16 0 0 1 45 61H19A16 16 0 0 1 3 45V19A16 16 0 0 1 19 3Z\" fill=\"#3d53d6\" stroke=\"#191a2e\" stroke-width=\"2.6\"/>\n  <g clip-path=\"url(#ss-mark-tile)\" stroke=\"#191a2e\" stroke-width=\"2.6\" stroke-linecap=\"round\">\n      <line x1=\"31.0\" y1=\"10.1\" x2=\"31.0\" y2=\"-2.5\"/>\n      <line x1=\"40.7\" y1=\"12.7\" x2=\"47.0\" y2=\"1.79\"/>\n      <line x1=\"47.8\" y1=\"19.8\" x2=\"58.71\" y2=\"13.5\"/>\n      <line x1=\"50.4\" y1=\"29.5\" x2=\"63.0\" y2=\"29.5\"/>\n      <line x1=\"47.8\" y1=\"39.2\" x2=\"58.71\" y2=\"45.5\"/>\n      <line x1=\"40.7\" y1=\"46.3\" x2=\"47.0\" y2=\"57.21\"/>\n      <line x1=\"31.0\" y1=\"48.9\" x2=\"31.0\" y2=\"61.5\"/>\n      <line x1=\"21.3\" y1=\"46.3\" x2=\"15.0\" y2=\"57.21\"/>\n      <line x1=\"14.2\" y1=\"39.2\" x2=\"3.29\" y2=\"45.5\"/>\n      <line x1=\"11.6\" y1=\"29.5\" x2=\"-1.0\" y2=\"29.5\"/>\n      <line x1=\"14.2\" y1=\"19.8\" x2=\"3.29\" y2=\"13.5\"/>\n      <line x1=\"21.3\" y1=\"12.7\" x2=\"15.0\" y2=\"1.79\"/>\n  </g>\n  <circle cx=\"31\" cy=\"29.5\" r=\"16.5\" fill=\"#ffd23f\" stroke=\"#191a2e\" stroke-width=\"2.6\"/>\n    <g fill=\"#191a2e\"><rect x=\"24.2\" y=\"24.5\" width=\"2.6\" height=\"6.4\" rx=\"1.3\"/><rect x=\"35.2\" y=\"24.5\" width=\"2.6\" height=\"6.4\" rx=\"1.3\"/></g>\n    <path d=\"M23.5 32.5Q31 39.3 38.5 32.5\" fill=\"none\" stroke=\"#191a2e\" stroke-width=\"2.7\" stroke-linecap=\"round\"/>\n    <ellipse cx=\"20.2\" cy=\"31.7\" rx=\"3.2\" ry=\"2.1\" fill=\"#ff6a2b\" opacity=\".55\"/>\n    <ellipse cx=\"41.8\" cy=\"31.7\" rx=\"3.2\" ry=\"2.1\" fill=\"#ff6a2b\" opacity=\".55\"/>\n</svg>\n",
+      "wordmark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-3.65 -21.25 116.15 33.1\" role=\"img\" aria-label=\"Sunnyside\">\n  <g transform=\"skewX(-9)\" fill=\"none\" stroke=\"#fffaf1\" stroke-width=\"3.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M0 -1C1.95 -2 3.66 -7 5.37 -10.2C6.83 -8 9.03 -6 9.03 -3.6C9.03 -1.2 6.83 0 4.39 0C2.44 0 1.22 -0.6 0.73 -1.6C1.22 -0.6 2.44 0 4.39 0C6.83 0 8.3 -0.8 10.25 -1L11.25 -1C12.71 -1.6 13.2 -6 13.44 -9.6L13.44 -3.6C13.44 -1 14.91 0 16.86 0C18.81 0 20.28 -1.4 20.52 -4L20.52 -9.8L20.52 -3C20.52 -0.8 21.74 -1 23.45 -1L24.45 -1C25.91 -1.6 26.4 -6 26.64 -9.6L26.64 -1L26.64 -5.6C27.38 -8.6 28.6 -10 30.3 -10C32.26 -10 33.23 -9 33.23 -7L33.23 -3C33.23 -0.8 34.45 -1 36.16 -1L37.16 -1C38.62 -1.6 39.11 -6 39.36 -9.6L39.36 -1L39.36 -5.6C40.09 -8.6 41.31 -10 43.02 -10C44.97 -10 45.94 -9 45.94 -7L45.94 -3C45.94 -0.8 47.16 -1 48.87 -1L49.87 -1C51.34 -1.6 51.82 -6 52.07 -9.6L52.07 -3.6C52.07 -1 53.53 0 55.48 0C57.44 0 58.9 -1.4 59.14 -4L59.14 -9.8L59.14 4.4C59.14 9 56.7 9.6 55 9.6C52.31 9.6 51.58 7.6 53.29 6C55.48 4 58.9 1.6 61.58 -1L62.58 -1C64.54 -2 66.24 -7 67.95 -10.2C69.42 -8 71.61 -6 71.61 -3.6C71.61 -1.2 69.42 0 66.98 0C65.02 0 63.8 -0.6 63.32 -1.6C63.8 -0.6 65.02 0 66.98 0C69.42 0 70.88 -0.8 72.83 -1L73.83 -1C75.3 -1.4 76.27 -6 76.52 -10L76.52 -3C76.52 -0.8 77.98 -1 79.93 -1L80.93 -1C82.64 -1.4 82.64 -9.6 86.18 -10C83.98 -10 82.15 -7.8 82.15 -5C82.15 -2.2 83.98 0 86.18 0C88.37 0 90.2 -2.2 90.2 -5L90.45 -19L90.45 -3C90.45 -0.8 91.67 -1 93.38 -1L94.38 -1C98.52 -2.4 104.14 -4.4 104.14 -7.6C104.14 -9.4 102.43 -10.4 100.23 -10.4C97.06 -10.4 95.35 -7.8 95.35 -5C95.35 -1.8 97.55 0 100.48 0C102.67 0 104.14 -1 105.84 -1\"/>\n    <path d=\"M76.76 -15.2L76.88 -15.3\"/>\n  </g>\n</svg>\n",
+      "wordmark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-3.65 -21.25 116.15 33.1\" role=\"img\" aria-label=\"Sunnyside\">\n  <g transform=\"skewX(-9)\" fill=\"none\" stroke=\"#191a2e\" stroke-width=\"3.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M0 -1C1.95 -2 3.66 -7 5.37 -10.2C6.83 -8 9.03 -6 9.03 -3.6C9.03 -1.2 6.83 0 4.39 0C2.44 0 1.22 -0.6 0.73 -1.6C1.22 -0.6 2.44 0 4.39 0C6.83 0 8.3 -0.8 10.25 -1L11.25 -1C12.71 -1.6 13.2 -6 13.44 -9.6L13.44 -3.6C13.44 -1 14.91 0 16.86 0C18.81 0 20.28 -1.4 20.52 -4L20.52 -9.8L20.52 -3C20.52 -0.8 21.74 -1 23.45 -1L24.45 -1C25.91 -1.6 26.4 -6 26.64 -9.6L26.64 -1L26.64 -5.6C27.38 -8.6 28.6 -10 30.3 -10C32.26 -10 33.23 -9 33.23 -7L33.23 -3C33.23 -0.8 34.45 -1 36.16 -1L37.16 -1C38.62 -1.6 39.11 -6 39.36 -9.6L39.36 -1L39.36 -5.6C40.09 -8.6 41.31 -10 43.02 -10C44.97 -10 45.94 -9 45.94 -7L45.94 -3C45.94 -0.8 47.16 -1 48.87 -1L49.87 -1C51.34 -1.6 51.82 -6 52.07 -9.6L52.07 -3.6C52.07 -1 53.53 0 55.48 0C57.44 0 58.9 -1.4 59.14 -4L59.14 -9.8L59.14 4.4C59.14 9 56.7 9.6 55 9.6C52.31 9.6 51.58 7.6 53.29 6C55.48 4 58.9 1.6 61.58 -1L62.58 -1C64.54 -2 66.24 -7 67.95 -10.2C69.42 -8 71.61 -6 71.61 -3.6C71.61 -1.2 69.42 0 66.98 0C65.02 0 63.8 -0.6 63.32 -1.6C63.8 -0.6 65.02 0 66.98 0C69.42 0 70.88 -0.8 72.83 -1L73.83 -1C75.3 -1.4 76.27 -6 76.52 -10L76.52 -3C76.52 -0.8 77.98 -1 79.93 -1L80.93 -1C82.64 -1.4 82.64 -9.6 86.18 -10C83.98 -10 82.15 -7.8 82.15 -5C82.15 -2.2 83.98 0 86.18 0C88.37 0 90.2 -2.2 90.2 -5L90.45 -19L90.45 -3C90.45 -0.8 91.67 -1 93.38 -1L94.38 -1C98.52 -2.4 104.14 -4.4 104.14 -7.6C104.14 -9.4 102.43 -10.4 100.23 -10.4C97.06 -10.4 95.35 -7.8 95.35 -5C95.35 -1.8 97.55 0 100.48 0C102.67 0 104.14 -1 105.84 -1\"/>\n    <path d=\"M76.76 -15.2L76.88 -15.3\"/>\n  </g>\n</svg>\n"
+    },
+    "castSvgs": {
+      "bolt.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Arc companion mark\">\n  <path d=\"M12 44a20 20 0 0 1 40 0h-8a12 12 0 0 0-24 0h-8z\" fill=\"#191a2e\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "burst.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Arc companion mark\">\n  <path d=\"M12 44a20 20 0 0 1 40 0h-8a12 12 0 0 0-24 0h-8z\" fill=\"#191a2e\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "daisy.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Arc companion mark\">\n  <path d=\"M12 44a20 20 0 0 1 40 0h-8a12 12 0 0 0-24 0h-8z\" fill=\"#191a2e\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "heart.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Arc companion mark\">\n  <path d=\"M12 44a20 20 0 0 1 40 0h-8a12 12 0 0 0-24 0h-8z\" fill=\"#191a2e\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "smiley.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Arc companion mark\">\n  <path d=\"M12 44a20 20 0 0 1 40 0h-8a12 12 0 0 0-24 0h-8z\" fill=\"#191a2e\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "sun.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Arc companion mark\">\n  <path d=\"M12 44a20 20 0 0 1 40 0h-8a12 12 0 0 0-24 0h-8z\" fill=\"#191a2e\" fill-rule=\"evenodd\"/>\n</svg>\n"
+    },
+    "boardNote": "Board verified at 3000x2250 WebP <= 750KB; historical Playwright/photographic boards retain their custom visual composition."
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "name": "Manifest",
+  "slug": "manifest",
+  "namespace": "--mf-",
+  "case": "19",
+  "polarity": "light",
+  "collection": "press",
+  "fonts": {
+    "display": "Archivo",
+    "reading": "Instrument Sans",
+    "mono": "DM Mono"
+  },
+  "primitives": [
+    {
+      "name": "stock",
+      "value": "#F4EDE0",
+      "role": "Waybill paper — the default page ground"
+    },
+    {
+      "name": "chalk",
+      "value": "#FCFAF4",
+      "role": "Reading plate lifted off the stock"
+    },
+    {
+      "name": "kraft",
+      "value": "#D8BC93",
+      "role": "Corrugated carton — fields, bands, the mark"
+    },
+    {
+      "name": "kraft-deep",
+      "value": "#B9905F",
+      "role": "A carton edge in shadow — rules and hatching"
+    },
+    {
+      "name": "brick",
+      "value": "#A6382A",
+      "role": "Brick oxide — the one warm signal"
+    },
+    {
+      "name": "brick-deep",
+      "value": "#7A271D",
+      "role": "Pressed brick — fail states and stamps"
+    },
+    {
+      "name": "indigo",
+      "value": "#2F4A6B",
+      "role": "Workwear chambray — secondary ink"
+    },
+    {
+      "name": "indigo-deep",
+      "value": "#1B2C42",
+      "role": "Night depot — inverted bands"
+    },
+    {
+      "name": "transit",
+      "value": "#3E6B4E",
+      "role": "Delivered / cleared status only"
+    },
+    {
+      "name": "ink",
+      "value": "#1A1714",
+      "role": "Warm lampblack — type, marks, rules"
+    }
+  ],
+  "synthesis": {
+    "essence": "Every parcel leaves a paper trail.",
+    "oneSentence": "A logistics identity built from corrugated kraft, brick oxide and chambray indigo: a carton whose negative space is the outbound arrow, one waybill ledger, and a contrast table that prints the pairs it fails.",
+    "surface": "paper & ink",
+    "material": "paper & ink",
+    "edge": "1px hairline",
+    "track": "CONSTRUCTED"
+  },
+  "mark": {
+    "geometry": "custom-shipped-svg",
+    "wordmark": "MANIFEST"
+  },
+  "overrides": {
+    "reason": "Retrofitted v7.0 case (manifest) — preserves exact shipped marks, CSS scopes, token schema, and editorial DESIGN.md without redesign.",
+    "deviations": [
+      "hand-tuned brand SVGs & wordmarks preserved from shipped case",
+      "6-mark companion cast SVGs preserved",
+      "shipped DESIGN.md narrative & contrast/CVD tables preserved",
+      "legacy token schema & multi-layer CSS preserved without redesign",
+      "canonical tokens.json lives in src/features/<slug>/ only (no public copy)"
+    ],
+    "skipGeneratedFields": true,
+    "skipBrandkitHtml": false,
+    "publicTokensCopy": false,
+    "tokensJson": {
+      "meta": {
+        "slug": "manifest",
+        "name": "Manifest",
+        "version": "V1.0",
+        "track": "CONSTRUCTED",
+        "primaryAccent": "brick",
+        "essence": "Every parcel leaves a paper trail.",
+        "promise": "A logistics identity built from corrugated kraft, brick oxide and chambray indigo: a carton whose negative space is the outbound arrow, one waybill ledger, and a contrast table that prints the pairs it fails.",
+        "case": "19",
+        "namespace": "--mf-",
+        "polarity": "light",
+        "legacy": true
+      },
+      "primitives": [
+        {
+          "name": "stock",
+          "value": "#F4EDE0",
+          "oklch": "oklch(0.945 0.014 82)",
+          "role": "Waybill paper — the default page ground"
+        },
+        {
+          "name": "chalk",
+          "value": "#FCFAF4",
+          "oklch": "oklch(0.984 0.008 84)",
+          "role": "Reading plate lifted off the stock"
+        },
+        {
+          "name": "kraft",
+          "value": "#D8BC93",
+          "oklch": "oklch(0.800 0.055 78)",
+          "role": "Corrugated carton — fields, bands, the mark"
+        },
+        {
+          "name": "kraft-deep",
+          "value": "#B9905F",
+          "oklch": "oklch(0.688 0.072 71)",
+          "role": "A carton edge in shadow — rules and hatching"
+        },
+        {
+          "name": "brick",
+          "value": "#A6382A",
+          "oklch": "oklch(0.512 0.148 33)",
+          "role": "Brick oxide — the one warm signal"
+        },
+        {
+          "name": "brick-deep",
+          "value": "#7A271D",
+          "oklch": "oklch(0.396 0.118 32)",
+          "role": "Pressed brick — fail states and stamps"
+        },
+        {
+          "name": "indigo",
+          "value": "#2F4A6B",
+          "oklch": "oklch(0.398 0.062 253)",
+          "role": "Workwear chambray — secondary ink"
+        },
+        {
+          "name": "indigo-deep",
+          "value": "#1B2C42",
+          "oklch": "oklch(0.290 0.048 254)",
+          "role": "Night depot — inverted bands"
+        },
+        {
+          "name": "transit",
+          "value": "#3E6B4E",
+          "oklch": "oklch(0.477 0.078 152)",
+          "role": "Delivered / cleared status only"
+        },
+        {
+          "name": "ink",
+          "value": "#1A1714",
+          "oklch": "oklch(0.208 0.008 66)",
+          "role": "Warm lampblack — type, marks, rules"
+        }
+      ],
+      "contrast": [
+        {
+          "a": "ink",
+          "b": "stock",
+          "note": "Body and headings on the waybill ground",
+          "kind": "text",
+          "ratio": 15.33,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "ink",
+          "b": "chalk",
+          "note": "Body on the lifted reading plate",
+          "kind": "text",
+          "ratio": 17.1,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "ink",
+          "b": "kraft",
+          "note": "Type over a carton field",
+          "kind": "text",
+          "ratio": 9.8,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "chalk",
+          "b": "brick",
+          "note": "Type on the oxide signal",
+          "kind": "text",
+          "ratio": 6.25,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "stock",
+          "b": "ink",
+          "note": "Reverse type on lampblack",
+          "kind": "text",
+          "ratio": 15.33,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "chalk",
+          "b": "indigo",
+          "note": "Reverse type on chambray",
+          "kind": "text",
+          "ratio": 8.7,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "chalk",
+          "b": "indigo-deep",
+          "note": "The night-depot band",
+          "kind": "text",
+          "ratio": 13.54,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "indigo",
+          "b": "stock",
+          "note": "Secondary ink, links, captions",
+          "kind": "text",
+          "ratio": 7.8,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "brick",
+          "b": "stock",
+          "note": "The signal as a 14px label",
+          "kind": "text",
+          "ratio": 5.6,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "brick-deep",
+          "b": "stock",
+          "note": "Error text and stamps",
+          "kind": "text",
+          "ratio": 8.45,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "transit",
+          "b": "stock",
+          "note": "Delivered status label",
+          "kind": "text",
+          "ratio": 5.28,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "ink",
+          "b": "kraft-deep",
+          "note": "Type over a shadowed carton edge",
+          "kind": "text",
+          "ratio": 6.13,
+          "pass": true,
+          "job": "Text at any size"
+        },
+        {
+          "a": "kraft",
+          "b": "chalk",
+          "note": "Carton field on paper — fill only",
+          "kind": "graphic",
+          "ratio": 1.74,
+          "pass": false,
+          "job": "Graphic only — never type"
+        },
+        {
+          "a": "brick",
+          "b": "ink",
+          "note": "Oxide on lampblack — graphic only",
+          "kind": "graphic",
+          "ratio": 2.74,
+          "pass": false,
+          "job": "Graphic only — never type"
+        },
+        {
+          "a": "transit",
+          "b": "kraft",
+          "note": "Status on carton — graphic only",
+          "kind": "graphic",
+          "ratio": 3.37,
+          "pass": true,
+          "job": "Rules, fills, graphic marks"
+        },
+        {
+          "a": "stock",
+          "b": "kraft",
+          "note": "Paper on carton — rules, never type",
+          "kind": "graphic",
+          "ratio": 1.56,
+          "pass": false,
+          "job": "Graphic only — never type"
+        }
+      ],
+      "type": [
+        {
+          "name": "font-display",
+          "value": "'Archivo', sans-serif",
+          "family": "Archivo"
+        },
+        {
+          "name": "font-reading",
+          "value": "'Instrument Sans', sans-serif",
+          "family": "Instrument Sans"
+        },
+        {
+          "name": "font-mono",
+          "value": "'DM Mono', monospace",
+          "family": "DM Mono"
+        }
+      ]
+    },
+    "tokensCss": "/* Manifest — case 19. Layer 1 primitives never flip; layer 2 is the scope. */\n.mf-scope {\n  --mf-stock: #F4EDE0; /* oklch(0.945 0.014 82) */\n  --mf-chalk: #FCFAF4; /* oklch(0.984 0.008 84) */\n  --mf-kraft: #D8BC93; /* oklch(0.800 0.055 78) */\n  --mf-kraft-deep: #B9905F; /* oklch(0.688 0.072 71) */\n  --mf-brick: #A6382A; /* oklch(0.512 0.148 33) */\n  --mf-brick-deep: #7A271D; /* oklch(0.396 0.118 32) */\n  --mf-indigo: #2F4A6B; /* oklch(0.398 0.062 253) */\n  --mf-indigo-deep: #1B2C42; /* oklch(0.290 0.048 254) */\n  --mf-transit: #3E6B4E; /* oklch(0.477 0.078 152) */\n  --mf-ink: #1A1714; /* oklch(0.208 0.008 66) */\n\n  /* 2 · semantic scope — daylight kraft is the default */\n  --mf-surface-page: var(--mf-stock);\n  --mf-surface-plate: var(--mf-chalk);\n  --mf-surface-field: var(--mf-kraft);\n  --mf-surface-invert: var(--mf-ink);\n  --mf-text-primary: var(--mf-ink);\n  --mf-text-secondary: var(--mf-indigo);\n  --mf-text-invert: var(--mf-chalk);\n  --mf-signal: var(--mf-brick);\n  --mf-signal-deep: var(--mf-brick-deep);\n  --mf-status-ok: var(--mf-transit);\n  --mf-line-strong: color-mix(in srgb, var(--mf-ink) 82%, transparent);\n  --mf-line-subtle: color-mix(in srgb, var(--mf-ink) 16%, transparent);\n\n  /* 3 · component tokens — the only layer that knows a recipe */\n  --mf-btn-bg: var(--mf-ink);\n  --mf-btn-text: var(--mf-chalk);\n  --mf-btn-bg-hover: var(--mf-signal);\n  --mf-chip-border: var(--mf-line-subtle);\n  --mf-field-border: color-mix(in srgb, var(--mf-ink) 34%, transparent);\n  --mf-field-bg: var(--mf-chalk);\n\n  /* type */\n  --mf-font-display: 'Archivo', 'Helvetica Neue', system-ui, sans-serif;\n  --mf-font-reading: 'Instrument Sans', 'Archivo', system-ui, sans-serif;\n  --mf-font-mono: 'DM Mono', 'IBM Plex Mono', ui-monospace, monospace;\n\n  /* physics: printed, not rounded */\n  --mf-radius: 0px;\n  --mf-radius-plate: 3px;\n  --mf-rule: 1px;\n  --mf-seam: 4px;\n  --mf-ease: cubic-bezier(0.22, 0.61, 0.36, 1);\n}\n",
+    "designMd": "---\nversion: alpha\nname: \"Manifest\"\ndescription: \"A logistics identity built from corrugated kraft, brick oxide and chambray indigo: a carton whose negative space is the outbound arrow, one waybill ledger, and a contrast table that prints the pairs it fails.\"\ncolors:\n  stock: \"#F4EDE0\"\n  chalk: \"#FCFAF4\"\n  kraft: \"#D8BC93\"\n  kraft-deep: \"#B9905F\"\n  brick: \"#A6382A\"\n  brick-deep: \"#7A271D\"\n  indigo: \"#2F4A6B\"\n  indigo-deep: \"#1B2C42\"\n  transit: \"#3E6B4E\"\n  ink: \"#1A1714\"\n  primary: \"#1A1714\"\n  neutral: \"#FCFAF4\"\n  tertiary: \"#A6382A\"\n  secondary: \"#1B2C42\"\ntypography:\n  font-display:\n    fontFamily: \"Archivo\"\n  font-reading:\n    fontFamily: \"Instrument Sans\"\n  font-mono:\n    fontFamily: \"DM Mono\"\n---\n\n# Manifest\n\n## Overview\n\nA logistics identity built from corrugated kraft, brick oxide and chambray indigo: a carton whose negative space is the outbound arrow, one waybill ledger, and a contrast table that prints the pairs it fails.\n\nGenerated from `src/features/manifest/tokens.json` (or `features/manifest/tokens.json`); edit the spec or tokens, not this file.\n\n## Colors\n\n- **stock (#F4EDE0):** Waybill paper — the default page ground\n- **chalk (#FCFAF4):** Reading plate lifted off the stock\n- **kraft (#D8BC93):** Corrugated carton — fields, bands, the mark\n- **kraft-deep (#B9905F):** A carton edge in shadow — rules and hatching\n- **brick (#A6382A):** Brick oxide — the one warm signal\n- **brick-deep (#7A271D):** Pressed brick — fail states and stamps\n- **indigo (#2F4A6B):** Workwear chambray — secondary ink\n- **indigo-deep (#1B2C42):** Night depot — inverted bands\n- **transit (#3E6B4E):** Delivered / cleared status only\n- **ink (#1A1714):** Warm lampblack — type, marks, rules\n\n## Typography\n\n- **font-display:** Archivo\n- **font-reading:** Instrument Sans\n- **font-mono:** DM Mono\n\n## Honest Contrast Ledger\n\n16 pairs computed from hex (4 published FAIL pair(s) < 4.5:1):\n\n| Pair | Ratio | Verdict | Permitted Job |\n|---|---:|---|---|\n| ink on stock (`#1A1714` on `#F4EDE0`) | 15.33:1 | PASS | Text at any size |\n| ink on chalk (`#1A1714` on `#FCFAF4`) | 17.10:1 | PASS | Text at any size |\n| ink on kraft (`#1A1714` on `#D8BC93`) | 9.80:1 | PASS | Text at any size |\n| chalk on brick (`#FCFAF4` on `#A6382A`) | 6.25:1 | PASS | Text at any size |\n| stock on ink (`#F4EDE0` on `#1A1714`) | 15.33:1 | PASS | Text at any size |\n| chalk on indigo (`#FCFAF4` on `#2F4A6B`) | 8.70:1 | PASS | Text at any size |\n| chalk on indigo-deep (`#FCFAF4` on `#1B2C42`) | 13.54:1 | PASS | Text at any size |\n| indigo on stock (`#2F4A6B` on `#F4EDE0`) | 7.80:1 | PASS | Text at any size |\n| brick on stock (`#A6382A` on `#F4EDE0`) | 5.60:1 | PASS | Text at any size |\n| brick-deep on stock (`#7A271D` on `#F4EDE0`) | 8.45:1 | PASS | Text at any size |\n| transit on stock (`#3E6B4E` on `#F4EDE0`) | 5.28:1 | PASS | Text at any size |\n| ink on kraft-deep (`#1A1714` on `#B9905F`) | 6.13:1 | PASS | Text at any size |\n| kraft on chalk (`#D8BC93` on `#FCFAF4`) | 1.74:1 | FAIL | Graphic only — never type |\n| brick on ink (`#A6382A` on `#1A1714`) | 2.74:1 | FAIL | Graphic only — never type |\n| transit on kraft (`#3E6B4E` on `#D8BC93`) | 3.37:1 | FAIL | Rules, fills, graphic marks |\n| stock on kraft (`#F4EDE0` on `#D8BC93`) | 1.56:1 | FAIL | Graphic only — never type |\n\n## CVD Safety Gate\n\nDeuteranopia, Protanopia, and Tritanopia simulated in OKLab across 2 pair(s) (threshold: ΔE_OK ≥ 0.045). Minimum ΔE_OK = **0.284** — **PASS**.\n\n| Pair | Deuteranopia ΔE_OK | Protanopia ΔE_OK | Tritanopia ΔE_OK | Min ΔE_OK | Status |\n|---|---:|---:|---:|---:|---|\n| Accent vs Ink | 0.298 | 0.284 | 0.316 | 0.284 | PASS |\n| Accent vs Ground | 0.454 | 0.469 | 0.467 | 0.454 | PASS |\n\n",
+    "svgs": {
+      "glyph.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Manifest glyph\">\n<g fill=\"#1A1714\"><path fill-rule=\"evenodd\" d=\"M6 10H58V20H6Z M6 24H58V58H6Z\"/></g>\n</svg>\n",
+      "icon.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Manifest app icon\">\n<rect width=\"64\" height=\"64\" fill=\"#1A1714\"/><g transform=\"translate(6 6) scale(0.8125)\" fill=\"#D8BC93\"><path fill-rule=\"evenodd\" d=\"M6 10H58V20H6Z M6 24H58V58H6Z M32 28L45 42H37V54H27V42H19Z\"/></g>\n</svg>\n",
+      "lockup-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 288 64\" width=\"288\" height=\"64\" role=\"img\" aria-label=\"Manifest lockup\">\n<g transform=\"translate(0 8) scale(0.75)\" fill=\"#D8BC93\"><path fill-rule=\"evenodd\" d=\"M6 10H58V20H6Z M6 24H58V58H6Z M32 28L45 42H37V54H27V42H19Z\"/></g><g transform=\"translate(64 16) scale(0.0427)\"><g fill=\"#F4EDE0\"><path transform=\"translate(20.00 718.00) scale(1 -1)\" d=\"M76 0V686H303L401 335Q407 316 413.0 290.0Q419 264 425.5 238.5Q432 213 436 193H444Q446 210 451.0 233.5Q456 257 462.0 284.0Q468 311 475 336L573 686H796V0H649V325Q649 370 649.5 415.5Q650 461 651.5 495.0Q653 529 653 539H645Q643 528 635.5 498.5Q628 469 619.5 436.0Q611 403 604 379L497 0H367L259 378Q253 399 245.5 427.5Q238 456 231.5 486.5Q225 517 219 539H211Q212 512 213.0 474.5Q214 437 215.0 397.5Q216 358 216 325V0Z\"/>\n    <path transform=\"translate(862.00 718.00) scale(1 -1)\" d=\"M6 0 270 686H454L718 0H557L508 135H209L160 0ZM252 255H465L404 424Q400 435 394.5 450.5Q389 466 383.0 485.0Q377 504 371.5 522.5Q366 541 361 556H355Q350 537 342.0 511.5Q334 486 326.0 462.5Q318 439 313 424Z\"/>\n    <path transform=\"translate(1556.00 718.00) scale(1 -1)\" d=\"M76 0V686H213L489 316Q495 309 504.0 296.5Q513 284 521.0 272.0Q529 260 532 253H537Q537 270 537.0 286.5Q537 303 537 316V686H678V0H541L259 379Q249 393 238.0 410.0Q227 427 222 436H217Q217 421 217.0 406.5Q217 392 217 379V0Z\"/>\n    <path transform=\"translate(2280.00 718.00) scale(1 -1)\" d=\"M76 0V686H225V0Z\"/>\n    <path transform=\"translate(2551.00 718.00) scale(1 -1)\" d=\"M76 0V686H582V564H225V394H544V273H225V0Z\"/>\n    <path transform=\"translate(3143.00 718.00) scale(1 -1)\" d=\"M76 0V686H624V564H226V411H578V290H226V123H630V0Z\"/>\n    <path transform=\"translate(3796.00 718.00) scale(1 -1)\" d=\"M343 -12Q283 -12 229.0 0.0Q175 12 133.5 38.5Q92 65 68.5 105.5Q45 146 45 204Q45 209 45.0 214.5Q45 220 46 223H194Q193 220 193.0 215.0Q193 210 193 206Q193 174 210.5 152.0Q228 130 262.0 119.0Q296 108 341 108Q370 108 392.5 111.5Q415 115 432.5 121.5Q450 128 461.5 137.0Q473 146 478.5 158.0Q484 170 484 185Q484 212 466.5 229.0Q449 246 418.5 258.0Q388 270 350.0 280.0Q312 290 272.0 300.5Q232 311 194.0 326.5Q156 342 126.0 364.0Q96 386 78.0 420.0Q60 454 60 502Q60 553 81.5 590.0Q103 627 142.0 651.0Q181 675 232.0 686.5Q283 698 343 698Q399 698 449.0 686.5Q499 675 537.0 650.0Q575 625 596.5 587.0Q618 549 618 497V485H473V493Q473 520 457.0 539.0Q441 558 412.0 569.0Q383 580 344 580Q302 580 272.5 572.0Q243 564 227.5 548.5Q212 533 212 512Q212 488 229.5 472.5Q247 457 277.5 445.5Q308 434 346.0 425.0Q384 416 424.0 405.0Q464 394 502.0 379.0Q540 364 570.0 341.5Q600 319 618.0 286.0Q636 253 636 207Q636 128 598.0 80.0Q560 32 494.0 10.0Q428 -12 343 -12Z\"/>\n    <path transform=\"translate(4445.00 718.00) scale(1 -1)\" d=\"M245 0V561H25V686H616V561H395V0Z\"/></g></g>\n</svg>\n",
+      "lockup-stacked.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 168\" width=\"240\" height=\"168\" role=\"img\" aria-label=\"Manifest lockup, stacked\">\n<g transform=\"translate(88 8)\" fill=\"#1A1714\"><path fill-rule=\"evenodd\" d=\"M6 10H58V20H6Z M6 24H58V58H6Z M32 28L45 42H37V54H27V42H19Z\"/></g><g transform=\"translate(18 104) scale(0.0402)\"><g fill=\"#1A1714\"><path transform=\"translate(20.00 718.00) scale(1 -1)\" d=\"M76 0V686H303L401 335Q407 316 413.0 290.0Q419 264 425.5 238.5Q432 213 436 193H444Q446 210 451.0 233.5Q456 257 462.0 284.0Q468 311 475 336L573 686H796V0H649V325Q649 370 649.5 415.5Q650 461 651.5 495.0Q653 529 653 539H645Q643 528 635.5 498.5Q628 469 619.5 436.0Q611 403 604 379L497 0H367L259 378Q253 399 245.5 427.5Q238 456 231.5 486.5Q225 517 219 539H211Q212 512 213.0 474.5Q214 437 215.0 397.5Q216 358 216 325V0Z\"/>\n    <path transform=\"translate(862.00 718.00) scale(1 -1)\" d=\"M6 0 270 686H454L718 0H557L508 135H209L160 0ZM252 255H465L404 424Q400 435 394.5 450.5Q389 466 383.0 485.0Q377 504 371.5 522.5Q366 541 361 556H355Q350 537 342.0 511.5Q334 486 326.0 462.5Q318 439 313 424Z\"/>\n    <path transform=\"translate(1556.00 718.00) scale(1 -1)\" d=\"M76 0V686H213L489 316Q495 309 504.0 296.5Q513 284 521.0 272.0Q529 260 532 253H537Q537 270 537.0 286.5Q537 303 537 316V686H678V0H541L259 379Q249 393 238.0 410.0Q227 427 222 436H217Q217 421 217.0 406.5Q217 392 217 379V0Z\"/>\n    <path transform=\"translate(2280.00 718.00) scale(1 -1)\" d=\"M76 0V686H225V0Z\"/>\n    <path transform=\"translate(2551.00 718.00) scale(1 -1)\" d=\"M76 0V686H582V564H225V394H544V273H225V0Z\"/>\n    <path transform=\"translate(3143.00 718.00) scale(1 -1)\" d=\"M76 0V686H624V564H226V411H578V290H226V123H630V0Z\"/>\n    <path transform=\"translate(3796.00 718.00) scale(1 -1)\" d=\"M343 -12Q283 -12 229.0 0.0Q175 12 133.5 38.5Q92 65 68.5 105.5Q45 146 45 204Q45 209 45.0 214.5Q45 220 46 223H194Q193 220 193.0 215.0Q193 210 193 206Q193 174 210.5 152.0Q228 130 262.0 119.0Q296 108 341 108Q370 108 392.5 111.5Q415 115 432.5 121.5Q450 128 461.5 137.0Q473 146 478.5 158.0Q484 170 484 185Q484 212 466.5 229.0Q449 246 418.5 258.0Q388 270 350.0 280.0Q312 290 272.0 300.5Q232 311 194.0 326.5Q156 342 126.0 364.0Q96 386 78.0 420.0Q60 454 60 502Q60 553 81.5 590.0Q103 627 142.0 651.0Q181 675 232.0 686.5Q283 698 343 698Q399 698 449.0 686.5Q499 675 537.0 650.0Q575 625 596.5 587.0Q618 549 618 497V485H473V493Q473 520 457.0 539.0Q441 558 412.0 569.0Q383 580 344 580Q302 580 272.5 572.0Q243 564 227.5 548.5Q212 533 212 512Q212 488 229.5 472.5Q247 457 277.5 445.5Q308 434 346.0 425.0Q384 416 424.0 405.0Q464 394 502.0 379.0Q540 364 570.0 341.5Q600 319 618.0 286.0Q636 253 636 207Q636 128 598.0 80.0Q560 32 494.0 10.0Q428 -12 343 -12Z\"/>\n    <path transform=\"translate(4445.00 718.00) scale(1 -1)\" d=\"M245 0V561H25V686H616V561H395V0Z\"/></g></g>\n</svg>\n",
+      "lockup.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 288 64\" width=\"288\" height=\"64\" role=\"img\" aria-label=\"Manifest lockup\">\n<g transform=\"translate(0 8) scale(0.75)\" fill=\"#1A1714\"><path fill-rule=\"evenodd\" d=\"M6 10H58V20H6Z M6 24H58V58H6Z M32 28L45 42H37V54H27V42H19Z\"/></g><g transform=\"translate(64 16) scale(0.0427)\"><g fill=\"#1A1714\"><path transform=\"translate(20.00 718.00) scale(1 -1)\" d=\"M76 0V686H303L401 335Q407 316 413.0 290.0Q419 264 425.5 238.5Q432 213 436 193H444Q446 210 451.0 233.5Q456 257 462.0 284.0Q468 311 475 336L573 686H796V0H649V325Q649 370 649.5 415.5Q650 461 651.5 495.0Q653 529 653 539H645Q643 528 635.5 498.5Q628 469 619.5 436.0Q611 403 604 379L497 0H367L259 378Q253 399 245.5 427.5Q238 456 231.5 486.5Q225 517 219 539H211Q212 512 213.0 474.5Q214 437 215.0 397.5Q216 358 216 325V0Z\"/>\n    <path transform=\"translate(862.00 718.00) scale(1 -1)\" d=\"M6 0 270 686H454L718 0H557L508 135H209L160 0ZM252 255H465L404 424Q400 435 394.5 450.5Q389 466 383.0 485.0Q377 504 371.5 522.5Q366 541 361 556H355Q350 537 342.0 511.5Q334 486 326.0 462.5Q318 439 313 424Z\"/>\n    <path transform=\"translate(1556.00 718.00) scale(1 -1)\" d=\"M76 0V686H213L489 316Q495 309 504.0 296.5Q513 284 521.0 272.0Q529 260 532 253H537Q537 270 537.0 286.5Q537 303 537 316V686H678V0H541L259 379Q249 393 238.0 410.0Q227 427 222 436H217Q217 421 217.0 406.5Q217 392 217 379V0Z\"/>\n    <path transform=\"translate(2280.00 718.00) scale(1 -1)\" d=\"M76 0V686H225V0Z\"/>\n    <path transform=\"translate(2551.00 718.00) scale(1 -1)\" d=\"M76 0V686H582V564H225V394H544V273H225V0Z\"/>\n    <path transform=\"translate(3143.00 718.00) scale(1 -1)\" d=\"M76 0V686H624V564H226V411H578V290H226V123H630V0Z\"/>\n    <path transform=\"translate(3796.00 718.00) scale(1 -1)\" d=\"M343 -12Q283 -12 229.0 0.0Q175 12 133.5 38.5Q92 65 68.5 105.5Q45 146 45 204Q45 209 45.0 214.5Q45 220 46 223H194Q193 220 193.0 215.0Q193 210 193 206Q193 174 210.5 152.0Q228 130 262.0 119.0Q296 108 341 108Q370 108 392.5 111.5Q415 115 432.5 121.5Q450 128 461.5 137.0Q473 146 478.5 158.0Q484 170 484 185Q484 212 466.5 229.0Q449 246 418.5 258.0Q388 270 350.0 280.0Q312 290 272.0 300.5Q232 311 194.0 326.5Q156 342 126.0 364.0Q96 386 78.0 420.0Q60 454 60 502Q60 553 81.5 590.0Q103 627 142.0 651.0Q181 675 232.0 686.5Q283 698 343 698Q399 698 449.0 686.5Q499 675 537.0 650.0Q575 625 596.5 587.0Q618 549 618 497V485H473V493Q473 520 457.0 539.0Q441 558 412.0 569.0Q383 580 344 580Q302 580 272.5 572.0Q243 564 227.5 548.5Q212 533 212 512Q212 488 229.5 472.5Q247 457 277.5 445.5Q308 434 346.0 425.0Q384 416 424.0 405.0Q464 394 502.0 379.0Q540 364 570.0 341.5Q600 319 618.0 286.0Q636 253 636 207Q636 128 598.0 80.0Q560 32 494.0 10.0Q428 -12 343 -12Z\"/>\n    <path transform=\"translate(4445.00 718.00) scale(1 -1)\" d=\"M245 0V561H25V686H616V561H395V0Z\"/></g></g>\n</svg>\n",
+      "mark-compact-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Manifest compact mark, reverse\">\n<g fill=\"#D8BC93\"><path fill-rule=\"evenodd\" d=\"M4 12H60V58H4Z M32 20L48 36H40V52H24V36H16Z\"/></g>\n</svg>\n",
+      "mark-compact.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Manifest compact mark\">\n<g fill=\"#1A1714\"><path fill-rule=\"evenodd\" d=\"M4 12H60V58H4Z M32 20L48 36H40V52H24V36H16Z\"/></g>\n</svg>\n",
+      "mark-mono.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Manifest mark, mono\">\n<g fill=\"#1A1714\"><path fill-rule=\"evenodd\" d=\"M6 10H58V20H6Z M6 24H58V58H6Z M32 28L45 42H37V54H27V42H19Z\"/></g>\n</svg>\n",
+      "mark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Manifest mark, reverse\">\n<g fill=\"#D8BC93\"><path fill-rule=\"evenodd\" d=\"M6 10H58V20H6Z M6 24H58V58H6Z M32 28L45 42H37V54H27V42H19Z\"/></g>\n</svg>\n",
+      "mark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Manifest mark\">\n<g fill=\"#1A1714\"><path fill-rule=\"evenodd\" d=\"M6 10H58V20H6Z M6 24H58V58H6Z M32 28L45 42H37V54H27V42H19Z\"/></g>\n</svg>\n",
+      "wordmark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 5081 750\" width=\"508\" height=\"75\" role=\"img\" aria-label=\"Manifest wordmark, reverse\">\n<g fill=\"#F4EDE0\"><path transform=\"translate(20.00 718.00) scale(1 -1)\" d=\"M76 0V686H303L401 335Q407 316 413.0 290.0Q419 264 425.5 238.5Q432 213 436 193H444Q446 210 451.0 233.5Q456 257 462.0 284.0Q468 311 475 336L573 686H796V0H649V325Q649 370 649.5 415.5Q650 461 651.5 495.0Q653 529 653 539H645Q643 528 635.5 498.5Q628 469 619.5 436.0Q611 403 604 379L497 0H367L259 378Q253 399 245.5 427.5Q238 456 231.5 486.5Q225 517 219 539H211Q212 512 213.0 474.5Q214 437 215.0 397.5Q216 358 216 325V0Z\"/>\n    <path transform=\"translate(862.00 718.00) scale(1 -1)\" d=\"M6 0 270 686H454L718 0H557L508 135H209L160 0ZM252 255H465L404 424Q400 435 394.5 450.5Q389 466 383.0 485.0Q377 504 371.5 522.5Q366 541 361 556H355Q350 537 342.0 511.5Q334 486 326.0 462.5Q318 439 313 424Z\"/>\n    <path transform=\"translate(1556.00 718.00) scale(1 -1)\" d=\"M76 0V686H213L489 316Q495 309 504.0 296.5Q513 284 521.0 272.0Q529 260 532 253H537Q537 270 537.0 286.5Q537 303 537 316V686H678V0H541L259 379Q249 393 238.0 410.0Q227 427 222 436H217Q217 421 217.0 406.5Q217 392 217 379V0Z\"/>\n    <path transform=\"translate(2280.00 718.00) scale(1 -1)\" d=\"M76 0V686H225V0Z\"/>\n    <path transform=\"translate(2551.00 718.00) scale(1 -1)\" d=\"M76 0V686H582V564H225V394H544V273H225V0Z\"/>\n    <path transform=\"translate(3143.00 718.00) scale(1 -1)\" d=\"M76 0V686H624V564H226V411H578V290H226V123H630V0Z\"/>\n    <path transform=\"translate(3796.00 718.00) scale(1 -1)\" d=\"M343 -12Q283 -12 229.0 0.0Q175 12 133.5 38.5Q92 65 68.5 105.5Q45 146 45 204Q45 209 45.0 214.5Q45 220 46 223H194Q193 220 193.0 215.0Q193 210 193 206Q193 174 210.5 152.0Q228 130 262.0 119.0Q296 108 341 108Q370 108 392.5 111.5Q415 115 432.5 121.5Q450 128 461.5 137.0Q473 146 478.5 158.0Q484 170 484 185Q484 212 466.5 229.0Q449 246 418.5 258.0Q388 270 350.0 280.0Q312 290 272.0 300.5Q232 311 194.0 326.5Q156 342 126.0 364.0Q96 386 78.0 420.0Q60 454 60 502Q60 553 81.5 590.0Q103 627 142.0 651.0Q181 675 232.0 686.5Q283 698 343 698Q399 698 449.0 686.5Q499 675 537.0 650.0Q575 625 596.5 587.0Q618 549 618 497V485H473V493Q473 520 457.0 539.0Q441 558 412.0 569.0Q383 580 344 580Q302 580 272.5 572.0Q243 564 227.5 548.5Q212 533 212 512Q212 488 229.5 472.5Q247 457 277.5 445.5Q308 434 346.0 425.0Q384 416 424.0 405.0Q464 394 502.0 379.0Q540 364 570.0 341.5Q600 319 618.0 286.0Q636 253 636 207Q636 128 598.0 80.0Q560 32 494.0 10.0Q428 -12 343 -12Z\"/>\n    <path transform=\"translate(4445.00 718.00) scale(1 -1)\" d=\"M245 0V561H25V686H616V561H395V0Z\"/></g>\n</svg>\n",
+      "wordmark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 5081 750\" width=\"508\" height=\"75\" role=\"img\" aria-label=\"Manifest wordmark\">\n<g fill=\"#1A1714\"><path transform=\"translate(20.00 718.00) scale(1 -1)\" d=\"M76 0V686H303L401 335Q407 316 413.0 290.0Q419 264 425.5 238.5Q432 213 436 193H444Q446 210 451.0 233.5Q456 257 462.0 284.0Q468 311 475 336L573 686H796V0H649V325Q649 370 649.5 415.5Q650 461 651.5 495.0Q653 529 653 539H645Q643 528 635.5 498.5Q628 469 619.5 436.0Q611 403 604 379L497 0H367L259 378Q253 399 245.5 427.5Q238 456 231.5 486.5Q225 517 219 539H211Q212 512 213.0 474.5Q214 437 215.0 397.5Q216 358 216 325V0Z\"/>\n    <path transform=\"translate(862.00 718.00) scale(1 -1)\" d=\"M6 0 270 686H454L718 0H557L508 135H209L160 0ZM252 255H465L404 424Q400 435 394.5 450.5Q389 466 383.0 485.0Q377 504 371.5 522.5Q366 541 361 556H355Q350 537 342.0 511.5Q334 486 326.0 462.5Q318 439 313 424Z\"/>\n    <path transform=\"translate(1556.00 718.00) scale(1 -1)\" d=\"M76 0V686H213L489 316Q495 309 504.0 296.5Q513 284 521.0 272.0Q529 260 532 253H537Q537 270 537.0 286.5Q537 303 537 316V686H678V0H541L259 379Q249 393 238.0 410.0Q227 427 222 436H217Q217 421 217.0 406.5Q217 392 217 379V0Z\"/>\n    <path transform=\"translate(2280.00 718.00) scale(1 -1)\" d=\"M76 0V686H225V0Z\"/>\n    <path transform=\"translate(2551.00 718.00) scale(1 -1)\" d=\"M76 0V686H582V564H225V394H544V273H225V0Z\"/>\n    <path transform=\"translate(3143.00 718.00) scale(1 -1)\" d=\"M76 0V686H624V564H226V411H578V290H226V123H630V0Z\"/>\n    <path transform=\"translate(3796.00 718.00) scale(1 -1)\" d=\"M343 -12Q283 -12 229.0 0.0Q175 12 133.5 38.5Q92 65 68.5 105.5Q45 146 45 204Q45 209 45.0 214.5Q45 220 46 223H194Q193 220 193.0 215.0Q193 210 193 206Q193 174 210.5 152.0Q228 130 262.0 119.0Q296 108 341 108Q370 108 392.5 111.5Q415 115 432.5 121.5Q450 128 461.5 137.0Q473 146 478.5 158.0Q484 170 484 185Q484 212 466.5 229.0Q449 246 418.5 258.0Q388 270 350.0 280.0Q312 290 272.0 300.5Q232 311 194.0 326.5Q156 342 126.0 364.0Q96 386 78.0 420.0Q60 454 60 502Q60 553 81.5 590.0Q103 627 142.0 651.0Q181 675 232.0 686.5Q283 698 343 698Q399 698 449.0 686.5Q499 675 537.0 650.0Q575 625 596.5 587.0Q618 549 618 497V485H473V493Q473 520 457.0 539.0Q441 558 412.0 569.0Q383 580 344 580Q302 580 272.5 572.0Q243 564 227.5 548.5Q212 533 212 512Q212 488 229.5 472.5Q247 457 277.5 445.5Q308 434 346.0 425.0Q384 416 424.0 405.0Q464 394 502.0 379.0Q540 364 570.0 341.5Q600 319 618.0 286.0Q636 253 636 207Q636 128 598.0 80.0Q560 32 494.0 10.0Q428 -12 343 -12Z\"/>\n    <path transform=\"translate(4445.00 718.00) scale(1 -1)\" d=\"M245 0V561H25V686H616V561H395V0Z\"/></g>\n</svg>\n"
+    },
+    "castSvgs": {
+      "depot.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Manifest cast mark: depot\">\n<g fill=\"#1A1714\"><path fill-rule=\"evenodd\" d=\"M32 8L58 26V56H6V26Z M26 38H38V56H26Z\"/></g>\n</svg>\n",
+      "docket.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Manifest cast mark: docket\">\n<g fill=\"#1A1714\"><path fill-rule=\"evenodd\" d=\"M12 8H52V56H12Z M20 20H44V26H20Z M20 34H44V40H20Z M20 44H34V50H20Z\"/></g>\n</svg>\n",
+      "pallet.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Manifest cast mark: pallet\">\n<g fill=\"#1A1714\"><path d=\"M6 18H58V26H6Z M6 34H58V42H6Z M10 42H18V56H10Z M46 42H54V56H46Z\"/></g>\n</svg>\n",
+      "parcel.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Manifest cast mark: parcel\">\n<g fill=\"#1A1714\"><path fill-rule=\"evenodd\" d=\"M8 16H56V56H8Z M8 26H56V32H8Z\"/></g>\n</svg>\n",
+      "route.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Manifest cast mark: route\">\n<g fill=\"#1A1714\"><path d=\"M8 46H22V32H34V18H48V30H58V38H44V50H32V56H8Z\"/></g>\n</svg>\n",
+      "tape.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Manifest cast mark: tape\">\n<g fill=\"#1A1714\"><path fill-rule=\"evenodd\" d=\"M10 12H54V44H10Z M22 22H42V34H22Z M10 44H26V54H10Z\"/></g>\n</svg>\n"
+    },
+    "boardNote": "Board verified at 3000x2250 WebP <= 750KB; historical Playwright/photographic boards retain their custom visual composition."
+  }
+}

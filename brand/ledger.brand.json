@@ -1,0 +1,698 @@
+{
+  "name": "Ledger",
+  "slug": "ledger",
+  "namespace": "--lg-",
+  "case": "09",
+  "polarity": "dual",
+  "collection": "press",
+  "fonts": {
+    "display": "Sora",
+    "reading": "Geist Sans",
+    "mono": "Geist Mono"
+  },
+  "primitives": [
+    {
+      "name": "lg-harbor-000",
+      "value": "#ffffff",
+      "role": ""
+    },
+    {
+      "name": "lg-harbor-025",
+      "value": "#fafbfe",
+      "role": ""
+    },
+    {
+      "name": "lg-harbor-050",
+      "value": "#f3f5fb",
+      "role": ""
+    },
+    {
+      "name": "lg-harbor-100",
+      "value": "#edf0f8",
+      "role": ""
+    },
+    {
+      "name": "lg-harbor-150",
+      "value": "#e7ebf6",
+      "role": ""
+    },
+    {
+      "name": "lg-harbor-200",
+      "value": "#dce2f0",
+      "role": ""
+    },
+    {
+      "name": "lg-harbor-300",
+      "value": "#c3cce0",
+      "role": ""
+    },
+    {
+      "name": "lg-harbor-400",
+      "value": "#97a3c0",
+      "role": ""
+    },
+    {
+      "name": "lg-harbor-500",
+      "value": "#5c6a8e",
+      "role": ""
+    },
+    {
+      "name": "lg-harbor-600",
+      "value": "#47547a",
+      "role": ""
+    },
+    {
+      "name": "lg-harbor-700",
+      "value": "#34406a",
+      "role": ""
+    },
+    {
+      "name": "lg-harbor-800",
+      "value": "#1f2a4e",
+      "role": ""
+    },
+    {
+      "name": "lg-harbor-900",
+      "value": "#0a1024",
+      "role": ""
+    },
+    {
+      "name": "lg-harbor-950",
+      "value": "#050a14",
+      "role": ""
+    },
+    {
+      "name": "lg-harbor-deep",
+      "value": "#001b3c",
+      "role": ""
+    },
+    {
+      "name": "lg-indigo-100",
+      "value": "#e2e9fb",
+      "role": ""
+    },
+    {
+      "name": "lg-indigo-200",
+      "value": "#b9c8ee",
+      "role": ""
+    },
+    {
+      "name": "lg-indigo-300",
+      "value": "#93aee6",
+      "role": ""
+    },
+    {
+      "name": "lg-indigo-400",
+      "value": "#6a8dd8",
+      "role": ""
+    },
+    {
+      "name": "lg-indigo-500",
+      "value": "#3d5fb8",
+      "role": ""
+    },
+    {
+      "name": "lg-indigo-600",
+      "value": "#19398d",
+      "role": ""
+    },
+    {
+      "name": "lg-indigo-700",
+      "value": "#142e73",
+      "role": ""
+    },
+    {
+      "name": "lg-indigo-ring",
+      "value": "#324f9a",
+      "role": ""
+    },
+    {
+      "name": "lg-teal-500",
+      "value": "#119b8e",
+      "role": ""
+    },
+    {
+      "name": "lg-teal-400",
+      "value": "#2fb3a6",
+      "role": ""
+    },
+    {
+      "name": "lg-crimson-600",
+      "value": "#9b0033",
+      "role": ""
+    }
+  ],
+  "synthesis": {
+    "essence": "Dashboard design system on shadcn/ui: one glass surface, one hairline grid, one harbor indigo signal colour, and a 14-step neutral ramp biased toward hue 267.",
+    "oneSentence": "Dashboard design system on shadcn/ui: one glass surface, one hairline grid, one harbor indigo signal colour, and a 14-step neutral ramp biased toward hue 267.",
+    "surface": "tactile glass + crisp harbor grid",
+    "material": "tactile glass + crisp harbor grid",
+    "edge": "1px harbor-200 hairline",
+    "track": "constructed"
+  },
+  "mark": {
+    "geometry": "stepped harbor ledger",
+    "wordmark": "LEDGER"
+  },
+  "overrides": {
+    "reason": "Retrofitted v7.0 case (ledger) — preserves exact shipped marks, CSS scopes, token schema, and editorial DESIGN.md without redesign.",
+    "deviations": [
+      "hand-tuned brand SVGs & wordmarks preserved from shipped case",
+      "6-mark companion cast SVGs preserved",
+      "shipped DESIGN.md narrative & contrast/CVD tables preserved",
+      "legacy token schema & multi-layer CSS preserved without redesign",
+      "canonical tokens.json lives in src/features/<slug>/ only (no public copy)"
+    ],
+    "skipGeneratedFields": true,
+    "skipBrandkitHtml": false,
+    "publicTokensCopy": false,
+    "tokensJson": {
+      "$schema": "https://design-tokens.org/schema.json",
+      "name": "Tactile Glass & Crisp Grid · Indigo Harbor",
+      "version": "1.1.0",
+      "description": "Dashboard design system on shadcn/ui. One glass surface, one hairline grid, one signal colour. The material is harbor water: every neutral carries chroma toward hue 267 at the lightness a zinc step would have had.",
+      "meta": {
+        "name": "Ledger",
+        "version": "1.1.0",
+        "case": "Case 09",
+        "namespace": "--lg-",
+        "archetype": "ui-ramp",
+        "primaryAccent": "lg-indigo-600",
+        "track": "constructed",
+        "family": "harbor-grid",
+        "material": "tactile glass + crisp harbor grid",
+        "oneSentence": "Dashboard design system on shadcn/ui: one glass surface, one hairline grid, one harbor indigo signal colour, and a 14-step neutral ramp biased toward hue 267.",
+        "slug": "ledger",
+        "polarity": "dual",
+        "legacy": true
+      },
+      "theme": {
+        "family": "harbor-grid",
+        "material": "tactile glass + crisp harbor grid",
+        "edge": "1px harbor-200 hairline",
+        "offset": "inset 1px top specular",
+        "stroke": "1px grid",
+        "tile": "mesh-drift shader",
+        "radius": "12px",
+        "ring": "3px indigo-ring 15%",
+        "density": "dashboard-compact",
+        "label": "10px mono uppercase 0.14em",
+        "field-recipe": "oklab-mesh-drift",
+        "mark-form": "stepped harbor ledger"
+      },
+      "sections": [
+        "overview",
+        "foundation",
+        "surfaces",
+        "forms",
+        "data",
+        "motion",
+        "audit"
+      ],
+      "material": {
+        "idea": "Harbor water at dusk: cool paper, indigo signal, one deep navy pole.",
+        "paper": "#f3f5fb",
+        "harbor": "#19398d",
+        "water": "#001b3c",
+        "night": "#6a8dd8"
+      },
+      "radius": {
+        "base": "0.75rem",
+        "sm": "calc(0.75rem - 4px)",
+        "md": "calc(0.75rem - 2px)",
+        "lg": "0.75rem",
+        "xl": "calc(0.75rem + 4px)",
+        "2xl": "calc(0.75rem + 12px)"
+      },
+      "primitive": {
+        "lg-harbor-000": {
+          "value": "oklch(1 0 0)",
+          "hex": "#ffffff"
+        },
+        "lg-harbor-025": {
+          "value": "oklch(0.988 0.004 271.4)",
+          "hex": "#fafbfe"
+        },
+        "lg-harbor-050": {
+          "value": "oklch(0.970 0.008 271.3)",
+          "hex": "#f3f5fb"
+        },
+        "lg-harbor-100": {
+          "value": "oklch(0.955 0.011 269.5)",
+          "hex": "#edf0f8"
+        },
+        "lg-harbor-150": {
+          "value": "oklch(0.940 0.015 270.0)",
+          "hex": "#e7ebf6"
+        },
+        "lg-harbor-200": {
+          "value": "oklch(0.912 0.020 267.3)",
+          "hex": "#dce2f0"
+        },
+        "lg-harbor-300": {
+          "value": "oklch(0.844 0.030 266.3)",
+          "hex": "#c3cce0"
+        },
+        "lg-harbor-400": {
+          "value": "oklch(0.716 0.044 267.5)",
+          "hex": "#97a3c0"
+        },
+        "lg-harbor-500": {
+          "value": "oklch(0.527 0.060 267.9)",
+          "hex": "#5c6a8e"
+        },
+        "lg-harbor-600": {
+          "value": "oklch(0.451 0.065 269.2)",
+          "hex": "#47547a"
+        },
+        "lg-harbor-700": {
+          "value": "oklch(0.382 0.074 270.5)",
+          "hex": "#34406a"
+        },
+        "lg-harbor-800": {
+          "value": "oklch(0.295 0.067 269.2)",
+          "hex": "#1f2a4e"
+        },
+        "lg-harbor-900": {
+          "value": "oklch(0.180 0.042 269.3)",
+          "hex": "#0a1024"
+        },
+        "lg-harbor-950": {
+          "value": "oklch(0.144 0.024 260.2)",
+          "hex": "#050a14"
+        },
+        "lg-harbor-deep": {
+          "value": "oklch(0.224 0.072 254.3)",
+          "hex": "#001b3c"
+        },
+        "lg-indigo-100": {
+          "value": "oklch(0.934 0.026 268.8)",
+          "hex": "#e2e9fb"
+        },
+        "lg-indigo-200": {
+          "value": "oklch(0.834 0.056 268.2)",
+          "hex": "#b9c8ee"
+        },
+        "lg-indigo-300": {
+          "value": "oklch(0.751 0.087 264.5)",
+          "hex": "#93aee6"
+        },
+        "lg-indigo-400": {
+          "value": "oklch(0.650 0.119 264.3)",
+          "hex": "#6a8dd8"
+        },
+        "lg-indigo-500": {
+          "value": "oklch(0.508 0.146 265.7)",
+          "hex": "#3d5fb8"
+        },
+        "lg-indigo-600": {
+          "value": "oklch(0.378 0.145 264.5)",
+          "hex": "#19398d"
+        },
+        "lg-indigo-700": {
+          "value": "oklch(0.329 0.123 264.7)",
+          "hex": "#142e73"
+        },
+        "lg-indigo-ring": {
+          "value": "oklch(0.447 0.127 265.6)",
+          "hex": "#324f9a"
+        },
+        "lg-teal-500": {
+          "value": "oklch(0.621 0.107 184.3)",
+          "hex": "#119b8e"
+        },
+        "lg-teal-400": {
+          "value": "oklch(0.695 0.111 185.1)",
+          "hex": "#2fb3a6"
+        },
+        "lg-crimson-600": {
+          "value": "oklch(0.439 0.175 14.2)",
+          "hex": "#9b0033"
+        }
+      },
+      "ramp": [
+        {
+          "token": "--lg-harbor-050",
+          "l": "0.970",
+          "role": "App background"
+        },
+        {
+          "token": "--lg-harbor-100",
+          "l": "0.955",
+          "role": "Recess / rail"
+        },
+        {
+          "token": "--lg-harbor-150",
+          "l": "0.940",
+          "role": "Muted fill"
+        },
+        {
+          "token": "--lg-harbor-200",
+          "l": "0.912",
+          "role": "Hairline"
+        },
+        {
+          "token": "--lg-harbor-300",
+          "l": "0.844",
+          "role": "Disabled ink"
+        },
+        {
+          "token": "--lg-harbor-400",
+          "l": "0.716",
+          "role": "Ring on night"
+        },
+        {
+          "token": "--lg-harbor-500",
+          "l": "0.527",
+          "role": "Second ink"
+        },
+        {
+          "token": "--lg-harbor-700",
+          "l": "0.382",
+          "role": "Body ink"
+        },
+        {
+          "token": "--lg-harbor-900",
+          "l": "0.180",
+          "role": "Primary ink"
+        },
+        {
+          "token": "--lg-harbor-950",
+          "l": "0.144",
+          "role": "Deep surface"
+        }
+      ],
+      "signal": {
+        "name": "Harbor indigo",
+        "steps": [
+          {
+            "token": "--lg-indigo-100",
+            "l": "0.934",
+            "role": "Wash"
+          },
+          {
+            "token": "--lg-indigo-200",
+            "l": "0.834",
+            "role": "Chart 4"
+          },
+          {
+            "token": "--lg-indigo-300",
+            "l": "0.751",
+            "role": "Signal ink (night)"
+          },
+          {
+            "token": "--lg-indigo-400",
+            "l": "0.650",
+            "role": "Primary (night)"
+          },
+          {
+            "token": "--lg-indigo-500",
+            "l": "0.508",
+            "role": "Chart 2"
+          },
+          {
+            "token": "--lg-indigo-600",
+            "l": "0.378",
+            "role": "Primary · signal"
+          },
+          {
+            "token": "--lg-indigo-700",
+            "l": "0.329",
+            "role": "Signal ink"
+          }
+        ],
+        "water": {
+          "token": "--lg-harbor-deep",
+          "role": "Mark plate · float shadow"
+        },
+        "remainder": {
+          "token": "--lg-teal-500",
+          "role": "Chart 5 · the remainder slice only"
+        },
+        "error": {
+          "token": "--lg-crimson-600",
+          "role": "Destructive only"
+        }
+      },
+      "roles": [
+        {
+          "token": "--background",
+          "job": "the canvas",
+          "from": "--lg-harbor-050"
+        },
+        {
+          "token": "--card",
+          "job": "the glass",
+          "from": "--lg-harbor-000"
+        },
+        {
+          "token": "--foreground",
+          "job": "the ink",
+          "from": "--lg-harbor-900"
+        },
+        {
+          "token": "--muted-foreground",
+          "job": "second ink",
+          "from": "--lg-harbor-500"
+        },
+        {
+          "token": "--border",
+          "job": "the hairline",
+          "from": "--lg-harbor-200"
+        },
+        {
+          "token": "--primary",
+          "job": "the action",
+          "from": "--lg-indigo-600"
+        },
+        {
+          "token": "--signal",
+          "job": "state only",
+          "from": "--lg-indigo-600"
+        }
+      ],
+      "semantic": {
+        "light": {
+          "background": "var(--lg-harbor-050)",
+          "foreground": "var(--lg-harbor-900)",
+          "card": "var(--lg-harbor-000)",
+          "card-foreground": "var(--lg-harbor-900)",
+          "popover": "var(--lg-harbor-025)",
+          "primary": "var(--lg-indigo-600)",
+          "primary-foreground": "var(--lg-harbor-050)",
+          "secondary": "var(--lg-harbor-150)",
+          "muted": "var(--lg-harbor-150)",
+          "muted-foreground": "var(--lg-harbor-500)",
+          "accent": "var(--lg-harbor-150)",
+          "border": "var(--lg-harbor-200)",
+          "ring": "var(--lg-indigo-ring)",
+          "signal": "var(--lg-indigo-600)",
+          "signal-ink": "var(--lg-indigo-700)"
+        },
+        "dark": {
+          "background": "oklch(0.150 0.026 263.1)",
+          "foreground": "oklch(0.955 0.011 269.5)",
+          "card": "oklch(0.186 0.038 266.6)",
+          "card-foreground": "oklch(0.955 0.011 269.5)",
+          "popover": "oklch(0.222 0.045 266.0)",
+          "primary": "var(--lg-indigo-400)",
+          "primary-foreground": "oklch(0.150 0.026 263.1)",
+          "secondary": "oklch(0.269 0.053 266.2)",
+          "muted": "oklch(0.269 0.053 266.2)",
+          "muted-foreground": "oklch(0.746 0.043 264.3)",
+          "accent": "oklch(0.310 0.059 265.8)",
+          "border": "oklch(1 0 0 / 10%)",
+          "ring": "var(--lg-indigo-400)",
+          "signal": "var(--lg-indigo-400)",
+          "signal-ink": "var(--lg-indigo-300)"
+        }
+      },
+      "chart": {
+        "note": "Four indigo steps, then one teal. The teal is the remainder slice ('Others') — a remainder is not a category and must not compete for the same hue.",
+        "light": [
+          "#142e73",
+          "#3d5fb8",
+          "#6a8dd8",
+          "#b9c8ee",
+          "#119b8e"
+        ],
+        "dark": [
+          "#b9c8ee",
+          "#93aee6",
+          "#6a8dd8",
+          "#3d5fb8",
+          "#2fb3a6"
+        ]
+      },
+      "contrast": {
+        "method": "OKLCh → sRGB → WCAG, measured on the composited panel (65% card over canvas)",
+        "light": {
+          "foreground on canvas": "17.29:1",
+          "foreground on panel": "18.30:1",
+          "muted on canvas": "4.93:1",
+          "muted on panel": "5.22:1",
+          "signal ink on wash": "10.56:1",
+          "primary on card": "10.44:1"
+        },
+        "dark": {
+          "foreground on canvas": "17.26:1",
+          "foreground on panel": "16.69:1",
+          "muted on canvas": "8.71:1",
+          "muted on panel": "8.42:1",
+          "signal ink on wash": "7.01:1",
+          "primary on card": "5.70:1"
+        },
+        "failing": {
+          "pair": "chart-4 #b9c8ee on panel",
+          "fg": "#b9c8ee",
+          "bg": "#ffffff",
+          "ratio": "1.72:1",
+          "why": "It is a fill, not ink. It is only legible as the fourth step of an ordered ramp, never as a standalone colour, and never behind a number."
+        }
+      },
+      "surface": {
+        "panel": {
+          "background": "color-mix(in oklab, var(--card) 65%, transparent)",
+          "blur": "24px",
+          "border": "rgb(0 0 0 / 0.06)",
+          "border-dark": "rgb(255 255 255 / 0.08)",
+          "shadow": "inset 0 1px 0 0 rgb(255 255 255 / 0.15)"
+        },
+        "float": {
+          "background": "color-mix(in oklab, var(--popover) 82%, transparent)",
+          "blur": "24px",
+          "shadow": "inset 0 1px 0 0 rgb(255 255 255 / 0.18), 0 18px 40px -24px color-mix(in oklab, var(--deep) 55%, transparent)"
+        },
+        "field": {
+          "background": "var(--foreground) at 2%",
+          "border": "var(--input)",
+          "inner-shadow": "inset 0 1px 2px 0 rgb(0 0 0 / 0.04)",
+          "focus-ring": "3px at 15% ink + border at 60%",
+          "height": "36px"
+        }
+      },
+      "type": {
+        "family": {
+          "sans": "Geist Sans",
+          "mono": "Geist Mono"
+        },
+        "scale": {
+          "display": {
+            "size": "30px",
+            "line": "1",
+            "tracking": "-0.025em",
+            "weight": 600
+          },
+          "title": {
+            "size": "18px",
+            "line": "1.2",
+            "tracking": "-0.02em",
+            "weight": 600
+          },
+          "body": {
+            "size": "14px",
+            "line": "1.5",
+            "tracking": "0"
+          },
+          "small": {
+            "size": "13px",
+            "line": "1.45",
+            "tracking": "0"
+          },
+          "micro": {
+            "size": "10px",
+            "line": "1.4",
+            "tracking": "0.14em",
+            "case": "uppercase",
+            "family": "mono"
+          },
+          "figure": {
+            "size": "26px",
+            "line": "1",
+            "tracking": "-0.01em",
+            "features": "tabular-nums"
+          }
+        }
+      },
+      "motion": {
+        "hover": "200ms",
+        "field": "200ms",
+        "sidebar": "200ms linear",
+        "reduced": "0.01ms"
+      },
+      "field": {
+        "shader": "Mesh drift",
+        "colors": [
+          "#060b16",
+          "#9fb4ea",
+          "#4a6bc0",
+          "#2b4fa8",
+          "#19398d"
+        ],
+        "blend": "OKLab",
+        "uniforms": {
+          "u_shape": [
+            1.26,
+            0.35,
+            0.28,
+            0
+          ],
+          "u_surface": [
+            1.82,
+            1.37,
+            -0.02,
+            0.68
+          ],
+          "u_finish": [
+            0,
+            0.54,
+            0,
+            0.22
+          ],
+          "u_transform": [
+            1,
+            0,
+            0.06,
+            1
+          ],
+          "u_space": [
+            -0.05,
+            0,
+            0,
+            0
+          ],
+          "u_cursor": [
+            0,
+            4,
+            0.5,
+            0.8
+          ]
+        }
+      }
+    },
+    "tokensCss": "/* ─────────────────────────────────────────────────────────────\n   Ledger — Tactile Glass & Crisp Grid · Indigo Harbor\n   ─────────────────────────────────────────────────────────────\n\n   Every value here is scoped to `[data-ledger]`. The site's own shadcn role\n   tokens (`--background`, `--card`, `--border`…) stay untouched at :root; this\n   file swaps them for the duration of one subtree, which is the same move the\n   Sunnyside method calls a \"night surface as a scope, never a second palette\".\n\n   Three layers, in order: primitive → semantic → the surface recipes.\n   A theme flip only ever rewrites the semantic layer.\n\n   The material is harbor water, not zinc: every neutral carries chroma toward\n   hue 267 at the same lightness a zinc step would have had. That is what makes\n   the paper read cool rather than grey, and it is why the indigo signal does\n   not look pasted on. The deep pole (#001b3c) is the one colour that is not on\n   the lightness ramp — it is the water itself, used for the mark plate and for\n   every float shadow.\n   ───────────────────────────────────────────────────────────── */\n\n[data-ledger] {\n  /* Layer 1 — primitive. The material, named once. */\n  --lg-harbor-000: oklch(1 0 0); /* #ffffff */\n  --lg-harbor-025: oklch(0.988 0.004 271.4); /* #fafbfe */\n  --lg-harbor-050: oklch(0.97 0.008 271.3); /* #f3f5fb · the canvas */\n  --lg-harbor-100: oklch(0.955 0.011 269.5); /* #edf0f8 */\n  --lg-harbor-150: oklch(0.94 0.015 270); /* #e7ebf6 */\n  --lg-harbor-200: oklch(0.912 0.02 267.3); /* #dce2f0 · the hairline */\n  --lg-harbor-300: oklch(0.844 0.03 266.3); /* #c3cce0 */\n  --lg-harbor-400: oklch(0.716 0.044 267.5); /* #97a3c0 */\n  --lg-harbor-500: oklch(0.527 0.06 267.9); /* #5c6a8e · second ink */\n  --lg-harbor-600: oklch(0.451 0.065 269.2); /* #47547a */\n  --lg-harbor-700: oklch(0.382 0.074 270.5); /* #34406a */\n  --lg-harbor-800: oklch(0.295 0.067 269.2); /* #1f2a4e */\n  --lg-harbor-900: oklch(0.18 0.042 269.3); /* #0a1024 · the ink */\n  --lg-harbor-950: oklch(0.144 0.024 260.2); /* #050a14 */\n\n  /* The water. Off-ramp on purpose: it is bluer than its lightness allows. */\n  --lg-harbor-deep: oklch(0.224 0.072 254.3); /* #001b3c */\n\n  /* One signal, five steps. The 600 is the harbor indigo the brief named. */\n  --lg-indigo-100: oklch(0.934 0.026 268.8); /* #e2e9fb */\n  --lg-indigo-200: oklch(0.834 0.056 268.2); /* #b9c8ee */\n  --lg-indigo-300: oklch(0.751 0.087 264.5); /* #93aee6 */\n  --lg-indigo-400: oklch(0.65 0.119 264.3); /* #6a8dd8 */\n  --lg-indigo-500: oklch(0.508 0.146 265.7); /* #3d5fb8 */\n  --lg-indigo-600: oklch(0.378 0.145 264.5); /* #19398d · the harbor */\n  --lg-indigo-700: oklch(0.329 0.123 264.7); /* #142e73 */\n  --lg-indigo-ring: oklch(0.447 0.127 265.6); /* #324f9a */\n\n  /* The one second hue, and it is not a category: see the chart note below. */\n  --lg-teal-500: oklch(0.621 0.107 184.3); /* #119b8e */\n  --lg-teal-400: oklch(0.695 0.111 185.1); /* #2fb3a6 */\n\n  /* Error only. Never used for \"down\" — the sign carries the direction. */\n  --lg-crimson-600: oklch(0.439 0.175 14.2); /* #9b0033 */\n\n  /* Layer 2 — semantic. The job, never the material. */\n  --radius: 0.75rem;\n\n  --background: var(--lg-harbor-050);\n  --foreground: var(--lg-harbor-900);\n\n  --card: var(--lg-harbor-000);\n  --card-foreground: var(--lg-harbor-900);\n  --popover: var(--lg-harbor-025);\n  --popover-foreground: var(--lg-harbor-900);\n\n  /* The brand action. It is the one place indigo is allowed to fill a shape. */\n  --primary: var(--lg-indigo-600);\n  --primary-foreground: var(--lg-harbor-050);\n  --secondary: var(--lg-harbor-150);\n  --secondary-foreground: var(--lg-harbor-800);\n\n  --muted: var(--lg-harbor-150);\n  --muted-foreground: var(--lg-harbor-500);\n  --accent: var(--lg-harbor-150);\n  --accent-foreground: var(--lg-harbor-800);\n\n  --destructive: var(--lg-crimson-600);\n  --destructive-foreground: var(--lg-harbor-000);\n\n  --border: var(--lg-harbor-200);\n  --input: var(--lg-harbor-200);\n  --ring: var(--lg-indigo-ring);\n\n  /* One signal colour. Reserved for state, never for decoration. */\n  --signal: var(--lg-indigo-600);\n  --signal-ink: var(--lg-indigo-700);\n\n  /* The water, as a token: the mark plate and every float shadow. */\n  --deep: var(--lg-harbor-deep);\n\n  /* Data ramp — four indigo steps, then the one teal. The teal is the\n     remainder slice (\"Others\"), because a remainder is not a category and\n     should not compete for the same hue as one. */\n  --chart-1: var(--lg-indigo-700);\n  --chart-2: var(--lg-indigo-500);\n  --chart-3: var(--lg-indigo-400);\n  --chart-4: var(--lg-indigo-200);\n  --chart-5: var(--lg-teal-500);\n\n  --sidebar: var(--lg-harbor-100);\n  --sidebar-foreground: var(--lg-harbor-900);\n  --sidebar-primary: var(--lg-indigo-600);\n  --sidebar-primary-foreground: var(--lg-harbor-050);\n  --sidebar-accent: var(--lg-harbor-150);\n  --sidebar-accent-foreground: var(--lg-harbor-800);\n  --sidebar-border: var(--lg-harbor-200);\n  --sidebar-ring: var(--lg-indigo-ring);\n\n  /* Ambient light, not a colour. */\n  --ambient: oklch(0.62 0.09 265 / 0.16);\n\n  /* Type: the site already loads both faces, so the scope only aliases them. */\n  --font-mono: var(--font-geist-mono);\n\n  color-scheme: light;\n}\n\n/* The canvas is a surface, not a scope.\n   `[data-ledger]` carries tokens and nothing else, because Radix portals every\n   dropdown, select, tooltip and sheet to <body> — outside the subtree. A portal\n   needs the tokens; it must not inherit the page ground, or a menu would paint\n   itself the colour of the dashboard behind it. */\n[data-ledger].ledger-canvas {\n  font-family: var(--font-geist), ui-sans-serif, system-ui, sans-serif;\n  background-color: var(--background);\n  color: var(--foreground);\n}\n\n/* Night: next-themes puts `.dark` on <html>, so the scope has to answer to both\n   an ancestor class and its own class (for a standalone render).\n\n   The night ground is the harbor after dark, not a second palette: the same\n   hue, the same five-step indigo ramp read from the other end. */\n.dark [data-ledger],\n[data-ledger].dark {\n  --background: oklch(0.15 0.026 263.1); /* #060b16 */\n  --foreground: oklch(0.955 0.011 269.5); /* #edf0f8 */\n\n  --card: oklch(0.186 0.038 266.6); /* #0b1224 */\n  --card-foreground: oklch(0.955 0.011 269.5);\n  --popover: oklch(0.222 0.045 266); /* #111a30 */\n  --popover-foreground: oklch(0.955 0.011 269.5);\n\n  --primary: var(--lg-indigo-400);\n  --primary-foreground: oklch(0.15 0.026 263.1);\n  --secondary: oklch(0.269 0.053 266.2); /* #1a2540 */\n  --secondary-foreground: oklch(0.955 0.011 269.5);\n\n  --muted: oklch(0.269 0.053 266.2);\n  --muted-foreground: oklch(0.746 0.043 264.3); /* #9fadc9 */\n  --accent: oklch(0.31 0.059 265.8); /* #222f4e */\n  --accent-foreground: oklch(0.955 0.011 269.5);\n\n  --destructive: oklch(0.65 0.12 12.3); /* #cd6e7b */\n  --destructive-foreground: oklch(0.15 0.026 263.1);\n\n  --border: oklch(1 0 0 / 10%);\n  --input: oklch(1 0 0 / 14%);\n  --ring: var(--lg-indigo-400);\n\n  --signal: var(--lg-indigo-400);\n  --signal-ink: var(--lg-indigo-300);\n\n  --chart-1: var(--lg-indigo-200);\n  --chart-2: var(--lg-indigo-300);\n  --chart-3: var(--lg-indigo-400);\n  --chart-4: var(--lg-indigo-500);\n  --chart-5: var(--lg-teal-400);\n\n  --sidebar: oklch(0.186 0.038 266.6);\n  --sidebar-foreground: oklch(0.955 0.011 269.5);\n  --sidebar-primary: var(--lg-indigo-400);\n  --sidebar-primary-foreground: oklch(0.15 0.026 263.1);\n  --sidebar-accent: oklch(0.269 0.053 266.2);\n  --sidebar-accent-foreground: oklch(0.955 0.011 269.5);\n  --sidebar-border: oklch(1 0 0 / 10%);\n  --sidebar-ring: var(--lg-indigo-400);\n\n  --ambient: oklch(0.62 0.13 265 / 0.3);\n\n  color-scheme: dark;\n}\n\n@layer base {\n  /* Tailwind v4 defaults `border` to currentColor; inside the scope it should\n     mean the hairline token, the same way the standalone app did. */\n  [data-ledger] *,\n  [data-ledger] *::before,\n  [data-ledger] *::after {\n    border-color: var(--border);\n  }\n\n  [data-ledger] ::selection {\n    background-color: color-mix(in oklab, var(--signal) 18%, transparent);\n  }\n}\n\n@layer components {\n  /*\n   * .glass-panel  ≡  bg-card/65 backdrop-blur-xl\n   *                  border-black/[0.06] dark:border-white/[0.08]\n   *                  shadow-[inset_0_1px_0_0_rgba(255,255,255,0.15)]\n   *\n   * color-mix so the panel tracks --card through a theme flip instead of\n   * pinning a literal white.\n   */\n  [data-ledger] .glass-panel {\n    background-color: color-mix(in oklab, var(--card) 65%, transparent);\n    -webkit-backdrop-filter: blur(24px) saturate(140%);\n    backdrop-filter: blur(24px) saturate(140%);\n    border: 1px solid rgb(0 0 0 / 0.06);\n    box-shadow: inset 0 1px 0 0 rgb(255 255 255 / 0.15);\n  }\n\n  .dark [data-ledger] .glass-panel,\n  [data-ledger].dark .glass-panel {\n    border-color: rgb(255 255 255 / 0.08);\n    box-shadow: inset 0 1px 0 0 rgb(255 255 255 / 0.06);\n  }\n\n  /* Panels that float above other glass — popovers, menus, tooltips.\n     The drop is tinted with the water, so a float sits on a harbor shadow\n     rather than on neutral grey. */\n  [data-ledger] .glass-float {\n    background-color: color-mix(in oklab, var(--popover) 82%, transparent);\n    -webkit-backdrop-filter: blur(24px) saturate(140%);\n    backdrop-filter: blur(24px) saturate(140%);\n    border: 1px solid rgb(0 0 0 / 0.07);\n    box-shadow:\n      inset 0 1px 0 0 rgb(255 255 255 / 0.18),\n      0 18px 40px -24px color-mix(in oklab, var(--deep) 55%, transparent);\n  }\n\n  .dark [data-ledger] .glass-float,\n  [data-ledger].dark .glass-float {\n    border-color: rgb(255 255 255 / 0.1);\n    box-shadow:\n      inset 0 1px 0 0 rgb(255 255 255 / 0.07),\n      0 18px 40px -24px rgb(0 0 0 / 0.7);\n  }\n\n  /* The ambient field: one static radial wash, top-right of the canvas. */\n  [data-ledger] .ambient-field::before {\n    content: '';\n    position: absolute;\n    inset: 0;\n    pointer-events: none;\n    background:\n      radial-gradient(\n        52rem 34rem at 100% 0%,\n        var(--ambient) 0%,\n        transparent 68%\n      ),\n      radial-gradient(\n        34rem 26rem at 88% 8%,\n        color-mix(in oklab, var(--signal) 12%, transparent) 0%,\n        transparent 72%\n      );\n  }\n\n  /* The crisp grid: 1px rules at 96px, barely there. */\n  [data-ledger] .grid-field {\n    background-image:\n      linear-gradient(to right, var(--border) 1px, transparent 1px),\n      linear-gradient(to bottom, var(--border) 1px, transparent 1px);\n    background-size: 96px 96px;\n    opacity: 0.28;\n    mask-image: radial-gradient(70% 60% at 100% 0%, #000 0%, transparent 78%);\n  }\n\n  /* Menus are solid, not glass. A float is glass because it sits over a panel;\n     a menu is a list someone reads, so it gets the popover colour, one hairline\n     and a harbor shadow. The drop is tinted with the water, never neutral grey.\n\n     The second selector in each pair matters: Radix portals menus to <body>, so\n     the element carries `data-ledger` on itself and has no scoped ancestor. A\n     descendant-only selector matches the tokens but not the recipe, which is the\n     same silent failure as an undefined var() — the box simply draws nothing. */\n  [data-ledger] .menu-surface,\n  [data-ledger].menu-surface {\n    background-color: var(--popover);\n    border: 1px solid color-mix(in oklab, var(--border) 78%, transparent);\n    border-radius: var(--radius);\n    box-shadow:\n      inset 0 1px 0 0 rgb(255 255 255 / 0.7),\n      0 18px 40px -24px color-mix(in oklab, var(--deep) 55%, transparent);\n  }\n\n  .dark [data-ledger] .menu-surface,\n  [data-ledger].dark .menu-surface,\n  .dark [data-ledger].menu-surface,\n  [data-ledger].dark.menu-surface {\n    border-color: rgb(255 255 255 / 0.1);\n    box-shadow:\n      inset 0 1px 0 0 rgb(255 255 255 / 0.05),\n      0 18px 40px -24px rgb(0 0 0 / 0.75);\n  }\n\n  /* Hover on a glass panel: a 2% ink veil, never a background swap. */\n  [data-ledger] .panel-hover {\n    position: relative;\n    isolation: isolate;\n  }\n\n  /* The plate the mark sits on. Deep water, not a flat navy fill: the gradient\n     runs from the signal toward the harbor so the tile has a light source at\n     the top-left, the same direction as the ambient wash on the canvas. */\n  [data-ledger] .ledger-tile,\n  [data-ledger].ledger-tile {\n    background-image: linear-gradient(\n      148deg,\n      var(--lg-indigo-600) 0%,\n      var(--lg-harbor-deep) 58%,\n      var(--lg-harbor-950) 100%\n    );\n    color: #fff;\n    box-shadow:\n      inset 0 1px 0 0 rgb(255 255 255 / 0.22),\n      inset 0 0 0 1px rgb(255 255 255 / 0.06),\n      0 1px 2px 0 color-mix(in oklab, var(--lg-harbor-deep) 45%, transparent);\n  }\n\n  /* The hero field: the one loud surface on the page, and the only place the\n     signal is allowed to fill more than a button. Two stops of the same hue, no\n     image, and it always sits behind a plate — never behind type. */\n  [data-ledger] .hero-field,\n  [data-ledger].hero-field {\n    background-color: var(--lg-indigo-200);\n    background-image:\n      radial-gradient(\n        120% 90% at 50% -20%,\n        color-mix(in oklab, var(--lg-harbor-000) 85%, transparent) 0%,\n        transparent 62%\n      ),\n      radial-gradient(\n        80% 70% at 100% 100%,\n        color-mix(in oklab, var(--lg-indigo-500) 30%, transparent) 0%,\n        transparent 70%\n      ),\n      linear-gradient(\n        180deg,\n        var(--lg-indigo-100) 0%,\n        var(--lg-indigo-200) 100%\n      );\n  }\n\n  .dark [data-ledger] .hero-field,\n  [data-ledger].dark .hero-field,\n  .dark [data-ledger].hero-field,\n  [data-ledger].dark.hero-field {\n    background-color: var(--lg-harbor-950);\n    background-image:\n      radial-gradient(\n        120% 90% at 50% -20%,\n        color-mix(in oklab, var(--lg-indigo-500) 34%, transparent) 0%,\n        transparent 62%\n      ),\n      radial-gradient(\n        80% 70% at 100% 100%,\n        color-mix(in oklab, var(--lg-indigo-700) 45%, transparent) 0%,\n        transparent 72%\n      ),\n      linear-gradient(\n        180deg,\n        var(--lg-harbor-950) 0%,\n        var(--lg-harbor-deep) 100%\n      );\n  }\n  [data-ledger] .panel-hover::after {\n    content: '';\n    position: absolute;\n    inset: 0;\n    z-index: -1;\n    border-radius: inherit;\n    background-color: transparent;\n    transition: background-color 200ms ease;\n    pointer-events: none;\n  }\n\n  [data-ledger] .panel-hover:hover::after {\n    background-color: color-mix(in oklab, var(--foreground) 2%, transparent);\n  }\n\n  .dark [data-ledger] .panel-hover:hover::after,\n  [data-ledger].dark .panel-hover:hover::after {\n    background-color: rgb(255 255 255 / 0.03);\n  }\n}\n\n@layer utilities {\n  /* Figures. Every number in the system uses these two properties. */\n  [data-ledger] .fig {\n    font-variant-numeric: tabular-nums;\n    letter-spacing: -0.01em;\n  }\n\n  [data-ledger] .no-scrollbar {\n    scrollbar-width: none;\n  }\n\n  [data-ledger] .no-scrollbar::-webkit-scrollbar {\n    display: none;\n  }\n}\n\n@media (prefers-reduced-motion: reduce) {\n  [data-ledger] *,\n  [data-ledger] *::before,\n  [data-ledger] *::after {\n    animation-duration: 0.01ms !important;\n    animation-iteration-count: 1 !important;\n    transition-duration: 0.01ms !important;\n  }\n}\n",
+    "designMd": "---\nversion: alpha\nname: \"Ledger\"\ndescription: \"Dashboard design system on shadcn/ui: one glass surface, one hairline grid, one harbor indigo signal colour, and a 14-step neutral ramp biased toward hue 267.\"\ncolors:\n  lg-harbor-000: \"#FFFFFF\"\n  lg-harbor-025: \"#FAFBFE\"\n  lg-harbor-050: \"#F3F5FB\"\n  lg-harbor-100: \"#EDF0F8\"\n  lg-harbor-150: \"#E7EBF6\"\n  lg-harbor-200: \"#DCE2F0\"\n  lg-harbor-300: \"#C3CCE0\"\n  lg-harbor-400: \"#97A3C0\"\n  lg-harbor-500: \"#5C6A8E\"\n  lg-harbor-600: \"#47547A\"\n  lg-harbor-700: \"#34406A\"\n  lg-harbor-800: \"#1F2A4E\"\n  lg-harbor-900: \"#0A1024\"\n  lg-harbor-950: \"#050A14\"\n  lg-harbor-deep: \"#001B3C\"\n  lg-indigo-100: \"#E2E9FB\"\n  lg-indigo-200: \"#B9C8EE\"\n  lg-indigo-300: \"#93AEE6\"\n  lg-indigo-400: \"#6A8DD8\"\n  lg-indigo-500: \"#3D5FB8\"\n  lg-indigo-600: \"#19398D\"\n  lg-indigo-700: \"#142E73\"\n  lg-indigo-ring: \"#324F9A\"\n  lg-teal-500: \"#119B8E\"\n  lg-teal-400: \"#2FB3A6\"\n  lg-crimson-600: \"#9B0033\"\n  primary: \"#050A14\"\n  neutral: \"#FFFFFF\"\n  tertiary: \"#9B0033\"\n  secondary: \"#97A3C0\"\ntypography:\n  sans:\n    fontFamily: \"Geist Sans\"\n  mono:\n    fontFamily: \"Geist Mono\"\nrounded:\n  base: \"0.75rem\"\n  lg: \"0.75rem\"\n---\n\n# Ledger\n\n## Overview\n\nDashboard design system on shadcn/ui: one glass surface, one hairline grid, one harbor indigo signal colour, and a 14-step neutral ramp biased toward hue 267.\n\nGenerated from `src/features/ledger/tokens.json` (or `features/ledger/tokens.json`); edit the spec or tokens, not this file.\n\n## Colors\n\n- **lg-harbor-000 (#FFFFFF):** Brand primitive\n- **lg-harbor-025 (#FAFBFE):** Brand primitive\n- **lg-harbor-050 (#F3F5FB):** Brand primitive\n- **lg-harbor-100 (#EDF0F8):** Brand primitive\n- **lg-harbor-150 (#E7EBF6):** Brand primitive\n- **lg-harbor-200 (#DCE2F0):** Brand primitive\n- **lg-harbor-300 (#C3CCE0):** Brand primitive\n- **lg-harbor-400 (#97A3C0):** Brand primitive\n- **lg-harbor-500 (#5C6A8E):** Brand primitive\n- **lg-harbor-600 (#47547A):** Brand primitive\n- **lg-harbor-700 (#34406A):** Brand primitive\n- **lg-harbor-800 (#1F2A4E):** Brand primitive\n- **lg-harbor-900 (#0A1024):** Brand primitive\n- **lg-harbor-950 (#050A14):** Brand primitive\n- **lg-harbor-deep (#001B3C):** Brand primitive\n- **lg-indigo-100 (#E2E9FB):** Brand primitive\n- **lg-indigo-200 (#B9C8EE):** Brand primitive\n- **lg-indigo-300 (#93AEE6):** Brand primitive\n- **lg-indigo-400 (#6A8DD8):** Brand primitive\n- **lg-indigo-500 (#3D5FB8):** Brand primitive\n- **lg-indigo-600 (#19398D):** Brand primitive\n- **lg-indigo-700 (#142E73):** Brand primitive\n- **lg-indigo-ring (#324F9A):** Brand primitive\n- **lg-teal-500 (#119B8E):** Brand primitive\n- **lg-teal-400 (#2FB3A6):** Brand primitive\n- **lg-crimson-600 (#9B0033):** Brand primitive\n\n## Typography\n\n- **sans:** Geist Sans\n- **mono:** Geist Mono\n\n## Honest Contrast Ledger\n\n1 pairs computed from hex (1 published FAIL pair(s) < 4.5:1):\n\n| Pair | Ratio | Verdict | Permitted Job |\n|---|---:|---|---|\n| chart-4 #b9c8ee on panel (`#B9C8EE` on `#FFFFFF`) | 1.67:1 | FAIL | Wash / fill / graphic only — never body type |\n\n## CVD Safety Gate\n\nDeuteranopia, Protanopia, and Tritanopia simulated in OKLab across 2 pair(s) (threshold: ΔE_OK ≥ 0.045). Minimum ΔE_OK = **0.623** — **PASS**.\n\n| Pair | Deuteranopia ΔE_OK | Protanopia ΔE_OK | Tritanopia ΔE_OK | Min ΔE_OK | Status |\n|---|---:|---:|---:|---:|---|\n| Accent vs Ink | 0.639 | 0.637 | 0.623 | 0.623 | PASS |\n| Accent vs Ground | 0.639 | 0.637 | 0.623 | 0.623 | PASS |\n\n",
+    "svgs": {
+      "glyph.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"32\" height=\"32\" fill=\"none\" role=\"img\" aria-label=\"Ledger glyph\">\n  <g fill=\"#0a1024\"><path d=\"M4 4H26V26H4Z M38 4H60V26H38Z M4 38H26V60H4Z M40 40H58V58H40Z\"/></g>\n</svg>\n",
+      "icon.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Ledger icon\">\n  <rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#0a1024\"/><g transform=\"translate(8 8) scale(0.75)\"><g fill=\"#fafbfe\"><path d=\"M4 4H26V26H4Z M38 4H60V26H38Z M4 38H26V60H4Z M40 40H58V58H40Z\"/></g></g>\n</svg>\n",
+      "lockup-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210.33 64\" width=\"210\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Ledger horizontal lockup reverse\">\n  <g><g fill=\"#fafbfe\"><path d=\"M4 4H26V26H4Z M38 4H60V26H38Z M4 38H26V60H4Z M40 40H58V58H40Z\"/></g></g>\n  <g transform=\"translate(72 19) scale(1.08)\"><g fill=\"#fafbfe\" fill-rule=\"evenodd\"><path transform=\"translate(0 0)\" d=\"M0 0H4.5V20H15V24H0V0Z\"/><path transform=\"translate(17.8 0)\" d=\"M0 0H15.5V4H4.5V9.8H14V13.8H4.5V20H16V24H0V0Z\"/><path transform=\"translate(36.6 0)\" d=\"M0 0H8.8C14.6 0 18 4.2 18 12C18 19.8 14.6 24 8.8 24H0V0ZM4.5 4V20H8.5C11.8 20 13.5 17.3 13.5 12C13.5 6.7 11.8 4 8.5 4H4.5Z\"/><path transform=\"translate(57.4 0)\" d=\"M17.6 7.5H13C12.4 5.1 11 4 8.9 4C6 4 4.5 6.4 4.5 12C4.5 17.6 6 20 9.1 20C11.6 20 13.3 18.5 13.5 15.2H9.2V11.4H18V24H14.6L14.1 21.1C12.7 23.1 10.7 24 8.2 24C2.9 24 0 19.6 0 12C0 4.4 3.1 0 8.8 0C13.8 0 16.9 2.7 17.6 7.5Z\"/><path transform=\"translate(78.2 0)\" d=\"M0 0H15.5V4H4.5V9.8H14V13.8H4.5V20H16V24H0V0Z\"/><path transform=\"translate(97 0)\" d=\"M0 0H10.2C14.6 0 17 2.5 17 7.2C17 10.6 15.5 13 12.8 14L18 24H13L8.4 14.6H4.5V24H0V0ZM4.5 4V10.8H9.6C11.5 10.8 12.5 9.6 12.5 7.4C12.5 5.2 11.5 4 9.6 4H4.5Z\"/><rect x=\"119\" y=\"19\" width=\"5\" height=\"5\" fill=\"#fafbfe\"/></g></g>\n</svg>\n",
+      "lockup-stacked.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 158 112\" width=\"158\" height=\"112\" fill=\"none\" role=\"img\" aria-label=\"Ledger stacked lockup\">\n  <g transform=\"translate(47 4)\"><g fill=\"#0a1024\"><path d=\"M4 4H26V26H4Z M38 4H60V26H38Z M4 38H26V60H4Z M40 40H58V58H40Z\"/></g></g>\n  <g transform=\"translate(11.83 78) scale(1.08)\"><g fill=\"#0a1024\" fill-rule=\"evenodd\"><path transform=\"translate(0 0)\" d=\"M0 0H4.5V20H15V24H0V0Z\"/><path transform=\"translate(17.8 0)\" d=\"M0 0H15.5V4H4.5V9.8H14V13.8H4.5V20H16V24H0V0Z\"/><path transform=\"translate(36.6 0)\" d=\"M0 0H8.8C14.6 0 18 4.2 18 12C18 19.8 14.6 24 8.8 24H0V0ZM4.5 4V20H8.5C11.8 20 13.5 17.3 13.5 12C13.5 6.7 11.8 4 8.5 4H4.5Z\"/><path transform=\"translate(57.4 0)\" d=\"M17.6 7.5H13C12.4 5.1 11 4 8.9 4C6 4 4.5 6.4 4.5 12C4.5 17.6 6 20 9.1 20C11.6 20 13.3 18.5 13.5 15.2H9.2V11.4H18V24H14.6L14.1 21.1C12.7 23.1 10.7 24 8.2 24C2.9 24 0 19.6 0 12C0 4.4 3.1 0 8.8 0C13.8 0 16.9 2.7 17.6 7.5Z\"/><path transform=\"translate(78.2 0)\" d=\"M0 0H15.5V4H4.5V9.8H14V13.8H4.5V20H16V24H0V0Z\"/><path transform=\"translate(97 0)\" d=\"M0 0H10.2C14.6 0 17 2.5 17 7.2C17 10.6 15.5 13 12.8 14L18 24H13L8.4 14.6H4.5V24H0V0ZM4.5 4V10.8H9.6C11.5 10.8 12.5 9.6 12.5 7.4C12.5 5.2 11.5 4 9.6 4H4.5Z\"/><rect x=\"119\" y=\"19\" width=\"5\" height=\"5\" fill=\"#0a1024\"/></g></g>\n</svg>\n",
+      "lockup.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210.33 64\" width=\"210\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Ledger horizontal lockup\">\n  <g><g fill=\"#0a1024\"><path d=\"M4 4H26V26H4Z M38 4H60V26H38Z M4 38H26V60H4Z M40 40H58V58H40Z\"/></g></g>\n  <g transform=\"translate(72 19) scale(1.08)\"><g fill=\"#0a1024\" fill-rule=\"evenodd\"><path transform=\"translate(0 0)\" d=\"M0 0H4.5V20H15V24H0V0Z\"/><path transform=\"translate(17.8 0)\" d=\"M0 0H15.5V4H4.5V9.8H14V13.8H4.5V20H16V24H0V0Z\"/><path transform=\"translate(36.6 0)\" d=\"M0 0H8.8C14.6 0 18 4.2 18 12C18 19.8 14.6 24 8.8 24H0V0ZM4.5 4V20H8.5C11.8 20 13.5 17.3 13.5 12C13.5 6.7 11.8 4 8.5 4H4.5Z\"/><path transform=\"translate(57.4 0)\" d=\"M17.6 7.5H13C12.4 5.1 11 4 8.9 4C6 4 4.5 6.4 4.5 12C4.5 17.6 6 20 9.1 20C11.6 20 13.3 18.5 13.5 15.2H9.2V11.4H18V24H14.6L14.1 21.1C12.7 23.1 10.7 24 8.2 24C2.9 24 0 19.6 0 12C0 4.4 3.1 0 8.8 0C13.8 0 16.9 2.7 17.6 7.5Z\"/><path transform=\"translate(78.2 0)\" d=\"M0 0H15.5V4H4.5V9.8H14V13.8H4.5V20H16V24H0V0Z\"/><path transform=\"translate(97 0)\" d=\"M0 0H10.2C14.6 0 17 2.5 17 7.2C17 10.6 15.5 13 12.8 14L18 24H13L8.4 14.6H4.5V24H0V0ZM4.5 4V10.8H9.6C11.5 10.8 12.5 9.6 12.5 7.4C12.5 5.2 11.5 4 9.6 4H4.5Z\"/><rect x=\"119\" y=\"19\" width=\"5\" height=\"5\" fill=\"#0a1024\"/></g></g>\n</svg>\n",
+      "mark-compact-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"16\" height=\"16\" fill=\"none\" role=\"img\" aria-label=\"Ledger compact mark reverse 16px\">\n  <g fill=\"#fafbfe\"><path d=\"M4 4H26V26H4Z M38 4H60V26H38Z M4 38H26V60H4Z M40 40H58V58H40Z\"/></g>\n</svg>\n",
+      "mark-compact.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"16\" height=\"16\" fill=\"none\" role=\"img\" aria-label=\"Ledger compact mark 16px\">\n  <g fill=\"#0a1024\"><path d=\"M4 4H26V26H4Z M38 4H60V26H38Z M4 38H26V60H4Z M40 40H58V58H40Z\"/></g>\n</svg>\n",
+      "mark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Ledger mark reverse\">\n  <g fill=\"#fafbfe\"><path d=\"M4 4H26V26H4Z M38 4H60V26H38Z M4 38H26V60H4Z M40 40H58V58H40Z\"/></g>\n</svg>\n",
+      "mark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Ledger mark\">\n  <g fill=\"#0a1024\"><path d=\"M4 4H26V26H4Z M38 4H60V26H38Z M4 38H26V60H4Z M40 40H58V58H40Z\"/></g>\n</svg>\n",
+      "wordmark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 124 24\" width=\"248\" height=\"48\" fill=\"none\" role=\"img\" aria-label=\"Ledger wordmark reverse\">\n  <g fill=\"#fafbfe\" fill-rule=\"evenodd\"><path transform=\"translate(0 0)\" d=\"M0 0H4.5V20H15V24H0V0Z\"/><path transform=\"translate(17.8 0)\" d=\"M0 0H15.5V4H4.5V9.8H14V13.8H4.5V20H16V24H0V0Z\"/><path transform=\"translate(36.6 0)\" d=\"M0 0H8.8C14.6 0 18 4.2 18 12C18 19.8 14.6 24 8.8 24H0V0ZM4.5 4V20H8.5C11.8 20 13.5 17.3 13.5 12C13.5 6.7 11.8 4 8.5 4H4.5Z\"/><path transform=\"translate(57.4 0)\" d=\"M17.6 7.5H13C12.4 5.1 11 4 8.9 4C6 4 4.5 6.4 4.5 12C4.5 17.6 6 20 9.1 20C11.6 20 13.3 18.5 13.5 15.2H9.2V11.4H18V24H14.6L14.1 21.1C12.7 23.1 10.7 24 8.2 24C2.9 24 0 19.6 0 12C0 4.4 3.1 0 8.8 0C13.8 0 16.9 2.7 17.6 7.5Z\"/><path transform=\"translate(78.2 0)\" d=\"M0 0H15.5V4H4.5V9.8H14V13.8H4.5V20H16V24H0V0Z\"/><path transform=\"translate(97 0)\" d=\"M0 0H10.2C14.6 0 17 2.5 17 7.2C17 10.6 15.5 13 12.8 14L18 24H13L8.4 14.6H4.5V24H0V0ZM4.5 4V10.8H9.6C11.5 10.8 12.5 9.6 12.5 7.4C12.5 5.2 11.5 4 9.6 4H4.5Z\"/><rect x=\"119\" y=\"19\" width=\"5\" height=\"5\" fill=\"#fafbfe\"/></g>\n</svg>\n",
+      "wordmark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 124 24\" width=\"248\" height=\"48\" fill=\"none\" role=\"img\" aria-label=\"Ledger wordmark\">\n  <g fill=\"#0a1024\" fill-rule=\"evenodd\"><path transform=\"translate(0 0)\" d=\"M0 0H4.5V20H15V24H0V0Z\"/><path transform=\"translate(17.8 0)\" d=\"M0 0H15.5V4H4.5V9.8H14V13.8H4.5V20H16V24H0V0Z\"/><path transform=\"translate(36.6 0)\" d=\"M0 0H8.8C14.6 0 18 4.2 18 12C18 19.8 14.6 24 8.8 24H0V0ZM4.5 4V20H8.5C11.8 20 13.5 17.3 13.5 12C13.5 6.7 11.8 4 8.5 4H4.5Z\"/><path transform=\"translate(57.4 0)\" d=\"M17.6 7.5H13C12.4 5.1 11 4 8.9 4C6 4 4.5 6.4 4.5 12C4.5 17.6 6 20 9.1 20C11.6 20 13.3 18.5 13.5 15.2H9.2V11.4H18V24H14.6L14.1 21.1C12.7 23.1 10.7 24 8.2 24C2.9 24 0 19.6 0 12C0 4.4 3.1 0 8.8 0C13.8 0 16.9 2.7 17.6 7.5Z\"/><path transform=\"translate(78.2 0)\" d=\"M0 0H15.5V4H4.5V9.8H14V13.8H4.5V20H16V24H0V0Z\"/><path transform=\"translate(97 0)\" d=\"M0 0H10.2C14.6 0 17 2.5 17 7.2C17 10.6 15.5 13 12.8 14L18 24H13L8.4 14.6H4.5V24H0V0ZM4.5 4V10.8H9.6C11.5 10.8 12.5 9.6 12.5 7.4C12.5 5.2 11.5 4 9.6 4H4.5Z\"/><rect x=\"119\" y=\"19\" width=\"5\" height=\"5\" fill=\"#0a1024\"/></g>\n</svg>\n"
+    },
+    "castSvgs": {
+      "beacon.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Beacon companion mark\">\n  <path d=\"M32 8L46 22L32 36L18 22Z M10 46H54V54H10Z\" fill=\"#0a1024\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "grid.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Grid companion mark\">\n  <path d=\"M10 10H28V28H10Z M36 10H54V28H36Z M10 36H28V54H10Z M36 36H54V54H36Z\" fill=\"#0a1024\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "notch.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Notch companion mark\">\n  <path d=\"M10 10H54V54H10V36H26V28H10Z\" fill=\"#0a1024\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "pane.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Pane companion mark\">\n  <path d=\"M8 10H56V16H8Z M8 48H56V54H8Z M8 10H14V54H8Z M50 10H56V54H50Z M29 16H35V48H29Z\" fill=\"#0a1024\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "slab.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Slab companion mark\">\n  <path d=\"M10 40h44v8H10z\" fill=\"#0a1024\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "step.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Step companion mark\">\n  <path d=\"M8 44H56V54H8Z M18 30H56V40H18Z M32 16H56V26H32Z\" fill=\"#0a1024\" fill-rule=\"evenodd\"/>\n</svg>\n"
+    },
+    "boardNote": "Board verified at 3000x2250 WebP <= 750KB; historical Playwright/photographic boards retain their custom visual composition."
+  }
+}

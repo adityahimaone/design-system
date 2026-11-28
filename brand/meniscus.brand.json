@@ -1,0 +1,485 @@
+{
+  "name": "Meniscus",
+  "slug": "meniscus",
+  "namespace": "--me-",
+  "case": "00",
+  "polarity": "light",
+  "collection": "press",
+  "fonts": {
+    "display": "Bricolage Grotesque",
+    "reading": "Schibsted Grotesk",
+    "mono": "Geist Mono"
+  },
+  "primitives": [
+    {
+      "name": "ground",
+      "value": "#0e1013",
+      "role": "Page ground — smoked graphite, never #000"
+    },
+    {
+      "name": "wash",
+      "value": "#191c21",
+      "role": "Raised pane — one 6% lift over the ground"
+    },
+    {
+      "name": "plate",
+      "value": "#101317",
+      "role": "Solid reading surface under type"
+    },
+    {
+      "name": "ink",
+      "value": "#f3f2ef",
+      "role": "Primary ink and the mark body"
+    },
+    {
+      "name": "ash",
+      "value": "#8d939c",
+      "role": "Secondary text, metadata, labels"
+    },
+    {
+      "name": "graphite",
+      "value": "#5a6169",
+      "role": "Tertiary — hairlines and graphic weight only"
+    },
+    {
+      "name": "signal",
+      "value": "#ffa768",
+      "role": "The one caustic — light leaving the glass"
+    },
+    {
+      "name": "signal-ink",
+      "value": "#8f4f12",
+      "role": "Caustic on board, where amber measures 1.6:1"
+    },
+    {
+      "name": "paper",
+      "value": "#f4f2ee",
+      "role": "Board scope ground"
+    },
+    {
+      "name": "ink-solid",
+      "value": "#12151a",
+      "role": "Board scope ink"
+    },
+    {
+      "name": "alert",
+      "value": "#f07a6b",
+      "role": "Error ink on the ground"
+    },
+    {
+      "name": "alert-ink",
+      "value": "#9c352a",
+      "role": "Error ink on board"
+    }
+  ],
+  "synthesis": {
+    "essence": "The frame is glass; the work is the colour.",
+    "oneSentence": "The identity of a design-system library: smoked graphite under glass, panes that lift by a 1px specular edge instead of a shadow, one warm caustic where the light exits, and a mark that is the hero band cut into a tile.",
+    "surface": "smoked glass over graphite",
+    "material": "smoked glass over graphite",
+    "edge": "1px specular hairline — ink at 12%, doubled to 34% on the top edge only",
+    "track": "constructed"
+  },
+  "mark": {
+    "geometry": "a tile with the liquid line scooped out of its top edge",
+    "wordmark": "MENISCUS"
+  },
+  "overrides": {
+    "reason": "Retrofitted v7.0 case (meniscus) — preserves exact shipped marks, CSS scopes, token schema, and editorial DESIGN.md without redesign.",
+    "deviations": [
+      "hand-tuned brand SVGs & wordmarks preserved from shipped case",
+      "6-mark companion cast SVGs preserved",
+      "shipped DESIGN.md narrative & contrast/CVD tables preserved",
+      "legacy token schema & multi-layer CSS preserved without redesign",
+      "canonical tokens.json lives in src/features/<slug>/ only (no public copy)"
+    ],
+    "skipGeneratedFields": true,
+    "skipBrandkitHtml": false,
+    "publicTokensCopy": false,
+    "tokensJson": {
+      "meta": {
+        "name": "Meniscus",
+        "version": "1.0.0",
+        "year": 2026,
+        "author": "Aditya Himawan",
+        "case": "Case 00 — the shelf",
+        "namespace": "--me-",
+        "archetype": "minimal",
+        "primaryAccent": "signal",
+        "essence": "The frame is glass; the work is the colour.",
+        "promise": "A shelf that frames twenty-four systems without competing with any of them.",
+        "family": "meniscus-scoop",
+        "track": "constructed",
+        "gate": "v3.7",
+        "oneSentence": "The identity of a design-system library: smoked graphite under glass, panes that lift by a 1px specular edge instead of a shadow, one warm caustic where the light exits, and a mark that is the hero band cut into a tile.",
+        "fieldImage": "/brand/meniscus/field-glass.svg",
+        "slug": "meniscus",
+        "polarity": "light",
+        "legacy": true
+      },
+      "theme": {
+        "family": "meniscus-scoop",
+        "material": "smoked glass over graphite",
+        "edge": "1px specular hairline — ink at 12%, doubled to 34% on the top edge only",
+        "offset": "panes lift 1px; the edge does the work, never the shadow",
+        "stroke": "none in the mark",
+        "tile": "44 × 44 on a 64 grid, 6 radius",
+        "radius": "10 on panes · 6 in the mark · 999 on pills",
+        "ring": "2px caustic, 3px offset",
+        "density": "12 / 16 / 24 / 32",
+        "label": "mono 10px, 0.14em, uppercase",
+        "field-recipe": "glass",
+        "mark-form": "a tile with the liquid line scooped out of its top edge"
+      },
+      "sections": [
+        "hero",
+        "premise",
+        "mark",
+        "caustic",
+        "voice",
+        "components",
+        "index",
+        "tokens"
+      ],
+      "primitives": [
+        {
+          "name": "ground",
+          "value": "#0e1013",
+          "role": "Page ground — smoked graphite, never #000"
+        },
+        {
+          "name": "wash",
+          "value": "#191c21",
+          "role": "Raised pane — one 6% lift over the ground"
+        },
+        {
+          "name": "plate",
+          "value": "#101317",
+          "role": "Solid reading surface under type"
+        },
+        {
+          "name": "ink",
+          "value": "#f3f2ef",
+          "role": "Primary ink and the mark body"
+        },
+        {
+          "name": "ash",
+          "value": "#8d939c",
+          "role": "Secondary text, metadata, labels"
+        },
+        {
+          "name": "graphite",
+          "value": "#5a6169",
+          "role": "Tertiary — hairlines and graphic weight only"
+        },
+        {
+          "name": "signal",
+          "value": "#ffa768",
+          "role": "The one caustic — light leaving the glass"
+        },
+        {
+          "name": "signal-ink",
+          "value": "#8f4f12",
+          "role": "Caustic on board, where amber measures 1.6:1"
+        },
+        {
+          "name": "paper",
+          "value": "#f4f2ee",
+          "role": "Board scope ground"
+        },
+        {
+          "name": "ink-solid",
+          "value": "#12151a",
+          "role": "Board scope ink"
+        },
+        {
+          "name": "alert",
+          "value": "#f07a6b",
+          "role": "Error ink on the ground"
+        },
+        {
+          "name": "alert-ink",
+          "value": "#9c352a",
+          "role": "Error ink on board"
+        }
+      ],
+      "type": [
+        {
+          "name": "font-display",
+          "value": "'Bricolage Grotesque', 'Archivo', sans-serif"
+        },
+        {
+          "name": "font-reading",
+          "value": "'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif"
+        },
+        {
+          "name": "font-mono",
+          "value": "'Geist Mono', ui-monospace, monospace"
+        }
+      ],
+      "semantic": {
+        "dark": [
+          {
+            "name": "surface-page",
+            "value": "var(--me-ground)",
+            "role": "Smoked scope — the page"
+          },
+          {
+            "name": "surface-raised",
+            "value": "var(--me-wash)",
+            "role": "Smoked scope — a pane"
+          },
+          {
+            "name": "surface-plate",
+            "value": "var(--me-plate)",
+            "role": "Smoked scope — solid plate under type"
+          },
+          {
+            "name": "text-primary",
+            "value": "var(--me-ink)",
+            "role": "Smoked scope — body ink"
+          },
+          {
+            "name": "text-secondary",
+            "value": "var(--me-ash)",
+            "role": "Smoked scope — metadata"
+          },
+          {
+            "name": "text-on-plate",
+            "value": "var(--me-ink)",
+            "role": "Smoked scope — ink on the plate"
+          },
+          {
+            "name": "accent",
+            "value": "var(--me-signal)",
+            "role": "Smoked scope — the caustic"
+          },
+          {
+            "name": "rule",
+            "value": "color-mix(in oklab, var(--me-ink) 11%, transparent)",
+            "role": "Hairline"
+          },
+          {
+            "name": "rule-strong",
+            "value": "color-mix(in oklab, var(--me-ink) 24%, transparent)",
+            "role": "Pane edge, focus-adjacent rule"
+          },
+          {
+            "name": "danger",
+            "value": "var(--me-alert)",
+            "role": "Error"
+          }
+        ],
+        "paper": [
+          {
+            "name": "surface-page",
+            "value": "var(--me-paper)",
+            "role": "Board scope — the page"
+          },
+          {
+            "name": "surface-raised",
+            "value": "color-mix(in oklab, var(--me-ink-solid) 5%, var(--me-paper))",
+            "role": "Board scope — a pane"
+          },
+          {
+            "name": "surface-plate",
+            "value": "var(--me-ink-solid)",
+            "role": "Board scope — solid plate"
+          },
+          {
+            "name": "text-primary",
+            "value": "var(--me-ink-solid)",
+            "role": "Board scope — body ink"
+          },
+          {
+            "name": "text-secondary",
+            "value": "var(--me-graphite)",
+            "role": "Board scope — metadata"
+          },
+          {
+            "name": "text-on-plate",
+            "value": "var(--me-paper)",
+            "role": "Board scope — ink on the plate"
+          },
+          {
+            "name": "accent",
+            "value": "var(--me-signal-ink)",
+            "role": "Board scope — the caustic, darkened"
+          },
+          {
+            "name": "rule",
+            "value": "color-mix(in oklab, var(--me-ink-solid) 14%, transparent)",
+            "role": "Hairline"
+          },
+          {
+            "name": "rule-strong",
+            "value": "color-mix(in oklab, var(--me-ink-solid) 30%, transparent)",
+            "role": "Pane edge"
+          },
+          {
+            "name": "danger",
+            "value": "var(--me-alert-ink)",
+            "role": "Error"
+          }
+        ]
+      },
+      "contrast": [
+        {
+          "label": "ink on ground",
+          "fg": "#f3f2ef",
+          "bg": "#0e1013",
+          "ratio": 17.02,
+          "job": "Body ink on the smoked ground",
+          "pass": true
+        },
+        {
+          "label": "ink on wash",
+          "fg": "#f3f2ef",
+          "bg": "#191c21",
+          "ratio": 15.26,
+          "job": "Body ink on a pane",
+          "pass": true
+        },
+        {
+          "label": "ash on ground",
+          "fg": "#8d939c",
+          "bg": "#0e1013",
+          "ratio": 6.16,
+          "job": "Metadata and labels on the ground",
+          "pass": true
+        },
+        {
+          "label": "ash on wash",
+          "fg": "#8d939c",
+          "bg": "#191c21",
+          "ratio": 5.52,
+          "job": "Metadata on a pane",
+          "pass": true
+        },
+        {
+          "label": "graphite on ground",
+          "fg": "#5a6169",
+          "bg": "#0e1013",
+          "ratio": 3.04,
+          "job": "1px hairlines and graphic weight — never type below 24px",
+          "pass": false
+        },
+        {
+          "label": "signal on ground",
+          "fg": "#ffa768",
+          "bg": "#0e1013",
+          "ratio": 9.96,
+          "job": "The caustic: links, active tab, small labels",
+          "pass": true
+        },
+        {
+          "label": "signal on wash",
+          "fg": "#ffa768",
+          "bg": "#191c21",
+          "ratio": 8.93,
+          "job": "The caustic on a pane",
+          "pass": true
+        },
+        {
+          "label": "ground on signal",
+          "fg": "#0e1013",
+          "bg": "#ffa768",
+          "ratio": 9.96,
+          "job": "Button label on caustic — the only ink that works there",
+          "pass": true
+        },
+        {
+          "label": "ink on signal",
+          "fg": "#f3f2ef",
+          "bg": "#ffa768",
+          "ratio": 1.71,
+          "job": "Never: paper ink on caustic",
+          "pass": false
+        },
+        {
+          "label": "ink-solid on paper",
+          "fg": "#12151a",
+          "bg": "#f4f2ee",
+          "ratio": 16.36,
+          "job": "Body ink on board",
+          "pass": true
+        },
+        {
+          "label": "graphite on paper",
+          "fg": "#5a6169",
+          "bg": "#f4f2ee",
+          "ratio": 5.61,
+          "job": "Board scope metadata",
+          "pass": true
+        },
+        {
+          "label": "ash on paper",
+          "fg": "#8d939c",
+          "bg": "#f4f2ee",
+          "ratio": 2.77,
+          "job": "Never on board — ash measures 2.77:1 there",
+          "pass": false
+        },
+        {
+          "label": "signal-ink on paper",
+          "fg": "#8f4f12",
+          "bg": "#f4f2ee",
+          "ratio": 5.7,
+          "job": "Caustic on board",
+          "pass": true
+        },
+        {
+          "label": "alert on ground",
+          "fg": "#f07a6b",
+          "bg": "#0e1013",
+          "ratio": 6.99,
+          "job": "Error ink on the ground",
+          "pass": true
+        },
+        {
+          "label": "alert-ink on paper",
+          "fg": "#9c352a",
+          "bg": "#f4f2ee",
+          "ratio": 6.35,
+          "job": "Error ink on board",
+          "pass": true
+        }
+      ],
+      "radius": {
+        "xs": 3,
+        "sm": 6,
+        "md": 10,
+        "lg": 16,
+        "xl": 24,
+        "pill": 999
+      }
+    },
+    "tokensCss": "/* Meniscus — token layer. Three layers: primitive → semantic → component.\n   Namespaced --me-. The primitive never flips; only the semantic layer swaps,\n   under [data-me]. */\n\n.me-scope {\n  /* ── 1 · primitive — the material, named once ─────────────────────── */\n  --me-ground: #0e1013;\n  --me-wash: #191c21;\n  --me-plate: #101317;\n  --me-ink: #f3f2ef;\n  --me-ash: #8d939c;\n  --me-graphite: #5a6169;\n  --me-signal: #ffa768;\n  --me-signal-ink: #8f4f12;\n  --me-paper: #f4f2ee;\n  --me-ink-solid: #12151a;\n  --me-alert: #f07a6b;\n  --me-alert-ink: #9c352a;\n\n  /* ── 2 · semantic — the job ───────────────────────────────────────── */\n  /* smoked scope (default) */\n  --me-surface-page: var(--me-ground);\n  --me-surface-raised: var(--me-wash);\n  --me-surface-plate: var(--me-plate);\n  --me-text-primary: var(--me-ink);\n  --me-text-secondary: var(--me-ash);\n  --me-text-on-plate: var(--me-ink);\n  --me-accent: var(--me-signal);\n  --me-accent-ink: var(--me-ground);\n  --me-rule: color-mix(in oklab, var(--me-ink) 11%, transparent);\n  --me-rule-strong: color-mix(in oklab, var(--me-ink) 24%, transparent);\n  --me-danger: var(--me-alert);\n  --me-focus: var(--me-signal);\n\n  /* ── the material: glass, as component tokens ─────────────────────── */\n  /* A pane is never a flat fill. It is a lift, an edge and a highlight. */\n  --me-pane: color-mix(in oklab, var(--me-ink) 5%, transparent);\n  --me-pane-hover: color-mix(in oklab, var(--me-ink) 8.5%, transparent);\n  --me-pane-sunk: color-mix(in oklab, var(--me-ground) 55%, transparent);\n  --me-pane-edge: color-mix(in oklab, var(--me-ink) 13%, transparent);\n  --me-pane-edge-hover: color-mix(in oklab, var(--me-ink) 26%, transparent);\n  --me-specular: color-mix(in oklab, var(--me-ink) 40%, transparent);\n  --me-blur: 22px;\n  --me-blur-sm: 12px;\n  --me-shadow: 0 24px 60px -32px rgb(0 0 0 / 0.85);\n  --me-shadow-sm: 0 8px 24px -14px rgb(0 0 0 / 0.7);\n\n  /* ── type ─────────────────────────────────────────────────────────── */\n  --me-font-display: 'Bricolage Grotesque', 'Archivo', sans-serif;\n  --me-font-reading: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif;\n  --me-font-mono: 'Geist Mono', ui-monospace, monospace;\n\n  --me-t-display: clamp(2.5rem, 6.8vw, 6rem);\n  --me-t-h1: clamp(1.9rem, 3.4vw, 2.85rem);\n  --me-t-h2: clamp(1.35rem, 2vw, 1.8rem);\n  --me-t-h3: 1.0625rem;\n  --me-t-lead: clamp(1rem, 1.15vw, 1.1875rem);\n  --me-t-body: 0.9375rem;\n  --me-t-small: 0.8125rem;\n  --me-t-label: 0.6875rem;\n\n  --me-lh-display: 0.9;\n  --me-lh-h1: 1.04;\n  --me-lh-body: 1.66;\n  --me-lh-tight: 1.2;\n\n  --me-ls-display: -0.038em;\n  --me-ls-h1: -0.024em;\n  --me-ls-body: -0.008em;\n  --me-ls-label: 0.14em;\n\n  --me-w-display: 800;\n  --me-w-h: 700;\n  --me-w-body: 400;\n\n  --me-measure: 64ch;\n\n  /* ── space, radius, motion ────────────────────────────────────────── */\n  --me-s1: 4px;\n  --me-s2: 8px;\n  --me-s3: 12px;\n  --me-s4: 16px;\n  --me-s5: 24px;\n  --me-s6: 32px;\n  --me-s7: 48px;\n  --me-s8: 64px;\n  --me-s9: 96px;\n  --me-s10: 128px;\n\n  --me-r-xs: 3px;\n  --me-r-sm: 6px;\n  --me-r-md: 10px;\n  --me-r-lg: 16px;\n  --me-r-xl: 24px;\n  --me-r-pill: 999px;\n\n  --me-dur-1: 120ms;\n  --me-dur-2: 240ms;\n  --me-dur-3: 480ms;\n  --me-ease-out: cubic-bezier(0.16, 1, 0.3, 1);\n  --me-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);\n  --me-ease-linear: linear;\n\n  /* ── 3 · component — the only place a component knows its colour ──── */\n  --me-card-bg: var(--me-pane);\n  --me-card-edge: var(--me-pane-edge);\n  --me-button-bg: var(--me-accent);\n  --me-button-ink: var(--me-accent-ink);\n  --me-tab-bg: color-mix(in oklab, var(--me-ink) 7%, transparent);\n  --me-field-bg: color-mix(in oklab, var(--me-ground) 45%, transparent);\n  --me-field-grid: url('/brand/meniscus/field-glass.svg');\n}\n\n/* board scope — the same system read on a light plate. Same primitives,\n   swapped jobs. Never a mode-prefixed primitive. */\n.me-scope[data-me='paper'],\n[data-me='paper'] .me-scope {\n  --me-surface-page: var(--me-paper);\n  --me-surface-raised: color-mix(in oklab, var(--me-ink-solid) 5%, var(--me-paper));\n  --me-surface-plate: var(--me-ink-solid);\n  --me-text-primary: var(--me-ink-solid);\n  --me-text-secondary: var(--me-graphite);\n  --me-text-on-plate: var(--me-paper);\n  --me-accent: var(--me-signal-ink);\n  --me-accent-ink: var(--me-paper);\n  --me-rule: color-mix(in oklab, var(--me-ink-solid) 14%, transparent);\n  --me-rule-strong: color-mix(in oklab, var(--me-ink-solid) 30%, transparent);\n  --me-danger: var(--me-alert-ink);\n  --me-focus: var(--me-signal-ink);\n\n  --me-pane: color-mix(in oklab, var(--me-ink-solid) 4.5%, transparent);\n  --me-pane-hover: color-mix(in oklab, var(--me-ink-solid) 7%, transparent);\n  --me-pane-sunk: color-mix(in oklab, var(--me-ink-solid) 8%, transparent);\n  --me-pane-edge: color-mix(in oklab, var(--me-ink-solid) 14%, transparent);\n  --me-pane-edge-hover: color-mix(in oklab, var(--me-ink-solid) 26%, transparent);\n  --me-specular: color-mix(in oklab, var(--me-ink-solid) 22%, transparent);\n  --me-shadow: 0 24px 60px -36px color-mix(in oklab, var(--me-ink-solid) 40%, transparent);\n  --me-shadow-sm: 0 8px 24px -16px color-mix(in oklab, var(--me-ink-solid) 32%, transparent);\n\n  --me-tab-bg: color-mix(in oklab, var(--me-ink-solid) 6%, var(--me-paper));\n  --me-field-bg: color-mix(in oklab, var(--me-ink-solid) 4%, var(--me-paper));\n  --me-button-ink: var(--me-paper);\n}\n",
+    "designMd": "---\nversion: alpha\nname: \"Meniscus\"\ndescription: \"The identity of a design-system library: smoked graphite under glass, panes that lift by a 1px specular edge instead of a shadow, one warm caustic where the light exits, and a mark that is the hero band cut into a tile.\"\ncolors:\n  ground: \"#0E1013\"\n  wash: \"#191C21\"\n  plate: \"#101317\"\n  ink: \"#F3F2EF\"\n  ash: \"#8D939C\"\n  graphite: \"#5A6169\"\n  signal: \"#FFA768\"\n  signal-ink: \"#8F4F12\"\n  paper: \"#F4F2EE\"\n  ink-solid: \"#12151A\"\n  alert: \"#F07A6B\"\n  alert-ink: \"#9C352A\"\n  primary: \"#0E1013\"\n  neutral: \"#F4F2EE\"\n  tertiary: \"#FFA768\"\n  secondary: \"#8D939C\"\ntypography:\n  font-display:\n    fontFamily: \"Bricolage Grotesque\"\n  font-reading:\n    fontFamily: \"Schibsted Grotesk\"\n  font-mono:\n    fontFamily: \"Geist Mono\"\nrounded:\n  xs: \"3px\"\n  sm: \"6px\"\n  md: \"10px\"\n  lg: \"16px\"\n  xl: \"24px\"\n  pill: \"999px\"\n---\n\n# Meniscus\n\n## Overview\n\nThe identity of a design-system library: smoked graphite under glass, panes that lift by a 1px specular edge instead of a shadow, one warm caustic where the light exits, and a mark that is the hero band cut into a tile.\n\nGenerated from `src/features/meniscus/tokens.json` (or `features/meniscus/tokens.json`); edit the spec or tokens, not this file.\n\n## Colors\n\n- **ground (#0E1013):** Page ground — smoked graphite, never #000\n- **wash (#191C21):** Raised pane — one 6% lift over the ground\n- **plate (#101317):** Solid reading surface under type\n- **ink (#F3F2EF):** Primary ink and the mark body\n- **ash (#8D939C):** Secondary text, metadata, labels\n- **graphite (#5A6169):** Tertiary — hairlines and graphic weight only\n- **signal (#FFA768):** The one caustic — light leaving the glass\n- **signal-ink (#8F4F12):** Caustic on board, where amber measures 1.6:1\n- **paper (#F4F2EE):** Board scope ground\n- **ink-solid (#12151A):** Board scope ink\n- **alert (#F07A6B):** Error ink on the ground\n- **alert-ink (#9C352A):** Error ink on board\n\n## Typography\n\n- **font-display:** Bricolage Grotesque\n- **font-reading:** Schibsted Grotesk\n- **font-mono:** Geist Mono\n\n## Honest Contrast Ledger\n\n15 pairs computed from hex (3 published FAIL pair(s) < 4.5:1):\n\n| Pair | Ratio | Verdict | Permitted Job |\n|---|---:|---|---|\n| ink on ground (`#F3F2EF` on `#0E1013`) | 17.02:1 | PASS | Body ink on the smoked ground |\n| ink on wash (`#F3F2EF` on `#191C21`) | 15.26:1 | PASS | Body ink on a pane |\n| ash on ground (`#8D939C` on `#0E1013`) | 6.16:1 | PASS | Metadata and labels on the ground |\n| ash on wash (`#8D939C` on `#191C21`) | 5.52:1 | PASS | Metadata on a pane |\n| graphite on ground (`#5A6169` on `#0E1013`) | 3.04:1 | FAIL | 1px hairlines and graphic weight — never type below 24px |\n| signal on ground (`#FFA768` on `#0E1013`) | 9.96:1 | PASS | The caustic: links, active tab, small labels |\n| signal on wash (`#FFA768` on `#191C21`) | 8.93:1 | PASS | The caustic on a pane |\n| ground on signal (`#0E1013` on `#FFA768`) | 9.96:1 | PASS | Button label on caustic — the only ink that works there |\n| ink on signal (`#F3F2EF` on `#FFA768`) | 1.71:1 | FAIL | Never: paper ink on caustic |\n| ink-solid on paper (`#12151A` on `#F4F2EE`) | 16.36:1 | PASS | Body ink on board |\n| graphite on paper (`#5A6169` on `#F4F2EE`) | 5.61:1 | PASS | Board scope metadata |\n| ash on paper (`#8D939C` on `#F4F2EE`) | 2.77:1 | FAIL | Never on board — ash measures 2.77:1 there |\n| signal-ink on paper (`#8F4F12` on `#F4F2EE`) | 5.70:1 | PASS | Caustic on board |\n| alert on ground (`#F07A6B` on `#0E1013`) | 6.99:1 | PASS | Error ink on the ground |\n| alert-ink on paper (`#9C352A` on `#F4F2EE`) | 6.35:1 | PASS | Error ink on board |\n\n## CVD Safety Gate\n\nDeuteranopia, Protanopia, and Tritanopia simulated in OKLab across 2 pair(s) (threshold: ΔE_OK ≥ 0.045). Minimum ΔE_OK = **0.175** — **PASS**.\n\n| Pair | Deuteranopia ΔE_OK | Protanopia ΔE_OK | Tritanopia ΔE_OK | Min ΔE_OK | Status |\n|---|---:|---:|---:|---:|---|\n| Accent vs Ink | 0.189 | 0.196 | 0.175 | 0.175 | PASS |\n| Accent vs Ground | 0.641 | 0.632 | 0.635 | 0.632 | PASS |\n\n",
+    "svgs": {
+      "glyph-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Meniscus\"><path d=\"M4 24Q32 30 60 24V34Q32 40 4 34Z\" fill=\"#12151a\"/></svg>\n",
+      "glyph.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Meniscus\"><path d=\"M4 24Q32 30 60 24V34Q32 40 4 34Z\" fill=\"#f3f2ef\"/></svg>\n",
+      "icon.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Meniscus\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#0e1013\"/><g transform=\"translate(9 9) scale(0.71875)\"><path d=\"M4 18A10 10 0 0 1 14 8H50A10 10 0 0 1 60 18V46A10 10 0 0 1 50 56H14A10 10 0 0 1 4 46Z\" fill=\"#f3f2ef\"/><path d=\"M4 27Q32 33 60 27V31Q32 46 4 31Z\" fill=\"#ffa768\"/></g></svg>\n",
+      "lockup-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 296.4692005242464 64\" role=\"img\" aria-label=\"Meniscus\"><g><path d=\"M4 18A10 10 0 0 1 14 8H50A10 10 0 0 1 60 18V46A10 10 0 0 1 50 56H14A10 10 0 0 1 4 46Z\" fill=\"#12151a\"/><path d=\"M4 27Q32 33 60 27V31Q32 46 4 31Z\" fill=\"#8f4f12\"/></g><g transform=\"translate(82 12) scale(0.052425)\"><g fill=\"#12151a\"><path transform=\"translate(15.00 734.00) scale(1 -1)\" d=\"M40 0V660H283L418 191H420L552 660H782V0H632V497H630L481 0H339L192 497H190V0Z\"/><path transform=\"translate(807.00 734.00) scale(1 -1)\" d=\"M287 -14Q212 -14 161.5 7.5Q111 29 80.0 66.5Q49 104 35.5 152.0Q22 200 22 253Q22 310 36.5 362.0Q51 414 81.5 454.5Q112 495 160.5 518.5Q209 542 277 542Q345 542 393.5 518.5Q442 495 471.0 453.0Q500 411 508.5 356.0Q517 301 506 237L123 231V319L382 324L361 273Q367 319 359.5 350.5Q352 382 332.0 398.5Q312 415 277 415Q240 415 218.0 396.0Q196 377 187.0 342.5Q178 308 178 261Q178 180 205.0 143.0Q232 106 288 106Q312 106 328.0 112.0Q344 118 354.0 129.5Q364 141 368.0 157.5Q372 174 371 195L519 187Q522 154 512.5 119.0Q503 84 477.0 54.0Q451 24 404.5 5.0Q358 -14 287 -14Z\"/><path transform=\"translate(1316.00 734.00) scale(1 -1)\" d=\"M36 0V299V528H173V313H181Q187 391 207.0 441.5Q227 492 264.0 517.0Q301 542 358 542Q444 542 487.5 485.0Q531 428 531 315V0H369V294Q369 348 352.5 375.0Q336 402 300 402Q270 402 247.0 381.0Q224 360 211.0 313.0Q198 266 198 187V0Z\"/><path transform=\"translate(1848.00 734.00) scale(1 -1)\" d=\"M36 0V528H198V0ZM116 566Q70 566 45.5 585.5Q21 605 21 642Q21 680 45.5 699.5Q70 719 116 719Q163 719 187.5 699.0Q212 679 212 642Q212 606 187.5 586.0Q163 566 116 566Z\"/><path transform=\"translate(2052.00 734.00) scale(1 -1)\" d=\"M267 -14Q214 -14 168.5 -3.5Q123 7 89.5 30.0Q56 53 38.5 91.5Q21 130 24 185L165 197Q167 164 180.0 142.5Q193 121 216.0 111.0Q239 101 272 101Q303 101 325.5 111.5Q348 122 348 147Q348 160 340.0 168.5Q332 177 310.5 184.5Q289 192 248 202Q197 215 156.0 228.0Q115 241 86.0 259.0Q57 277 42.0 303.5Q27 330 27 369Q27 424 56.5 462.5Q86 501 138.0 521.5Q190 542 258 542Q319 542 372.0 523.0Q425 504 455.5 461.0Q486 418 478 347L340 334Q343 363 332.0 383.5Q321 404 300.0 414.5Q279 425 249 425Q215 425 196.5 412.5Q178 400 178 381Q178 366 189.5 355.5Q201 345 225.5 337.5Q250 330 289 321Q323 314 360.0 303.0Q397 292 429.0 273.5Q461 255 481.0 225.0Q501 195 501 149Q501 100 474.0 63.0Q447 26 395.0 6.0Q343 -14 267 -14Z\"/><path transform=\"translate(2539.00 734.00) scale(1 -1)\" d=\"M289 -14Q218 -14 167.0 7.5Q116 29 84.0 67.0Q52 105 37.0 154.0Q22 203 22 258Q22 314 37.0 364.5Q52 415 83.5 455.5Q115 496 165.5 519.0Q216 542 287 542Q371 542 422.5 510.5Q474 479 494.5 429.0Q515 379 506 321L366 310Q368 346 358.5 369.5Q349 393 330.0 404.5Q311 416 284 416Q260 416 241.5 407.0Q223 398 210.5 379.5Q198 361 191.5 333.0Q185 305 185 266Q185 216 196.5 180.0Q208 144 231.5 125.0Q255 106 291 106Q328 106 347.0 124.0Q366 142 372.0 169.5Q378 197 374 224L523 217Q529 173 519.0 131.5Q509 90 480.5 57.0Q452 24 404.5 5.0Q357 -14 289 -14Z\"/><path transform=\"translate(3048.00 734.00) scale(1 -1)\" d=\"M200 -14Q114 -14 72.5 46.0Q31 106 31 230V528H193V232Q193 174 209.5 151.0Q226 128 257 128Q279 128 297.5 139.5Q316 151 330.0 174.5Q344 198 351.5 235.0Q359 272 359 324V528H521V238V0H383V206H376Q370 129 349.0 80.5Q328 32 291.0 9.0Q254 -14 200 -14Z\"/><path transform=\"translate(3575.00 734.00) scale(1 -1)\" d=\"M267 -14Q214 -14 168.5 -3.5Q123 7 89.5 30.0Q56 53 38.5 91.5Q21 130 24 185L165 197Q167 164 180.0 142.5Q193 121 216.0 111.0Q239 101 272 101Q303 101 325.5 111.5Q348 122 348 147Q348 160 340.0 168.5Q332 177 310.5 184.5Q289 192 248 202Q197 215 156.0 228.0Q115 241 86.0 259.0Q57 277 42.0 303.5Q27 330 27 369Q27 424 56.5 462.5Q86 501 138.0 521.5Q190 542 258 542Q319 542 372.0 523.0Q425 504 455.5 461.0Q486 418 478 347L340 334Q343 363 332.0 383.5Q321 404 300.0 414.5Q279 425 249 425Q215 425 196.5 412.5Q178 400 178 381Q178 366 189.5 355.5Q201 345 225.5 337.5Q250 330 289 321Q323 314 360.0 303.0Q397 292 429.0 273.5Q461 255 481.0 225.0Q501 195 501 149Q501 100 474.0 63.0Q447 26 395.0 6.0Q343 -14 267 -14Z\"/></g></g></svg>\n",
+      "lockup-stacked-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 214.4692005242464 128\" role=\"img\" aria-label=\"Meniscus\"><g transform=\"translate(75.2346002621232 0)\"><path d=\"M4 18A10 10 0 0 1 14 8H50A10 10 0 0 1 60 18V46A10 10 0 0 1 50 56H14A10 10 0 0 1 4 46Z\" fill=\"#12151a\"/><path d=\"M4 27Q32 33 60 27V31Q32 46 4 31Z\" fill=\"#8f4f12\"/></g><g transform=\"translate(0.00 88) scale(0.052425)\"><g fill=\"#12151a\"><path transform=\"translate(15.00 734.00) scale(1 -1)\" d=\"M40 0V660H283L418 191H420L552 660H782V0H632V497H630L481 0H339L192 497H190V0Z\"/><path transform=\"translate(807.00 734.00) scale(1 -1)\" d=\"M287 -14Q212 -14 161.5 7.5Q111 29 80.0 66.5Q49 104 35.5 152.0Q22 200 22 253Q22 310 36.5 362.0Q51 414 81.5 454.5Q112 495 160.5 518.5Q209 542 277 542Q345 542 393.5 518.5Q442 495 471.0 453.0Q500 411 508.5 356.0Q517 301 506 237L123 231V319L382 324L361 273Q367 319 359.5 350.5Q352 382 332.0 398.5Q312 415 277 415Q240 415 218.0 396.0Q196 377 187.0 342.5Q178 308 178 261Q178 180 205.0 143.0Q232 106 288 106Q312 106 328.0 112.0Q344 118 354.0 129.5Q364 141 368.0 157.5Q372 174 371 195L519 187Q522 154 512.5 119.0Q503 84 477.0 54.0Q451 24 404.5 5.0Q358 -14 287 -14Z\"/><path transform=\"translate(1316.00 734.00) scale(1 -1)\" d=\"M36 0V299V528H173V313H181Q187 391 207.0 441.5Q227 492 264.0 517.0Q301 542 358 542Q444 542 487.5 485.0Q531 428 531 315V0H369V294Q369 348 352.5 375.0Q336 402 300 402Q270 402 247.0 381.0Q224 360 211.0 313.0Q198 266 198 187V0Z\"/><path transform=\"translate(1848.00 734.00) scale(1 -1)\" d=\"M36 0V528H198V0ZM116 566Q70 566 45.5 585.5Q21 605 21 642Q21 680 45.5 699.5Q70 719 116 719Q163 719 187.5 699.0Q212 679 212 642Q212 606 187.5 586.0Q163 566 116 566Z\"/><path transform=\"translate(2052.00 734.00) scale(1 -1)\" d=\"M267 -14Q214 -14 168.5 -3.5Q123 7 89.5 30.0Q56 53 38.5 91.5Q21 130 24 185L165 197Q167 164 180.0 142.5Q193 121 216.0 111.0Q239 101 272 101Q303 101 325.5 111.5Q348 122 348 147Q348 160 340.0 168.5Q332 177 310.5 184.5Q289 192 248 202Q197 215 156.0 228.0Q115 241 86.0 259.0Q57 277 42.0 303.5Q27 330 27 369Q27 424 56.5 462.5Q86 501 138.0 521.5Q190 542 258 542Q319 542 372.0 523.0Q425 504 455.5 461.0Q486 418 478 347L340 334Q343 363 332.0 383.5Q321 404 300.0 414.5Q279 425 249 425Q215 425 196.5 412.5Q178 400 178 381Q178 366 189.5 355.5Q201 345 225.5 337.5Q250 330 289 321Q323 314 360.0 303.0Q397 292 429.0 273.5Q461 255 481.0 225.0Q501 195 501 149Q501 100 474.0 63.0Q447 26 395.0 6.0Q343 -14 267 -14Z\"/><path transform=\"translate(2539.00 734.00) scale(1 -1)\" d=\"M289 -14Q218 -14 167.0 7.5Q116 29 84.0 67.0Q52 105 37.0 154.0Q22 203 22 258Q22 314 37.0 364.5Q52 415 83.5 455.5Q115 496 165.5 519.0Q216 542 287 542Q371 542 422.5 510.5Q474 479 494.5 429.0Q515 379 506 321L366 310Q368 346 358.5 369.5Q349 393 330.0 404.5Q311 416 284 416Q260 416 241.5 407.0Q223 398 210.5 379.5Q198 361 191.5 333.0Q185 305 185 266Q185 216 196.5 180.0Q208 144 231.5 125.0Q255 106 291 106Q328 106 347.0 124.0Q366 142 372.0 169.5Q378 197 374 224L523 217Q529 173 519.0 131.5Q509 90 480.5 57.0Q452 24 404.5 5.0Q357 -14 289 -14Z\"/><path transform=\"translate(3048.00 734.00) scale(1 -1)\" d=\"M200 -14Q114 -14 72.5 46.0Q31 106 31 230V528H193V232Q193 174 209.5 151.0Q226 128 257 128Q279 128 297.5 139.5Q316 151 330.0 174.5Q344 198 351.5 235.0Q359 272 359 324V528H521V238V0H383V206H376Q370 129 349.0 80.5Q328 32 291.0 9.0Q254 -14 200 -14Z\"/><path transform=\"translate(3575.00 734.00) scale(1 -1)\" d=\"M267 -14Q214 -14 168.5 -3.5Q123 7 89.5 30.0Q56 53 38.5 91.5Q21 130 24 185L165 197Q167 164 180.0 142.5Q193 121 216.0 111.0Q239 101 272 101Q303 101 325.5 111.5Q348 122 348 147Q348 160 340.0 168.5Q332 177 310.5 184.5Q289 192 248 202Q197 215 156.0 228.0Q115 241 86.0 259.0Q57 277 42.0 303.5Q27 330 27 369Q27 424 56.5 462.5Q86 501 138.0 521.5Q190 542 258 542Q319 542 372.0 523.0Q425 504 455.5 461.0Q486 418 478 347L340 334Q343 363 332.0 383.5Q321 404 300.0 414.5Q279 425 249 425Q215 425 196.5 412.5Q178 400 178 381Q178 366 189.5 355.5Q201 345 225.5 337.5Q250 330 289 321Q323 314 360.0 303.0Q397 292 429.0 273.5Q461 255 481.0 225.0Q501 195 501 149Q501 100 474.0 63.0Q447 26 395.0 6.0Q343 -14 267 -14Z\"/></g></g></svg>\n",
+      "lockup-stacked.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 214.4692005242464 128\" role=\"img\" aria-label=\"Meniscus\"><g transform=\"translate(75.2346002621232 0)\"><path d=\"M4 18A10 10 0 0 1 14 8H50A10 10 0 0 1 60 18V46A10 10 0 0 1 50 56H14A10 10 0 0 1 4 46Z\" fill=\"#f3f2ef\"/><path d=\"M4 27Q32 33 60 27V31Q32 46 4 31Z\" fill=\"#ffa768\"/></g><g transform=\"translate(0.00 88) scale(0.052425)\"><g fill=\"#f3f2ef\"><path transform=\"translate(15.00 734.00) scale(1 -1)\" d=\"M40 0V660H283L418 191H420L552 660H782V0H632V497H630L481 0H339L192 497H190V0Z\"/><path transform=\"translate(807.00 734.00) scale(1 -1)\" d=\"M287 -14Q212 -14 161.5 7.5Q111 29 80.0 66.5Q49 104 35.5 152.0Q22 200 22 253Q22 310 36.5 362.0Q51 414 81.5 454.5Q112 495 160.5 518.5Q209 542 277 542Q345 542 393.5 518.5Q442 495 471.0 453.0Q500 411 508.5 356.0Q517 301 506 237L123 231V319L382 324L361 273Q367 319 359.5 350.5Q352 382 332.0 398.5Q312 415 277 415Q240 415 218.0 396.0Q196 377 187.0 342.5Q178 308 178 261Q178 180 205.0 143.0Q232 106 288 106Q312 106 328.0 112.0Q344 118 354.0 129.5Q364 141 368.0 157.5Q372 174 371 195L519 187Q522 154 512.5 119.0Q503 84 477.0 54.0Q451 24 404.5 5.0Q358 -14 287 -14Z\"/><path transform=\"translate(1316.00 734.00) scale(1 -1)\" d=\"M36 0V299V528H173V313H181Q187 391 207.0 441.5Q227 492 264.0 517.0Q301 542 358 542Q444 542 487.5 485.0Q531 428 531 315V0H369V294Q369 348 352.5 375.0Q336 402 300 402Q270 402 247.0 381.0Q224 360 211.0 313.0Q198 266 198 187V0Z\"/><path transform=\"translate(1848.00 734.00) scale(1 -1)\" d=\"M36 0V528H198V0ZM116 566Q70 566 45.5 585.5Q21 605 21 642Q21 680 45.5 699.5Q70 719 116 719Q163 719 187.5 699.0Q212 679 212 642Q212 606 187.5 586.0Q163 566 116 566Z\"/><path transform=\"translate(2052.00 734.00) scale(1 -1)\" d=\"M267 -14Q214 -14 168.5 -3.5Q123 7 89.5 30.0Q56 53 38.5 91.5Q21 130 24 185L165 197Q167 164 180.0 142.5Q193 121 216.0 111.0Q239 101 272 101Q303 101 325.5 111.5Q348 122 348 147Q348 160 340.0 168.5Q332 177 310.5 184.5Q289 192 248 202Q197 215 156.0 228.0Q115 241 86.0 259.0Q57 277 42.0 303.5Q27 330 27 369Q27 424 56.5 462.5Q86 501 138.0 521.5Q190 542 258 542Q319 542 372.0 523.0Q425 504 455.5 461.0Q486 418 478 347L340 334Q343 363 332.0 383.5Q321 404 300.0 414.5Q279 425 249 425Q215 425 196.5 412.5Q178 400 178 381Q178 366 189.5 355.5Q201 345 225.5 337.5Q250 330 289 321Q323 314 360.0 303.0Q397 292 429.0 273.5Q461 255 481.0 225.0Q501 195 501 149Q501 100 474.0 63.0Q447 26 395.0 6.0Q343 -14 267 -14Z\"/><path transform=\"translate(2539.00 734.00) scale(1 -1)\" d=\"M289 -14Q218 -14 167.0 7.5Q116 29 84.0 67.0Q52 105 37.0 154.0Q22 203 22 258Q22 314 37.0 364.5Q52 415 83.5 455.5Q115 496 165.5 519.0Q216 542 287 542Q371 542 422.5 510.5Q474 479 494.5 429.0Q515 379 506 321L366 310Q368 346 358.5 369.5Q349 393 330.0 404.5Q311 416 284 416Q260 416 241.5 407.0Q223 398 210.5 379.5Q198 361 191.5 333.0Q185 305 185 266Q185 216 196.5 180.0Q208 144 231.5 125.0Q255 106 291 106Q328 106 347.0 124.0Q366 142 372.0 169.5Q378 197 374 224L523 217Q529 173 519.0 131.5Q509 90 480.5 57.0Q452 24 404.5 5.0Q357 -14 289 -14Z\"/><path transform=\"translate(3048.00 734.00) scale(1 -1)\" d=\"M200 -14Q114 -14 72.5 46.0Q31 106 31 230V528H193V232Q193 174 209.5 151.0Q226 128 257 128Q279 128 297.5 139.5Q316 151 330.0 174.5Q344 198 351.5 235.0Q359 272 359 324V528H521V238V0H383V206H376Q370 129 349.0 80.5Q328 32 291.0 9.0Q254 -14 200 -14Z\"/><path transform=\"translate(3575.00 734.00) scale(1 -1)\" d=\"M267 -14Q214 -14 168.5 -3.5Q123 7 89.5 30.0Q56 53 38.5 91.5Q21 130 24 185L165 197Q167 164 180.0 142.5Q193 121 216.0 111.0Q239 101 272 101Q303 101 325.5 111.5Q348 122 348 147Q348 160 340.0 168.5Q332 177 310.5 184.5Q289 192 248 202Q197 215 156.0 228.0Q115 241 86.0 259.0Q57 277 42.0 303.5Q27 330 27 369Q27 424 56.5 462.5Q86 501 138.0 521.5Q190 542 258 542Q319 542 372.0 523.0Q425 504 455.5 461.0Q486 418 478 347L340 334Q343 363 332.0 383.5Q321 404 300.0 414.5Q279 425 249 425Q215 425 196.5 412.5Q178 400 178 381Q178 366 189.5 355.5Q201 345 225.5 337.5Q250 330 289 321Q323 314 360.0 303.0Q397 292 429.0 273.5Q461 255 481.0 225.0Q501 195 501 149Q501 100 474.0 63.0Q447 26 395.0 6.0Q343 -14 267 -14Z\"/></g></g></svg>\n",
+      "lockup.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 296.4692005242464 64\" role=\"img\" aria-label=\"Meniscus\"><g><path d=\"M4 18A10 10 0 0 1 14 8H50A10 10 0 0 1 60 18V46A10 10 0 0 1 50 56H14A10 10 0 0 1 4 46Z\" fill=\"#f3f2ef\"/><path d=\"M4 27Q32 33 60 27V31Q32 46 4 31Z\" fill=\"#ffa768\"/></g><g transform=\"translate(82 12) scale(0.052425)\"><g fill=\"#f3f2ef\"><path transform=\"translate(15.00 734.00) scale(1 -1)\" d=\"M40 0V660H283L418 191H420L552 660H782V0H632V497H630L481 0H339L192 497H190V0Z\"/><path transform=\"translate(807.00 734.00) scale(1 -1)\" d=\"M287 -14Q212 -14 161.5 7.5Q111 29 80.0 66.5Q49 104 35.5 152.0Q22 200 22 253Q22 310 36.5 362.0Q51 414 81.5 454.5Q112 495 160.5 518.5Q209 542 277 542Q345 542 393.5 518.5Q442 495 471.0 453.0Q500 411 508.5 356.0Q517 301 506 237L123 231V319L382 324L361 273Q367 319 359.5 350.5Q352 382 332.0 398.5Q312 415 277 415Q240 415 218.0 396.0Q196 377 187.0 342.5Q178 308 178 261Q178 180 205.0 143.0Q232 106 288 106Q312 106 328.0 112.0Q344 118 354.0 129.5Q364 141 368.0 157.5Q372 174 371 195L519 187Q522 154 512.5 119.0Q503 84 477.0 54.0Q451 24 404.5 5.0Q358 -14 287 -14Z\"/><path transform=\"translate(1316.00 734.00) scale(1 -1)\" d=\"M36 0V299V528H173V313H181Q187 391 207.0 441.5Q227 492 264.0 517.0Q301 542 358 542Q444 542 487.5 485.0Q531 428 531 315V0H369V294Q369 348 352.5 375.0Q336 402 300 402Q270 402 247.0 381.0Q224 360 211.0 313.0Q198 266 198 187V0Z\"/><path transform=\"translate(1848.00 734.00) scale(1 -1)\" d=\"M36 0V528H198V0ZM116 566Q70 566 45.5 585.5Q21 605 21 642Q21 680 45.5 699.5Q70 719 116 719Q163 719 187.5 699.0Q212 679 212 642Q212 606 187.5 586.0Q163 566 116 566Z\"/><path transform=\"translate(2052.00 734.00) scale(1 -1)\" d=\"M267 -14Q214 -14 168.5 -3.5Q123 7 89.5 30.0Q56 53 38.5 91.5Q21 130 24 185L165 197Q167 164 180.0 142.5Q193 121 216.0 111.0Q239 101 272 101Q303 101 325.5 111.5Q348 122 348 147Q348 160 340.0 168.5Q332 177 310.5 184.5Q289 192 248 202Q197 215 156.0 228.0Q115 241 86.0 259.0Q57 277 42.0 303.5Q27 330 27 369Q27 424 56.5 462.5Q86 501 138.0 521.5Q190 542 258 542Q319 542 372.0 523.0Q425 504 455.5 461.0Q486 418 478 347L340 334Q343 363 332.0 383.5Q321 404 300.0 414.5Q279 425 249 425Q215 425 196.5 412.5Q178 400 178 381Q178 366 189.5 355.5Q201 345 225.5 337.5Q250 330 289 321Q323 314 360.0 303.0Q397 292 429.0 273.5Q461 255 481.0 225.0Q501 195 501 149Q501 100 474.0 63.0Q447 26 395.0 6.0Q343 -14 267 -14Z\"/><path transform=\"translate(2539.00 734.00) scale(1 -1)\" d=\"M289 -14Q218 -14 167.0 7.5Q116 29 84.0 67.0Q52 105 37.0 154.0Q22 203 22 258Q22 314 37.0 364.5Q52 415 83.5 455.5Q115 496 165.5 519.0Q216 542 287 542Q371 542 422.5 510.5Q474 479 494.5 429.0Q515 379 506 321L366 310Q368 346 358.5 369.5Q349 393 330.0 404.5Q311 416 284 416Q260 416 241.5 407.0Q223 398 210.5 379.5Q198 361 191.5 333.0Q185 305 185 266Q185 216 196.5 180.0Q208 144 231.5 125.0Q255 106 291 106Q328 106 347.0 124.0Q366 142 372.0 169.5Q378 197 374 224L523 217Q529 173 519.0 131.5Q509 90 480.5 57.0Q452 24 404.5 5.0Q357 -14 289 -14Z\"/><path transform=\"translate(3048.00 734.00) scale(1 -1)\" d=\"M200 -14Q114 -14 72.5 46.0Q31 106 31 230V528H193V232Q193 174 209.5 151.0Q226 128 257 128Q279 128 297.5 139.5Q316 151 330.0 174.5Q344 198 351.5 235.0Q359 272 359 324V528H521V238V0H383V206H376Q370 129 349.0 80.5Q328 32 291.0 9.0Q254 -14 200 -14Z\"/><path transform=\"translate(3575.00 734.00) scale(1 -1)\" d=\"M267 -14Q214 -14 168.5 -3.5Q123 7 89.5 30.0Q56 53 38.5 91.5Q21 130 24 185L165 197Q167 164 180.0 142.5Q193 121 216.0 111.0Q239 101 272 101Q303 101 325.5 111.5Q348 122 348 147Q348 160 340.0 168.5Q332 177 310.5 184.5Q289 192 248 202Q197 215 156.0 228.0Q115 241 86.0 259.0Q57 277 42.0 303.5Q27 330 27 369Q27 424 56.5 462.5Q86 501 138.0 521.5Q190 542 258 542Q319 542 372.0 523.0Q425 504 455.5 461.0Q486 418 478 347L340 334Q343 363 332.0 383.5Q321 404 300.0 414.5Q279 425 249 425Q215 425 196.5 412.5Q178 400 178 381Q178 366 189.5 355.5Q201 345 225.5 337.5Q250 330 289 321Q323 314 360.0 303.0Q397 292 429.0 273.5Q461 255 481.0 225.0Q501 195 501 149Q501 100 474.0 63.0Q447 26 395.0 6.0Q343 -14 267 -14Z\"/></g></g></svg>\n",
+      "mark-compact-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Meniscus\"><path d=\"M4 18A10 10 0 0 1 14 8H50A10 10 0 0 1 60 18V46A10 10 0 0 1 50 56H14A10 10 0 0 1 4 46Z\" fill=\"#12151a\"/><path d=\"M4 24Q32 32 60 24V30Q32 48 4 30Z\" fill=\"#8f4f12\"/></svg>\n",
+      "mark-compact.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Meniscus\"><path d=\"M4 18A10 10 0 0 1 14 8H50A10 10 0 0 1 60 18V46A10 10 0 0 1 50 56H14A10 10 0 0 1 4 46Z\" fill=\"#f3f2ef\"/><path d=\"M4 24Q32 32 60 24V30Q32 48 4 30Z\" fill=\"#ffa768\"/></svg>\n",
+      "mark-mono.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Meniscus\"><path d=\"M4 18A10 10 0 0 1 14 8H50A10 10 0 0 1 60 18V46A10 10 0 0 1 50 56H14A10 10 0 0 1 4 46Z\" fill=\"#12151a\"/></svg>\n",
+      "mark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Meniscus\"><path d=\"M4 18A10 10 0 0 1 14 8H50A10 10 0 0 1 60 18V46A10 10 0 0 1 50 56H14A10 10 0 0 1 4 46Z\" fill=\"#12151a\"/><path d=\"M4 27Q32 33 60 27V31Q32 46 4 31Z\" fill=\"#8f4f12\"/></svg>\n",
+      "mark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Meniscus\"><path d=\"M4 18A10 10 0 0 1 14 8H50A10 10 0 0 1 60 18V46A10 10 0 0 1 50 56H14A10 10 0 0 1 4 46Z\" fill=\"#f3f2ef\"/><path d=\"M4 27Q32 33 60 27V31Q32 46 4 31Z\" fill=\"#ffa768\"/></svg>\n",
+      "wordmark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 4091 763\" role=\"img\" aria-label=\"Meniscus\"><g fill=\"#12151a\"><path transform=\"translate(15.00 734.00) scale(1 -1)\" d=\"M40 0V660H283L418 191H420L552 660H782V0H632V497H630L481 0H339L192 497H190V0Z\"/><path transform=\"translate(807.00 734.00) scale(1 -1)\" d=\"M287 -14Q212 -14 161.5 7.5Q111 29 80.0 66.5Q49 104 35.5 152.0Q22 200 22 253Q22 310 36.5 362.0Q51 414 81.5 454.5Q112 495 160.5 518.5Q209 542 277 542Q345 542 393.5 518.5Q442 495 471.0 453.0Q500 411 508.5 356.0Q517 301 506 237L123 231V319L382 324L361 273Q367 319 359.5 350.5Q352 382 332.0 398.5Q312 415 277 415Q240 415 218.0 396.0Q196 377 187.0 342.5Q178 308 178 261Q178 180 205.0 143.0Q232 106 288 106Q312 106 328.0 112.0Q344 118 354.0 129.5Q364 141 368.0 157.5Q372 174 371 195L519 187Q522 154 512.5 119.0Q503 84 477.0 54.0Q451 24 404.5 5.0Q358 -14 287 -14Z\"/><path transform=\"translate(1316.00 734.00) scale(1 -1)\" d=\"M36 0V299V528H173V313H181Q187 391 207.0 441.5Q227 492 264.0 517.0Q301 542 358 542Q444 542 487.5 485.0Q531 428 531 315V0H369V294Q369 348 352.5 375.0Q336 402 300 402Q270 402 247.0 381.0Q224 360 211.0 313.0Q198 266 198 187V0Z\"/><path transform=\"translate(1848.00 734.00) scale(1 -1)\" d=\"M36 0V528H198V0ZM116 566Q70 566 45.5 585.5Q21 605 21 642Q21 680 45.5 699.5Q70 719 116 719Q163 719 187.5 699.0Q212 679 212 642Q212 606 187.5 586.0Q163 566 116 566Z\"/><path transform=\"translate(2052.00 734.00) scale(1 -1)\" d=\"M267 -14Q214 -14 168.5 -3.5Q123 7 89.5 30.0Q56 53 38.5 91.5Q21 130 24 185L165 197Q167 164 180.0 142.5Q193 121 216.0 111.0Q239 101 272 101Q303 101 325.5 111.5Q348 122 348 147Q348 160 340.0 168.5Q332 177 310.5 184.5Q289 192 248 202Q197 215 156.0 228.0Q115 241 86.0 259.0Q57 277 42.0 303.5Q27 330 27 369Q27 424 56.5 462.5Q86 501 138.0 521.5Q190 542 258 542Q319 542 372.0 523.0Q425 504 455.5 461.0Q486 418 478 347L340 334Q343 363 332.0 383.5Q321 404 300.0 414.5Q279 425 249 425Q215 425 196.5 412.5Q178 400 178 381Q178 366 189.5 355.5Q201 345 225.5 337.5Q250 330 289 321Q323 314 360.0 303.0Q397 292 429.0 273.5Q461 255 481.0 225.0Q501 195 501 149Q501 100 474.0 63.0Q447 26 395.0 6.0Q343 -14 267 -14Z\"/><path transform=\"translate(2539.00 734.00) scale(1 -1)\" d=\"M289 -14Q218 -14 167.0 7.5Q116 29 84.0 67.0Q52 105 37.0 154.0Q22 203 22 258Q22 314 37.0 364.5Q52 415 83.5 455.5Q115 496 165.5 519.0Q216 542 287 542Q371 542 422.5 510.5Q474 479 494.5 429.0Q515 379 506 321L366 310Q368 346 358.5 369.5Q349 393 330.0 404.5Q311 416 284 416Q260 416 241.5 407.0Q223 398 210.5 379.5Q198 361 191.5 333.0Q185 305 185 266Q185 216 196.5 180.0Q208 144 231.5 125.0Q255 106 291 106Q328 106 347.0 124.0Q366 142 372.0 169.5Q378 197 374 224L523 217Q529 173 519.0 131.5Q509 90 480.5 57.0Q452 24 404.5 5.0Q357 -14 289 -14Z\"/><path transform=\"translate(3048.00 734.00) scale(1 -1)\" d=\"M200 -14Q114 -14 72.5 46.0Q31 106 31 230V528H193V232Q193 174 209.5 151.0Q226 128 257 128Q279 128 297.5 139.5Q316 151 330.0 174.5Q344 198 351.5 235.0Q359 272 359 324V528H521V238V0H383V206H376Q370 129 349.0 80.5Q328 32 291.0 9.0Q254 -14 200 -14Z\"/><path transform=\"translate(3575.00 734.00) scale(1 -1)\" d=\"M267 -14Q214 -14 168.5 -3.5Q123 7 89.5 30.0Q56 53 38.5 91.5Q21 130 24 185L165 197Q167 164 180.0 142.5Q193 121 216.0 111.0Q239 101 272 101Q303 101 325.5 111.5Q348 122 348 147Q348 160 340.0 168.5Q332 177 310.5 184.5Q289 192 248 202Q197 215 156.0 228.0Q115 241 86.0 259.0Q57 277 42.0 303.5Q27 330 27 369Q27 424 56.5 462.5Q86 501 138.0 521.5Q190 542 258 542Q319 542 372.0 523.0Q425 504 455.5 461.0Q486 418 478 347L340 334Q343 363 332.0 383.5Q321 404 300.0 414.5Q279 425 249 425Q215 425 196.5 412.5Q178 400 178 381Q178 366 189.5 355.5Q201 345 225.5 337.5Q250 330 289 321Q323 314 360.0 303.0Q397 292 429.0 273.5Q461 255 481.0 225.0Q501 195 501 149Q501 100 474.0 63.0Q447 26 395.0 6.0Q343 -14 267 -14Z\"/></g></svg>\n",
+      "wordmark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 4091 763\" role=\"img\" aria-label=\"Meniscus\"><g fill=\"#f3f2ef\"><path transform=\"translate(15.00 734.00) scale(1 -1)\" d=\"M40 0V660H283L418 191H420L552 660H782V0H632V497H630L481 0H339L192 497H190V0Z\"/><path transform=\"translate(807.00 734.00) scale(1 -1)\" d=\"M287 -14Q212 -14 161.5 7.5Q111 29 80.0 66.5Q49 104 35.5 152.0Q22 200 22 253Q22 310 36.5 362.0Q51 414 81.5 454.5Q112 495 160.5 518.5Q209 542 277 542Q345 542 393.5 518.5Q442 495 471.0 453.0Q500 411 508.5 356.0Q517 301 506 237L123 231V319L382 324L361 273Q367 319 359.5 350.5Q352 382 332.0 398.5Q312 415 277 415Q240 415 218.0 396.0Q196 377 187.0 342.5Q178 308 178 261Q178 180 205.0 143.0Q232 106 288 106Q312 106 328.0 112.0Q344 118 354.0 129.5Q364 141 368.0 157.5Q372 174 371 195L519 187Q522 154 512.5 119.0Q503 84 477.0 54.0Q451 24 404.5 5.0Q358 -14 287 -14Z\"/><path transform=\"translate(1316.00 734.00) scale(1 -1)\" d=\"M36 0V299V528H173V313H181Q187 391 207.0 441.5Q227 492 264.0 517.0Q301 542 358 542Q444 542 487.5 485.0Q531 428 531 315V0H369V294Q369 348 352.5 375.0Q336 402 300 402Q270 402 247.0 381.0Q224 360 211.0 313.0Q198 266 198 187V0Z\"/><path transform=\"translate(1848.00 734.00) scale(1 -1)\" d=\"M36 0V528H198V0ZM116 566Q70 566 45.5 585.5Q21 605 21 642Q21 680 45.5 699.5Q70 719 116 719Q163 719 187.5 699.0Q212 679 212 642Q212 606 187.5 586.0Q163 566 116 566Z\"/><path transform=\"translate(2052.00 734.00) scale(1 -1)\" d=\"M267 -14Q214 -14 168.5 -3.5Q123 7 89.5 30.0Q56 53 38.5 91.5Q21 130 24 185L165 197Q167 164 180.0 142.5Q193 121 216.0 111.0Q239 101 272 101Q303 101 325.5 111.5Q348 122 348 147Q348 160 340.0 168.5Q332 177 310.5 184.5Q289 192 248 202Q197 215 156.0 228.0Q115 241 86.0 259.0Q57 277 42.0 303.5Q27 330 27 369Q27 424 56.5 462.5Q86 501 138.0 521.5Q190 542 258 542Q319 542 372.0 523.0Q425 504 455.5 461.0Q486 418 478 347L340 334Q343 363 332.0 383.5Q321 404 300.0 414.5Q279 425 249 425Q215 425 196.5 412.5Q178 400 178 381Q178 366 189.5 355.5Q201 345 225.5 337.5Q250 330 289 321Q323 314 360.0 303.0Q397 292 429.0 273.5Q461 255 481.0 225.0Q501 195 501 149Q501 100 474.0 63.0Q447 26 395.0 6.0Q343 -14 267 -14Z\"/><path transform=\"translate(2539.00 734.00) scale(1 -1)\" d=\"M289 -14Q218 -14 167.0 7.5Q116 29 84.0 67.0Q52 105 37.0 154.0Q22 203 22 258Q22 314 37.0 364.5Q52 415 83.5 455.5Q115 496 165.5 519.0Q216 542 287 542Q371 542 422.5 510.5Q474 479 494.5 429.0Q515 379 506 321L366 310Q368 346 358.5 369.5Q349 393 330.0 404.5Q311 416 284 416Q260 416 241.5 407.0Q223 398 210.5 379.5Q198 361 191.5 333.0Q185 305 185 266Q185 216 196.5 180.0Q208 144 231.5 125.0Q255 106 291 106Q328 106 347.0 124.0Q366 142 372.0 169.5Q378 197 374 224L523 217Q529 173 519.0 131.5Q509 90 480.5 57.0Q452 24 404.5 5.0Q357 -14 289 -14Z\"/><path transform=\"translate(3048.00 734.00) scale(1 -1)\" d=\"M200 -14Q114 -14 72.5 46.0Q31 106 31 230V528H193V232Q193 174 209.5 151.0Q226 128 257 128Q279 128 297.5 139.5Q316 151 330.0 174.5Q344 198 351.5 235.0Q359 272 359 324V528H521V238V0H383V206H376Q370 129 349.0 80.5Q328 32 291.0 9.0Q254 -14 200 -14Z\"/><path transform=\"translate(3575.00 734.00) scale(1 -1)\" d=\"M267 -14Q214 -14 168.5 -3.5Q123 7 89.5 30.0Q56 53 38.5 91.5Q21 130 24 185L165 197Q167 164 180.0 142.5Q193 121 216.0 111.0Q239 101 272 101Q303 101 325.5 111.5Q348 122 348 147Q348 160 340.0 168.5Q332 177 310.5 184.5Q289 192 248 202Q197 215 156.0 228.0Q115 241 86.0 259.0Q57 277 42.0 303.5Q27 330 27 369Q27 424 56.5 462.5Q86 501 138.0 521.5Q190 542 258 542Q319 542 372.0 523.0Q425 504 455.5 461.0Q486 418 478 347L340 334Q343 363 332.0 383.5Q321 404 300.0 414.5Q279 425 249 425Q215 425 196.5 412.5Q178 400 178 381Q178 366 189.5 355.5Q201 345 225.5 337.5Q250 330 289 321Q323 314 360.0 303.0Q397 292 429.0 273.5Q461 255 481.0 225.0Q501 195 501 149Q501 100 474.0 63.0Q447 26 395.0 6.0Q343 -14 267 -14Z\"/></g></svg>\n"
+    },
+    "castSvgs": {
+      "arc.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Arc companion mark\">\n  <path d=\"M12 44a20 20 0 0 1 40 0h-8a12 12 0 0 0-24 0h-8z\" fill=\"#f3f2ef\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "caustic.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Caustic companion mark\">\n  <path d=\"M10 46H54V52H10Z M16 40C20 24 44 24 48 40H40C37 31 27 31 24 40Z\" fill=\"#f3f2ef\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "lens.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Lens companion mark\">\n  <path d=\"M14 14H36V36H14Z M28 28H50V50H28Z\" fill=\"#f3f2ef\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "notch.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Notch companion mark\">\n  <path d=\"M10 10H54V54H10V36H26V28H10Z\" fill=\"#f3f2ef\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "pane.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Pane companion mark\">\n  <path d=\"M8 10H56V16H8Z M8 48H56V54H8Z M8 10H14V54H8Z M50 10H56V54H50Z M29 16H35V48H29Z\" fill=\"#f3f2ef\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "prism.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Prism companion mark\">\n  <path d=\"M10 50L32 12L54 50H10ZM24 42H40L32 27Z\" fill=\"#f3f2ef\" fill-rule=\"evenodd\"/>\n</svg>\n"
+    },
+    "boardNote": "Board verified at 3000x2250 WebP <= 750KB; historical Playwright/photographic boards retain their custom visual composition."
+  }
+}

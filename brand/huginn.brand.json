@@ -1,0 +1,569 @@
+{
+  "name": "huginn",
+  "slug": "huginn",
+  "namespace": "--hg-",
+  "case": "03",
+  "polarity": "dual",
+  "collection": "press",
+  "fonts": {
+    "display": "Bodoni Moda",
+    "reading": "Geist",
+    "mono": "Geist Mono"
+  },
+  "primitives": [
+    {
+      "name": "field",
+      "value": "#e2281b",
+      "role": "The one loud field per page"
+    },
+    {
+      "name": "field-deep",
+      "value": "#c11d12",
+      "role": "Pressed field"
+    },
+    {
+      "name": "field-lift",
+      "value": "#ff5b4a",
+      "role": "Vermilion type on the night surface"
+    },
+    {
+      "name": "ink",
+      "value": "#100f0e",
+      "role": "Every word, every rule, every cell that stays"
+    },
+    {
+      "name": "ink-deep",
+      "value": "#080706",
+      "role": "Sunken ground"
+    },
+    {
+      "name": "ink-raised",
+      "value": "#1b1815",
+      "role": "Raised ground at night"
+    },
+    {
+      "name": "bone",
+      "value": "#fffdf9",
+      "role": "The lightest paper; type on the field"
+    },
+    {
+      "name": "chalk",
+      "value": "#f4efe5",
+      "role": "The page ground"
+    },
+    {
+      "name": "sheet",
+      "value": "#ebe5d8",
+      "role": "Inset panels; never a text ground below 13px"
+    },
+    {
+      "name": "bone-deep",
+      "value": "#dfd6c3",
+      "role": "Sunken ground, hairlines"
+    },
+    {
+      "name": "bone-mute",
+      "value": "#c9bfa9",
+      "role": "Disabled only (1.59:1 on chalk)"
+    },
+    {
+      "name": "cobalt",
+      "value": "#1b2db0",
+      "role": "Focus ring, one link state. The only cold note"
+    },
+    {
+      "name": "cobalt-lift",
+      "value": "#93a4ff",
+      "role": "Focus at night"
+    }
+  ],
+  "synthesis": {
+    "essence": " design system",
+    "oneSentence": "",
+    "surface": "vermilion field + ordered cells",
+    "material": "vermilion field + ordered cells",
+    "edge": "1px bone-deep rule",
+    "track": "constructed"
+  },
+  "mark": {
+    "geometry": "5 cells + 1 escaping cell",
+    "wordmark": "HUGINN"
+  },
+  "overrides": {
+    "reason": "Retrofitted v7.0 case (huginn) — preserves exact shipped marks, CSS scopes, token schema, and editorial DESIGN.md without redesign.",
+    "deviations": [
+      "hand-tuned brand SVGs & wordmarks preserved from shipped case",
+      "6-mark companion cast SVGs preserved",
+      "shipped DESIGN.md narrative & contrast/CVD tables preserved",
+      "legacy token schema & multi-layer CSS preserved without redesign",
+      "canonical tokens.json lives in src/features/<slug>/ only (no public copy)",
+      "no brandkit.html shipped (sharp SVG board only)"
+    ],
+    "skipGeneratedFields": true,
+    "skipBrandkitHtml": true,
+    "publicTokensCopy": false,
+    "tokensJson": {
+      "$meta": {
+        "name": "Huginn",
+        "version": "3.0.0",
+        "updated": "2026-10-29",
+        "idea": "A picture becomes cells. A name becomes cells.",
+        "track": "constructed",
+        "family": "cell matrix",
+        "material": "vermilion field + ordered cells",
+        "namespace": "--hg-",
+        "note": "Mirrors features/huginn/huginn-tokens.css. The mark geometry lives in features/huginn/brand-paths.ts and public/brand/huginn/*.svg; both are hand-placed on the 64 grid."
+      },
+      "theme": {
+        "family": "cell-matrix",
+        "material": "vermilion field + ordered cells",
+        "edge": "1px bone-deep rule",
+        "offset": "6,-6 escape cell",
+        "stroke": "1px hairline",
+        "tile": "bayer-4x4 cell 14",
+        "radius": "0px",
+        "ring": "2px cobalt offset 2px",
+        "density": "ordered",
+        "label": "mono-caps",
+        "field-recipe": "vermilion-cell-dissolve",
+        "mark-form": "5 cells + 1 escaping cell"
+      },
+      "sections": [
+        "cell",
+        "dissolve",
+        "marks",
+        "field",
+        "type",
+        "parts",
+        "tokens",
+        "audit",
+        "surface"
+      ],
+      "primitives": [
+        {
+          "name": "field",
+          "value": "#e2281b",
+          "role": "The one loud field per page"
+        },
+        {
+          "name": "field-deep",
+          "value": "#c11d12",
+          "role": "Pressed field"
+        },
+        {
+          "name": "field-lift",
+          "value": "#ff5b4a",
+          "role": "Vermilion type on the night surface"
+        },
+        {
+          "name": "ink",
+          "value": "#100f0e",
+          "role": "Every word, every rule, every cell that stays"
+        },
+        {
+          "name": "ink-deep",
+          "value": "#080706",
+          "role": "Sunken ground"
+        },
+        {
+          "name": "ink-raised",
+          "value": "#1b1815",
+          "role": "Raised ground at night"
+        },
+        {
+          "name": "bone",
+          "value": "#fffdf9",
+          "role": "The lightest paper; type on the field"
+        },
+        {
+          "name": "chalk",
+          "value": "#f4efe5",
+          "role": "The page ground"
+        },
+        {
+          "name": "sheet",
+          "value": "#ebe5d8",
+          "role": "Inset panels; never a text ground below 13px"
+        },
+        {
+          "name": "bone-deep",
+          "value": "#dfd6c3",
+          "role": "Sunken ground, hairlines"
+        },
+        {
+          "name": "bone-mute",
+          "value": "#c9bfa9",
+          "role": "Disabled only (1.59:1 on chalk)"
+        },
+        {
+          "name": "cobalt",
+          "value": "#1b2db0",
+          "role": "Focus ring, one link state. The only cold note"
+        },
+        {
+          "name": "cobalt-lift",
+          "value": "#93a4ff",
+          "role": "Focus at night"
+        }
+      ],
+      "semantic": {
+        "light": [
+          {
+            "name": "surface",
+            "value": "#f4efe5",
+            "role": "The page ground"
+          },
+          {
+            "name": "surface-raised",
+            "value": "#fffdf9",
+            "role": "Cards, plates, inset panels"
+          },
+          {
+            "name": "surface-sunken",
+            "value": "#ebe5d8",
+            "role": "Sunken panels and rails"
+          },
+          {
+            "name": "surface-field",
+            "value": "#e2281b",
+            "role": "The one loud plate per page"
+          },
+          {
+            "name": "surface-stage",
+            "value": "#100f0e",
+            "role": "The dark stage a lockup is shown on"
+          },
+          {
+            "name": "text",
+            "value": "#100f0e",
+            "role": "Body, headings, rules"
+          },
+          {
+            "name": "text-muted",
+            "value": "#5c5449",
+            "role": "Colophon, captions, meta (6.50:1)"
+          },
+          {
+            "name": "text-on-field",
+            "value": "#fffdf9",
+            "role": "Large text on the field only"
+          },
+          {
+            "name": "rule",
+            "value": "#dfd6c3",
+            "role": "Hairline dividers"
+          },
+          {
+            "name": "rule-strong",
+            "value": "#100f0e",
+            "role": "Section rules"
+          },
+          {
+            "name": "accent",
+            "value": "#a31810",
+            "role": "Vermilion as type (6.80:1 on chalk)"
+          },
+          {
+            "name": "accent-cold",
+            "value": "#1b2db0",
+            "role": "Focus and one link state"
+          },
+          {
+            "name": "escape",
+            "value": "#e2281b",
+            "role": "The sixth cell in the mark"
+          },
+          {
+            "name": "focus",
+            "value": "#1b2db0",
+            "role": "Keyboard focus, 2px offset 2px"
+          },
+          {
+            "name": "field-bg",
+            "value": "#fffdf9",
+            "role": "Input ground"
+          },
+          {
+            "name": "field-edge",
+            "value": "#8d8271",
+            "role": "Field perimeter"
+          },
+          {
+            "name": "field-invalid",
+            "value": "#a31810",
+            "role": "Invalid text and edge"
+          },
+          {
+            "name": "button-bg",
+            "value": "#100f0e",
+            "role": "Primary action fill"
+          },
+          {
+            "name": "button-ink",
+            "value": "#f4efe5",
+            "role": "Primary action label"
+          }
+        ],
+        "dark": [
+          {
+            "name": "surface",
+            "value": "#100f0e",
+            "role": "Night ground"
+          },
+          {
+            "name": "surface-raised",
+            "value": "#1b1815",
+            "role": "Panels at night"
+          },
+          {
+            "name": "surface-sunken",
+            "value": "#080706",
+            "role": "Inset panels at night"
+          },
+          {
+            "name": "surface-field",
+            "value": "#e2281b",
+            "role": "The field is unchanged: ink does not re-hue"
+          },
+          {
+            "name": "text",
+            "value": "#f4efe5",
+            "role": "Body, headings, rules"
+          },
+          {
+            "name": "text-muted",
+            "value": "#a89c8a",
+            "role": "Colophon, captions (7.10:1)"
+          },
+          {
+            "name": "rule",
+            "value": "#2e2a24",
+            "role": "Hairline dividers"
+          },
+          {
+            "name": "rule-strong",
+            "value": "#f4efe5",
+            "role": "Section rules"
+          },
+          {
+            "name": "accent",
+            "value": "#ff5b4a",
+            "role": "Vermilion type at night (6.24:1)"
+          },
+          {
+            "name": "accent-cold",
+            "value": "#93a4ff",
+            "role": "Focus and one link state"
+          },
+          {
+            "name": "focus",
+            "value": "#93a4ff",
+            "role": "Keyboard focus"
+          },
+          {
+            "name": "field-bg",
+            "value": "#1b1815",
+            "role": "Input ground"
+          },
+          {
+            "name": "field-edge",
+            "value": "#5d5548",
+            "role": "Field perimeter"
+          },
+          {
+            "name": "field-invalid",
+            "value": "#ff5b4a",
+            "role": "Invalid text and edge"
+          },
+          {
+            "name": "button-bg",
+            "value": "#f4efe5",
+            "role": "Primary action fill"
+          },
+          {
+            "name": "button-ink",
+            "value": "#100f0e",
+            "role": "Primary action label"
+          }
+        ]
+      },
+      "contrast": [
+        {
+          "label": "Ink on bone",
+          "theme": "light",
+          "a": "#100f0e",
+          "b": "#fffdf9",
+          "ratio": 18.85,
+          "level": "AAA",
+          "use": "Body and display, any size"
+        },
+        {
+          "label": "Ink on chalk",
+          "theme": "light",
+          "a": "#100f0e",
+          "b": "#f4efe5",
+          "ratio": 16.71,
+          "level": "AAA",
+          "use": "The page ground"
+        },
+        {
+          "label": "Ink on sheet",
+          "theme": "light",
+          "a": "#100f0e",
+          "b": "#ebe5d8",
+          "ratio": 15.26,
+          "level": "AAA",
+          "use": "Inset panels"
+        },
+        {
+          "label": "Bone on the field",
+          "theme": "light",
+          "a": "#fffdf9",
+          "b": "#e2281b",
+          "ratio": 4.54,
+          "level": "AA",
+          "use": "Large text on the field only"
+        },
+        {
+          "label": "Ink on the field",
+          "theme": "light",
+          "a": "#100f0e",
+          "b": "#e2281b",
+          "ratio": 4.15,
+          "level": "AA large",
+          "use": "Large text only — 24px and up"
+        },
+        {
+          "label": "Vermilion as type",
+          "theme": "light",
+          "a": "#a31810",
+          "b": "#f4efe5",
+          "ratio": 6.8,
+          "level": "AA",
+          "use": "Eyebrows, numerals, links"
+        },
+        {
+          "label": "Cobalt on chalk",
+          "theme": "light",
+          "a": "#1b2db0",
+          "b": "#f4efe5",
+          "ratio": 8.94,
+          "level": "AAA",
+          "use": "Focus ring and one link state"
+        },
+        {
+          "label": "Muted on chalk",
+          "theme": "light",
+          "a": "#5c5449",
+          "b": "#f4efe5",
+          "ratio": 6.5,
+          "level": "AA",
+          "use": "Captions, colophon, meta"
+        },
+        {
+          "label": "Chalk on ink",
+          "theme": "dark",
+          "a": "#f4efe5",
+          "b": "#100f0e",
+          "ratio": 16.71,
+          "level": "AAA",
+          "use": "The night surface"
+        },
+        {
+          "label": "Field lift on ink",
+          "theme": "dark",
+          "a": "#ff5b4a",
+          "b": "#100f0e",
+          "ratio": 6.24,
+          "level": "AA",
+          "use": "Vermilion type at night"
+        },
+        {
+          "label": "Bone-mute on chalk",
+          "theme": "light",
+          "a": "#c9bfa9",
+          "b": "#f4efe5",
+          "ratio": 1.59,
+          "level": "Fail",
+          "use": "Disabled only. Never a label"
+        }
+      ],
+      "mark": {
+        "grid": 64,
+        "cell": 14,
+        "gap": 3,
+        "cells": 5,
+        "escape": [
+          6,
+          -6
+        ],
+        "sizes": {
+          "header": 32,
+          "minimum": 24,
+          "compact": 16,
+          "stage": 148
+        },
+        "files": [
+          "mark.svg",
+          "mark-compact.svg",
+          "mark-mono.svg",
+          "mark-reverse.svg",
+          "glyph.svg",
+          "wordmark.svg",
+          "lockup.svg",
+          "lockup-reverse.svg",
+          "favicon.svg"
+        ]
+      },
+      "dither": {
+        "matrix": "bayer-4x4",
+        "rows": 22,
+        "cells": 484
+      },
+      "motion": {
+        "fast": 140,
+        "ui": 220,
+        "slow": 420,
+        "ease": "cubic-bezier(0.22, 0.61, 0.36, 1)"
+      },
+      "type": {
+        "display": "Bodoni Moda 400/500",
+        "reading": "Geist 400",
+        "mono": "Geist Mono 400/500"
+      },
+      "meta": {
+        "slug": "huginn",
+        "case": "Case 03",
+        "namespace": "--hg-",
+        "polarity": "dual",
+        "legacy": true
+      }
+    },
+    "tokensCss": "/* Huginn — token source, v3.0. Three layers: primitive → semantic →\n   component. Namespaced --hg-* so it never touches the host site's tokens.\n   The night surface is scoped to html[data-huginn='night'].\n   Every name describes the cell, the field or the grid; there is no generic\n   \"accent-1\" to drift. */\n\n.hg-scope {\n  /* Theme DNA: the mark, the field band and the fields all read this object */\n  --hg-dna-family: constructed-track;\n  --hg-dna-material: vermilion-field + ordered-cells;\n  --hg-dna-edge: 1px ink rule, 0 radius;\n  --hg-dna-offset: 1 cell (14 units) when a cell leaves;\n  --hg-dna-stroke: 0 (fill only);\n  --hg-dna-tile: none;\n  --hg-dna-radius: 0;\n  --hg-dna-ring: 2px cobalt + 2px paper;\n  --hg-dna-density: airy;\n  --hg-dna-label: mono-caps;\n  --hg-dna-field-recipe: printed-slip;\n  --hg-dna-mark-form: cells-with-one-leaving;\n  --hg-dna-mark-grid: 64 units / 14 unit cell;\n  --hg-dna-mark-gap: 3 units;\n  --hg-dna-mark-escape: 6 units off the grid;\n\n  /* 1 · primitive — the field, the ink, the paper, the cold note */\n  --hg-field: #e2281b;\n  --hg-field-deep: #c11d12;\n  --hg-field-lift: #ff5b4a;\n  --hg-ink: #100f0e;\n  --hg-ink-deep: #080706;\n  --hg-ink-raised: #1b1815;\n  --hg-bone: #fffdf9;\n  --hg-chalk: #f4efe5;\n  --hg-sheet: #ebe5d8;\n  --hg-bone-deep: #dfd6c3;\n  --hg-bone-mute: #c9bfa9;\n  --hg-cobalt: #1b2db0;\n  --hg-cobalt-lift: #93a4ff;\n\n  /* 2 · semantic — light */\n  --hg-surface: var(--hg-chalk);\n  --hg-surface-raised: var(--hg-bone);\n  --hg-surface-sunken: var(--hg-sheet);\n  --hg-surface-field: var(--hg-field);\n  --hg-surface-stage: var(--hg-ink);\n  --hg-text: var(--hg-ink);\n  --hg-text-muted: #5c5449;\n  --hg-text-on-field: var(--hg-bone);\n  --hg-text-on-stage: var(--hg-chalk);\n  --hg-rule: var(--hg-bone-deep);\n  --hg-rule-strong: var(--hg-ink);\n  --hg-accent: #a31810;\n  --hg-accent-cold: var(--hg-cobalt);\n  --hg-escape: var(--hg-field);\n  --hg-focus: var(--hg-cobalt);\n  --hg-selection: rgb(226 40 27 / 0.2);\n\n  /* 3 · component */\n  --hg-button-bg: var(--hg-ink);\n  --hg-button-ink: var(--hg-chalk);\n  --hg-button-field-bg: var(--hg-field);\n  --hg-button-field-ink: var(--hg-bone);\n  --hg-field-bg: var(--hg-bone);\n  --hg-field-edge: #8d8271;\n  --hg-field-ink: var(--hg-ink);\n  --hg-field-invalid: #a31810;\n  --hg-card-bg: var(--hg-bone);\n  --hg-card-edge: var(--hg-bone-deep);\n\n  /* type — a Didone sets the argument, a grotesque reads, a mono counts */\n  --hg-font-display: var(--font-bodoni), 'Bodoni Moda', 'Bodoni MT', Didot,\n    'Times New Roman', serif;\n  --hg-font-reading: var(--font-geist), 'Geist', ui-sans-serif, -apple-system,\n    'Segoe UI', system-ui, sans-serif;\n  --hg-font-mono: var(--font-geist-mono), 'Geist Mono', ui-monospace, 'SF Mono',\n    Menlo, monospace;\n  --hg-scale-display: clamp(2.75rem, 1.5rem + 4.8vw, 5.25rem);\n  --hg-scale-h2: clamp(1.75rem, 1.3rem + 1.7vw, 2.6rem);\n  --hg-scale-h3: 1.25rem;\n  --hg-scale-body: 1.0625rem;\n  --hg-scale-small: 0.9375rem;\n  --hg-scale-caption: 0.8125rem;\n  --hg-scale-label: 0.6875rem;\n  --hg-leading-display: 1;\n  --hg-leading-heading: 1.1;\n  --hg-leading-body: 1.6;\n  --hg-tracking-display: -0.015em;\n  --hg-tracking-label: 0.2em;\n\n  /* space · radius · motion — the sheet has no rounded corners */\n  --hg-space-1: 4px;\n  --hg-space-2: 8px;\n  --hg-space-3: 12px;\n  --hg-space-4: 16px;\n  --hg-space-5: 24px;\n  --hg-space-6: 32px;\n  --hg-space-7: 48px;\n  --hg-space-8: 64px;\n  --hg-space-9: 96px;\n  --hg-space-10: 128px;\n  --hg-radius: 0;\n  --hg-ease: cubic-bezier(0.22, 0.61, 0.36, 1);\n  --hg-dur-1: 140ms;\n  --hg-dur-2: 220ms;\n  --hg-dur-3: 420ms;\n  --hg-topbar-h: 64px;\n  --hg-cell: 14px;\n}\n\n/* Night — the field is the only colour that survives */\nhtml[data-huginn='night'] .hg-scope,\n.hg-scope[data-huginn='night'] {\n  --hg-surface: var(--hg-ink);\n  --hg-surface-raised: var(--hg-ink-raised);\n  --hg-surface-sunken: var(--hg-ink-deep);\n  --hg-surface-stage: var(--hg-ink-deep);\n  --hg-text: var(--hg-chalk);\n  --hg-text-muted: #a89c8a;\n  --hg-text-on-field: var(--hg-bone);\n  --hg-rule: #2e2a24;\n  --hg-rule-strong: var(--hg-chalk);\n  --hg-accent: var(--hg-field-lift);\n  --hg-accent-cold: var(--hg-cobalt-lift);\n  --hg-focus: var(--hg-cobalt-lift);\n  --hg-selection: rgb(255 91 74 / 0.24);\n  --hg-button-bg: var(--hg-chalk);\n  --hg-button-ink: var(--hg-ink);\n  --hg-button-field-bg: var(--hg-field);\n  --hg-button-field-ink: var(--hg-bone);\n  --hg-field-bg: var(--hg-ink-raised);\n  --hg-field-edge: #5d5548;\n  --hg-field-ink: var(--hg-chalk);\n  --hg-field-invalid: var(--hg-field-lift);\n  --hg-card-bg: var(--hg-ink-raised);\n  --hg-card-edge: #2e2a24;\n}\n",
+    "designMd": "---\nversion: alpha\nname: \"huginn\"\ndescription: \"huginn design system.\"\ncolors:\n  field: \"#E2281B\"\n  field-deep: \"#C11D12\"\n  field-lift: \"#FF5B4A\"\n  ink: \"#100F0E\"\n  ink-deep: \"#080706\"\n  ink-raised: \"#1B1815\"\n  bone: \"#FFFDF9\"\n  chalk: \"#F4EFE5\"\n  sheet: \"#EBE5D8\"\n  bone-deep: \"#DFD6C3\"\n  bone-mute: \"#C9BFA9\"\n  cobalt: \"#1B2DB0\"\n  cobalt-lift: \"#93A4FF\"\n  primary: \"#080706\"\n  neutral: \"#FFFDF9\"\n  tertiary: \"#E2281B\"\n  secondary: \"#100F0E\"\ntypography:\n  display:\n    fontFamily: \"Bodoni Moda\"\n  reading:\n    fontFamily: \"Geist\"\n  mono:\n    fontFamily: \"Geist Mono\"\n---\n\n# huginn\n\n## Overview\n\nhuginn design system.\n\nGenerated from `src/features/huginn/tokens.json` (or `features/huginn/tokens.json`); edit the spec or tokens, not this file.\n\n## Colors\n\n- **field (#E2281B):** The one loud field per page\n- **field-deep (#C11D12):** Pressed field\n- **field-lift (#FF5B4A):** Vermilion type on the night surface\n- **ink (#100F0E):** Every word, every rule, every cell that stays\n- **ink-deep (#080706):** Sunken ground\n- **ink-raised (#1B1815):** Raised ground at night\n- **bone (#FFFDF9):** The lightest paper; type on the field\n- **chalk (#F4EFE5):** The page ground\n- **sheet (#EBE5D8):** Inset panels; never a text ground below 13px\n- **bone-deep (#DFD6C3):** Sunken ground, hairlines\n- **bone-mute (#C9BFA9):** Disabled only (1.59:1 on chalk)\n- **cobalt (#1B2DB0):** Focus ring, one link state. The only cold note\n- **cobalt-lift (#93A4FF):** Focus at night\n\n## Typography\n\n- **display:** Bodoni Moda\n- **reading:** Geist\n- **mono:** Geist Mono\n\n## Honest Contrast Ledger\n\n11 pairs computed from hex (2 published FAIL pair(s) < 4.5:1):\n\n| Pair | Ratio | Verdict | Permitted Job |\n|---|---:|---|---|\n| Ink on bone (`#100F0E` on `#FFFDF9`) | 18.85:1 | PASS | Text at any size |\n| Ink on chalk (`#100F0E` on `#F4EFE5`) | 16.71:1 | PASS | Text at any size |\n| Ink on sheet (`#100F0E` on `#EBE5D8`) | 15.26:1 | PASS | Text at any size |\n| Bone on the field (`#FFFDF9` on `#E2281B`) | 4.54:1 | PASS | Text at any size |\n| Ink on the field (`#100F0E` on `#E2281B`) | 4.15:1 | FAIL | Wash / fill / graphic only — never body type |\n| Vermilion as type (`#A31810` on `#F4EFE5`) | 6.80:1 | PASS | Text at any size |\n| Cobalt on chalk (`#1B2DB0` on `#F4EFE5`) | 8.94:1 | PASS | Text at any size |\n| Muted on chalk (`#5C5449` on `#F4EFE5`) | 6.50:1 | PASS | Text at any size |\n| Chalk on ink (`#F4EFE5` on `#100F0E`) | 16.71:1 | PASS | Text at any size |\n| Field lift on ink (`#FF5B4A` on `#100F0E`) | 6.24:1 | PASS | Text at any size |\n| Bone-mute on chalk (`#C9BFA9` on `#F4EFE5`) | 1.59:1 | FAIL | Wash / fill / graphic only — never body type |\n\n## CVD Safety Gate\n\nDeuteranopia, Protanopia, and Tritanopia simulated in OKLab across 2 pair(s) (threshold: ΔE_OK ≥ 0.045). Minimum ΔE_OK = **0.238** — **PASS**.\n\n| Pair | Deuteranopia ΔE_OK | Protanopia ΔE_OK | Tritanopia ΔE_OK | Min ΔE_OK | Status |\n|---|---:|---:|---:|---:|---|\n| Accent vs Ink | 0.589 | 0.588 | 0.574 | 0.574 | PASS |\n| Accent vs Ground | 0.286 | 0.298 | 0.238 | 0.238 | PASS |\n\n",
+    "svgs": {
+      "favicon.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" role=\"img\" aria-label=\"Huginn\">\n  <rect width=\"32\" height=\"32\" fill=\"#100f0e\"/>\n  <rect x=\"4\" y=\"17\" width=\"11\" height=\"11\" fill=\"#f4efe5\"/>\n  <rect x=\"19\" y=\"4\" width=\"9\" height=\"9\" fill=\"#e2281b\"/>\n</svg>\n",
+      "glyph.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" color=\"#100f0e\" fill=\"currentColor\" role=\"img\" aria-label=\"Huginn\">\n  <title>Huginn — glyph: two cells, one leaving</title>\n  <rect x=\"4\" y=\"17\" width=\"11\" height=\"11\"/>\n  <rect x=\"19\" y=\"4\" width=\"9\" height=\"9\" fill=\"var(--hg-escape, #e2281b)\"/>\n</svg>\n",
+      "icon.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" color=\"#100f0e\" fill=\"currentColor\" role=\"img\" aria-label=\"Huginn\">\n  <title>Huginn — glyph: two cells, one leaving</title>\n  <rect x=\"4\" y=\"17\" width=\"11\" height=\"11\"/>\n  <rect x=\"19\" y=\"4\" width=\"9\" height=\"9\" fill=\"var(--hg-escape, #e2281b)\"/>\n</svg>\n",
+      "lockup-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 246.75 56\" width=\"246.75\" height=\"56\" fill=\"#f4efe5\" role=\"img\" aria-label=\"Huginn\">\n  <title>Huginn</title>\n  <!-- Mark and wordmark are both drawings; this file adds no new geometry.\n       Rebuild with scripts/build-lockup.mjs, never by hand. -->\n  <g transform=\"translate(0 0) scale(0.875)\">\n<!-- On the field the cells are bone; the escapee keeps the field's own red as\n       a knockout, so the mark still reads as \"one cell has left\". -->\n  <rect x=\"6\" y=\"10\" width=\"14\" height=\"14\"/>\n  <rect x=\"23\" y=\"10\" width=\"14\" height=\"14\"/>\n  <rect x=\"6\" y=\"27\" width=\"14\" height=\"14\"/>\n  <rect x=\"23\" y=\"27\" width=\"14\" height=\"14\"/>\n  <rect x=\"6\" y=\"44\" width=\"14\" height=\"14\"/>\n  <rect x=\"43\" y=\"6\" width=\"14\" height=\"14\" fill=\"#e2281b\"/>\n  </g>\n  <g transform=\"translate(71 9.5) scale(0.185)\">\n<path fill=\"#f4efe5\" d=\"M410 0h40v10h-40zM560 0h10v10h-10zM0 10h20v10h-20zM30 10h20v10h-20zM120 10h20v10h-20zM170 10h20v10h-20zM200 10h20v10h-20zM290 10h20v10h-20zM390 10h80v10h-80zM520 10h50v10h-50zM630 10h20v10h-20zM660 10h20v10h-20zM750 10h20v10h-20zM800 10h20v10h-20zM830 10h20v10h-20zM920 10h20v10h-20zM0 20h50v10h-50zM110 20h30v10h-30zM170 20h50v10h-50zM280 20h30v10h-30zM380 20h90v10h-90zM520 20h10v10h-10zM540 20h30v10h-30zM630 20h50v10h-50zM740 20h30v10h-30zM800 20h50v10h-50zM910 20h30v10h-30zM10 30h40v10h-40zM100 30h40v10h-40zM180 30h40v10h-40zM270 30h40v10h-40zM370 30h10v10h-10zM430 30h40v10h-40zM540 30h30v10h-30zM640 30h40v10h-40zM730 30h40v10h-40zM810 30h40v10h-40zM900 30h40v10h-40zM10 40h40v10h-40zM100 40h40v10h-40zM180 40h40v10h-40zM270 40h40v10h-40zM360 40h20v10h-20zM540 40h30v10h-30zM590 40h10v10h-10zM640 40h50v10h-50zM730 40h40v10h-40zM810 40h50v10h-50zM900 40h40v10h-40zM10 50h40v10h-40zM100 50h40v10h-40zM180 50h40v10h-40zM270 50h40v10h-40zM350 50h30v10h-30zM540 50h30v10h-30zM640 50h50v10h-50zM730 50h40v10h-40zM810 50h50v10h-50zM900 50h40v10h-40zM10 60h40v10h-40zM100 60h40v10h-40zM180 60h40v10h-40zM270 60h40v10h-40zM350 60h30v10h-30zM540 60h30v10h-30zM640 60h60v10h-60zM730 60h40v10h-40zM810 60h60v10h-60zM900 60h40v10h-40zM10 70h40v10h-40zM100 70h40v10h-40zM180 70h40v10h-40zM270 70h40v10h-40zM350 70h30v10h-30zM540 70h30v10h-30zM640 70h60v10h-60zM730 70h40v10h-40zM810 70h60v10h-60zM900 70h40v10h-40zM10 80h130v10h-130zM180 80h40v10h-40zM270 80h40v10h-40zM350 80h30v10h-30zM540 80h30v10h-30zM590 80h10v10h-10zM640 80h70v10h-70zM730 80h40v10h-40zM810 80h70v10h-70zM900 80h40v10h-40zM10 90h130v10h-130zM180 90h40v10h-40zM270 90h40v10h-40zM350 90h30v10h-30zM540 90h30v10h-30zM640 90h40v10h-40zM690 90h20v10h-20zM730 90h40v10h-40zM810 90h40v10h-40zM860 90h20v10h-20zM900 90h40v10h-40zM10 100h40v10h-40zM100 100h40v10h-40zM180 100h40v10h-40zM270 100h40v10h-40zM350 100h30v10h-30zM420 100h60v10h-60zM540 100h30v10h-30zM640 100h40v10h-40zM690 100h30v10h-30zM730 100h40v10h-40zM810 100h40v10h-40zM860 100h30v10h-30zM900 100h40v10h-40zM10 110h40v10h-40zM100 110h40v10h-40zM180 110h40v10h-40zM270 110h40v10h-40zM350 110h30v10h-30zM450 110h30v10h-30zM540 110h30v10h-30zM640 110h40v10h-40zM700 110h70v10h-70zM810 110h40v10h-40zM870 110h70v10h-70zM10 120h40v10h-40zM100 120h40v10h-40zM180 120h40v10h-40zM270 120h40v10h-40zM350 120h30v10h-30zM450 120h30v10h-30zM540 120h30v10h-30zM640 120h40v10h-40zM710 120h60v10h-60zM810 120h40v10h-40zM880 120h60v10h-60zM10 130h40v10h-40zM100 130h40v10h-40zM180 130h50v10h-50zM270 130h40v10h-40zM350 130h30v10h-30zM450 130h30v10h-30zM540 130h30v10h-30zM640 130h40v10h-40zM710 130h60v10h-60zM810 130h40v10h-40zM880 130h60v10h-60zM10 140h40v10h-40zM100 140h40v10h-40zM190 140h40v10h-40zM270 140h40v10h-40zM350 140h30v10h-30zM450 140h30v10h-30zM540 140h30v10h-30zM640 140h40v10h-40zM720 140h50v10h-50zM810 140h40v10h-40zM890 140h50v10h-50zM10 150h30v10h-30zM100 150h30v10h-30zM190 150h50v10h-50zM270 150h40v10h-40zM350 150h40v10h-40zM450 150h20v10h-20zM540 150h30v10h-30zM640 150h40v10h-40zM720 150h50v10h-50zM810 150h40v10h-40zM890 150h50v10h-50zM10 160h20v10h-20zM100 160h20v10h-20zM200 160h100v10h-100zM350 160h50v10h-50zM540 160h30v10h-30zM640 160h40v10h-40zM730 160h40v10h-40zM810 160h40v10h-40zM900 160h40v10h-40zM210 170h80v10h-80zM360 170h90v10h-90zM530 170h60v10h-60zM640 170h30v10h-30zM730 170h30v10h-30zM810 170h30v10h-30zM900 170h30v10h-30zM210 180h50v10h-50zM370 180h70v10h-70zM540 180h10v10h-10zM640 180h20v10h-20zM730 180h20v10h-20zM810 180h20v10h-20zM900 180h20v10h-20zM380 190h50v10h-50z\"/>\n  </g>\n</svg>\n",
+      "lockup-stacked.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 157 112\" width=\"157\" height=\"112\" fill=\"none\" role=\"img\" aria-label=\"huginn stacked lockup\">\n  <svg x=\"47\" y=\"4\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\" color=\"#100f0e\"><title>Huginn — the dissolve: a corner of cells, one leaving</title>\n  <!--\n    The only primitive is the cell. Five cells thin toward the corner; the\n    sixth has left the grid and is printed vermilion. Nothing else.\n  -->\n  <rect x=\"6\" y=\"10\" width=\"14\" height=\"14\"/>\n  <rect x=\"23\" y=\"10\" width=\"14\" height=\"14\"/>\n  <rect x=\"6\" y=\"27\" width=\"14\" height=\"14\"/>\n  <rect x=\"23\" y=\"27\" width=\"14\" height=\"14\"/>\n  <rect x=\"6\" y=\"44\" width=\"14\" height=\"14\"/>\n  <rect x=\"43\" y=\"6\" width=\"14\" height=\"14\" fill=\"var(--hg-escape, #e2281b)\"/></svg>\n  <svg x=\"12\" y=\"76\" width=\"133\" height=\"28\" viewBox=\"0 0 950 200\" color=\"#100f0e\"><path fill=\"currentColor\" d=\"M410 0h40v10h-40zM560 0h10v10h-10zM0 10h20v10h-20zM30 10h20v10h-20zM120 10h20v10h-20zM170 10h20v10h-20zM200 10h20v10h-20zM290 10h20v10h-20zM390 10h80v10h-80zM520 10h50v10h-50zM630 10h20v10h-20zM660 10h20v10h-20zM750 10h20v10h-20zM800 10h20v10h-20zM830 10h20v10h-20zM920 10h20v10h-20zM0 20h50v10h-50zM110 20h30v10h-30zM170 20h50v10h-50zM280 20h30v10h-30zM380 20h90v10h-90zM520 20h10v10h-10zM540 20h30v10h-30zM630 20h50v10h-50zM740 20h30v10h-30zM800 20h50v10h-50zM910 20h30v10h-30zM10 30h40v10h-40zM100 30h40v10h-40zM180 30h40v10h-40zM270 30h40v10h-40zM370 30h10v10h-10zM430 30h40v10h-40zM540 30h30v10h-30zM640 30h40v10h-40zM730 30h40v10h-40zM810 30h40v10h-40zM900 30h40v10h-40zM10 40h40v10h-40zM100 40h40v10h-40zM180 40h40v10h-40zM270 40h40v10h-40zM360 40h20v10h-20zM540 40h30v10h-30zM590 40h10v10h-10zM640 40h50v10h-50zM730 40h40v10h-40zM810 40h50v10h-50zM900 40h40v10h-40zM10 50h40v10h-40zM100 50h40v10h-40zM180 50h40v10h-40zM270 50h40v10h-40zM350 50h30v10h-30zM540 50h30v10h-30zM640 50h50v10h-50zM730 50h40v10h-40zM810 50h50v10h-50zM900 50h40v10h-40zM10 60h40v10h-40zM100 60h40v10h-40zM180 60h40v10h-40zM270 60h40v10h-40zM350 60h30v10h-30zM540 60h30v10h-30zM640 60h60v10h-60zM730 60h40v10h-40zM810 60h60v10h-60zM900 60h40v10h-40zM10 70h40v10h-40zM100 70h40v10h-40zM180 70h40v10h-40zM270 70h40v10h-40zM350 70h30v10h-30zM540 70h30v10h-30zM640 70h60v10h-60zM730 70h40v10h-40zM810 70h60v10h-60zM900 70h40v10h-40zM10 80h130v10h-130zM180 80h40v10h-40zM270 80h40v10h-40zM350 80h30v10h-30zM540 80h30v10h-30zM590 80h10v10h-10zM640 80h70v10h-70zM730 80h40v10h-40zM810 80h70v10h-70zM900 80h40v10h-40zM10 90h130v10h-130zM180 90h40v10h-40zM270 90h40v10h-40zM350 90h30v10h-30zM540 90h30v10h-30zM640 90h40v10h-40zM690 90h20v10h-20zM730 90h40v10h-40zM810 90h40v10h-40zM860 90h20v10h-20zM900 90h40v10h-40zM10 100h40v10h-40zM100 100h40v10h-40zM180 100h40v10h-40zM270 100h40v10h-40zM350 100h30v10h-30zM420 100h60v10h-60zM540 100h30v10h-30zM640 100h40v10h-40zM690 100h30v10h-30zM730 100h40v10h-40zM810 100h40v10h-40zM860 100h30v10h-30zM900 100h40v10h-40zM10 110h40v10h-40zM100 110h40v10h-40zM180 110h40v10h-40zM270 110h40v10h-40zM350 110h30v10h-30zM450 110h30v10h-30zM540 110h30v10h-30zM640 110h40v10h-40zM700 110h70v10h-70zM810 110h40v10h-40zM870 110h70v10h-70zM10 120h40v10h-40zM100 120h40v10h-40zM180 120h40v10h-40zM270 120h40v10h-40zM350 120h30v10h-30zM450 120h30v10h-30zM540 120h30v10h-30zM640 120h40v10h-40zM710 120h60v10h-60zM810 120h40v10h-40zM880 120h60v10h-60zM10 130h40v10h-40zM100 130h40v10h-40zM180 130h50v10h-50zM270 130h40v10h-40zM350 130h30v10h-30zM450 130h30v10h-30zM540 130h30v10h-30zM640 130h40v10h-40zM710 130h60v10h-60zM810 130h40v10h-40zM880 130h60v10h-60zM10 140h40v10h-40zM100 140h40v10h-40zM190 140h40v10h-40zM270 140h40v10h-40zM350 140h30v10h-30zM450 140h30v10h-30zM540 140h30v10h-30zM640 140h40v10h-40zM720 140h50v10h-50zM810 140h40v10h-40zM890 140h50v10h-50zM10 150h30v10h-30zM100 150h30v10h-30zM190 150h50v10h-50zM270 150h40v10h-40zM350 150h40v10h-40zM450 150h20v10h-20zM540 150h30v10h-30zM640 150h40v10h-40zM720 150h50v10h-50zM810 150h40v10h-40zM890 150h50v10h-50zM10 160h20v10h-20zM100 160h20v10h-20zM200 160h100v10h-100zM350 160h50v10h-50zM540 160h30v10h-30zM640 160h40v10h-40zM730 160h40v10h-40zM810 160h40v10h-40zM900 160h40v10h-40zM210 170h80v10h-80zM360 170h90v10h-90zM530 170h60v10h-60zM640 170h30v10h-30zM730 170h30v10h-30zM810 170h30v10h-30zM900 170h30v10h-30zM210 180h50v10h-50zM370 180h70v10h-70zM540 180h10v10h-10zM640 180h20v10h-20zM730 180h20v10h-20zM810 180h20v10h-20zM900 180h20v10h-20zM380 190h50v10h-50z\"/></svg>\n</svg>\n",
+      "lockup.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 246.75 56\" width=\"246.75\" height=\"56\" fill=\"#100f0e\" role=\"img\" aria-label=\"Huginn\">\n  <title>Huginn</title>\n  <!-- Mark and wordmark are both drawings; this file adds no new geometry.\n       Rebuild with scripts/build-lockup.mjs, never by hand. -->\n  <g transform=\"translate(0 0) scale(0.875)\">\n<!--\n    The only primitive is the cell. Five cells thin toward the corner; the\n    sixth has left the grid and is printed vermilion. Nothing else.\n  -->\n  <rect x=\"6\" y=\"10\" width=\"14\" height=\"14\"/>\n  <rect x=\"23\" y=\"10\" width=\"14\" height=\"14\"/>\n  <rect x=\"6\" y=\"27\" width=\"14\" height=\"14\"/>\n  <rect x=\"23\" y=\"27\" width=\"14\" height=\"14\"/>\n  <rect x=\"6\" y=\"44\" width=\"14\" height=\"14\"/>\n  <rect x=\"43\" y=\"6\" width=\"14\" height=\"14\" fill=\"var(--hg-escape, #e2281b)\"/>\n  </g>\n  <g transform=\"translate(71 9.5) scale(0.185)\">\n<path fill=\"#100f0e\" d=\"M410 0h40v10h-40zM560 0h10v10h-10zM0 10h20v10h-20zM30 10h20v10h-20zM120 10h20v10h-20zM170 10h20v10h-20zM200 10h20v10h-20zM290 10h20v10h-20zM390 10h80v10h-80zM520 10h50v10h-50zM630 10h20v10h-20zM660 10h20v10h-20zM750 10h20v10h-20zM800 10h20v10h-20zM830 10h20v10h-20zM920 10h20v10h-20zM0 20h50v10h-50zM110 20h30v10h-30zM170 20h50v10h-50zM280 20h30v10h-30zM380 20h90v10h-90zM520 20h10v10h-10zM540 20h30v10h-30zM630 20h50v10h-50zM740 20h30v10h-30zM800 20h50v10h-50zM910 20h30v10h-30zM10 30h40v10h-40zM100 30h40v10h-40zM180 30h40v10h-40zM270 30h40v10h-40zM370 30h10v10h-10zM430 30h40v10h-40zM540 30h30v10h-30zM640 30h40v10h-40zM730 30h40v10h-40zM810 30h40v10h-40zM900 30h40v10h-40zM10 40h40v10h-40zM100 40h40v10h-40zM180 40h40v10h-40zM270 40h40v10h-40zM360 40h20v10h-20zM540 40h30v10h-30zM590 40h10v10h-10zM640 40h50v10h-50zM730 40h40v10h-40zM810 40h50v10h-50zM900 40h40v10h-40zM10 50h40v10h-40zM100 50h40v10h-40zM180 50h40v10h-40zM270 50h40v10h-40zM350 50h30v10h-30zM540 50h30v10h-30zM640 50h50v10h-50zM730 50h40v10h-40zM810 50h50v10h-50zM900 50h40v10h-40zM10 60h40v10h-40zM100 60h40v10h-40zM180 60h40v10h-40zM270 60h40v10h-40zM350 60h30v10h-30zM540 60h30v10h-30zM640 60h60v10h-60zM730 60h40v10h-40zM810 60h60v10h-60zM900 60h40v10h-40zM10 70h40v10h-40zM100 70h40v10h-40zM180 70h40v10h-40zM270 70h40v10h-40zM350 70h30v10h-30zM540 70h30v10h-30zM640 70h60v10h-60zM730 70h40v10h-40zM810 70h60v10h-60zM900 70h40v10h-40zM10 80h130v10h-130zM180 80h40v10h-40zM270 80h40v10h-40zM350 80h30v10h-30zM540 80h30v10h-30zM590 80h10v10h-10zM640 80h70v10h-70zM730 80h40v10h-40zM810 80h70v10h-70zM900 80h40v10h-40zM10 90h130v10h-130zM180 90h40v10h-40zM270 90h40v10h-40zM350 90h30v10h-30zM540 90h30v10h-30zM640 90h40v10h-40zM690 90h20v10h-20zM730 90h40v10h-40zM810 90h40v10h-40zM860 90h20v10h-20zM900 90h40v10h-40zM10 100h40v10h-40zM100 100h40v10h-40zM180 100h40v10h-40zM270 100h40v10h-40zM350 100h30v10h-30zM420 100h60v10h-60zM540 100h30v10h-30zM640 100h40v10h-40zM690 100h30v10h-30zM730 100h40v10h-40zM810 100h40v10h-40zM860 100h30v10h-30zM900 100h40v10h-40zM10 110h40v10h-40zM100 110h40v10h-40zM180 110h40v10h-40zM270 110h40v10h-40zM350 110h30v10h-30zM450 110h30v10h-30zM540 110h30v10h-30zM640 110h40v10h-40zM700 110h70v10h-70zM810 110h40v10h-40zM870 110h70v10h-70zM10 120h40v10h-40zM100 120h40v10h-40zM180 120h40v10h-40zM270 120h40v10h-40zM350 120h30v10h-30zM450 120h30v10h-30zM540 120h30v10h-30zM640 120h40v10h-40zM710 120h60v10h-60zM810 120h40v10h-40zM880 120h60v10h-60zM10 130h40v10h-40zM100 130h40v10h-40zM180 130h50v10h-50zM270 130h40v10h-40zM350 130h30v10h-30zM450 130h30v10h-30zM540 130h30v10h-30zM640 130h40v10h-40zM710 130h60v10h-60zM810 130h40v10h-40zM880 130h60v10h-60zM10 140h40v10h-40zM100 140h40v10h-40zM190 140h40v10h-40zM270 140h40v10h-40zM350 140h30v10h-30zM450 140h30v10h-30zM540 140h30v10h-30zM640 140h40v10h-40zM720 140h50v10h-50zM810 140h40v10h-40zM890 140h50v10h-50zM10 150h30v10h-30zM100 150h30v10h-30zM190 150h50v10h-50zM270 150h40v10h-40zM350 150h40v10h-40zM450 150h20v10h-20zM540 150h30v10h-30zM640 150h40v10h-40zM720 150h50v10h-50zM810 150h40v10h-40zM890 150h50v10h-50zM10 160h20v10h-20zM100 160h20v10h-20zM200 160h100v10h-100zM350 160h50v10h-50zM540 160h30v10h-30zM640 160h40v10h-40zM730 160h40v10h-40zM810 160h40v10h-40zM900 160h40v10h-40zM210 170h80v10h-80zM360 170h90v10h-90zM530 170h60v10h-60zM640 170h30v10h-30zM730 170h30v10h-30zM810 170h30v10h-30zM900 170h30v10h-30zM210 180h50v10h-50zM370 180h70v10h-70zM540 180h10v10h-10zM640 180h20v10h-20zM730 180h20v10h-20zM810 180h20v10h-20zM900 180h20v10h-20zM380 190h50v10h-50z\"/>\n  </g>\n</svg>\n",
+      "mark-compact-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" color=\"#e2281b\" fill=\"#e2281b\" role=\"img\" aria-label=\"Huginn\">\n  <title>Huginn — compact: three cells and the one that left</title>\n  <!-- A separate drawing for 16px: three cells, bigger, one escapee. -->\n  <rect x=\"2\" y=\"13\" width=\"8\" height=\"8\"/>\n  <rect x=\"12\" y=\"13\" width=\"8\" height=\"8\"/>\n  <rect x=\"2\" y=\"23\" width=\"8\" height=\"8\"/>\n  <rect x=\"23\" y=\"2\" width=\"8\" height=\"8\" fill=\"var(--hg-escape, #e2281b)\"/>\n</svg>\n",
+      "mark-compact.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" color=\"#100f0e\" fill=\"currentColor\" role=\"img\" aria-label=\"Huginn\">\n  <title>Huginn — compact: three cells and the one that left</title>\n  <!-- A separate drawing for 16px: three cells, bigger, one escapee. -->\n  <rect x=\"2\" y=\"13\" width=\"8\" height=\"8\"/>\n  <rect x=\"12\" y=\"13\" width=\"8\" height=\"8\"/>\n  <rect x=\"2\" y=\"23\" width=\"8\" height=\"8\"/>\n  <rect x=\"23\" y=\"2\" width=\"8\" height=\"8\" fill=\"var(--hg-escape, #e2281b)\"/>\n</svg>\n",
+      "mark-mono.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" color=\"#100f0e\" fill=\"currentColor\" role=\"img\" aria-label=\"Huginn\">\n  <title>Huginn — one-colour stamp: the grid only</title>\n  <!-- The stamp drops the vermilion: one ink, six cells, the escapee still off-grid. -->\n  <rect x=\"6\" y=\"10\" width=\"14\" height=\"14\"/>\n  <rect x=\"23\" y=\"10\" width=\"14\" height=\"14\"/>\n  <rect x=\"6\" y=\"27\" width=\"14\" height=\"14\"/>\n  <rect x=\"23\" y=\"27\" width=\"14\" height=\"14\"/>\n  <rect x=\"6\" y=\"44\" width=\"14\" height=\"14\"/>\n  <rect x=\"43\" y=\"6\" width=\"14\" height=\"14\"/>\n</svg>\n",
+      "mark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"#f4efe5\" role=\"img\" aria-label=\"Huginn\">\n  <title>Huginn — reverse: the grid printed on the vermilion field</title>\n  <!-- On the field the cells are bone; the escapee keeps the field's own red as\n       a knockout, so the mark still reads as \"one cell has left\". -->\n  <rect x=\"6\" y=\"10\" width=\"14\" height=\"14\"/>\n  <rect x=\"23\" y=\"10\" width=\"14\" height=\"14\"/>\n  <rect x=\"6\" y=\"27\" width=\"14\" height=\"14\"/>\n  <rect x=\"23\" y=\"27\" width=\"14\" height=\"14\"/>\n  <rect x=\"6\" y=\"44\" width=\"14\" height=\"14\"/>\n  <rect x=\"43\" y=\"6\" width=\"14\" height=\"14\" fill=\"#e2281b\"/>\n</svg>\n",
+      "mark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" color=\"#100f0e\" fill=\"currentColor\" role=\"img\" aria-label=\"Huginn\">\n  <title>Huginn — the dissolve: a corner of cells, one leaving</title>\n  <!--\n    The only primitive is the cell. Five cells thin toward the corner; the\n    sixth has left the grid and is printed vermilion. Nothing else.\n  -->\n  <rect x=\"6\" y=\"10\" width=\"14\" height=\"14\"/>\n  <rect x=\"23\" y=\"10\" width=\"14\" height=\"14\"/>\n  <rect x=\"6\" y=\"27\" width=\"14\" height=\"14\"/>\n  <rect x=\"23\" y=\"27\" width=\"14\" height=\"14\"/>\n  <rect x=\"6\" y=\"44\" width=\"14\" height=\"14\"/>\n  <rect x=\"43\" y=\"6\" width=\"14\" height=\"14\" fill=\"var(--hg-escape, #e2281b)\"/>\n</svg>\n",
+      "wordmark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 950 200\" width=\"950\" height=\"200\" fill=\"#e2281b\" role=\"img\" aria-label=\"Huginn\"><path fill=\"#e2281b\" d=\"M410 0h40v10h-40zM560 0h10v10h-10zM0 10h20v10h-20zM30 10h20v10h-20zM120 10h20v10h-20zM170 10h20v10h-20zM200 10h20v10h-20zM290 10h20v10h-20zM390 10h80v10h-80zM520 10h50v10h-50zM630 10h20v10h-20zM660 10h20v10h-20zM750 10h20v10h-20zM800 10h20v10h-20zM830 10h20v10h-20zM920 10h20v10h-20zM0 20h50v10h-50zM110 20h30v10h-30zM170 20h50v10h-50zM280 20h30v10h-30zM380 20h90v10h-90zM520 20h10v10h-10zM540 20h30v10h-30zM630 20h50v10h-50zM740 20h30v10h-30zM800 20h50v10h-50zM910 20h30v10h-30zM10 30h40v10h-40zM100 30h40v10h-40zM180 30h40v10h-40zM270 30h40v10h-40zM370 30h10v10h-10zM430 30h40v10h-40zM540 30h30v10h-30zM640 30h40v10h-40zM730 30h40v10h-40zM810 30h40v10h-40zM900 30h40v10h-40zM10 40h40v10h-40zM100 40h40v10h-40zM180 40h40v10h-40zM270 40h40v10h-40zM360 40h20v10h-20zM540 40h30v10h-30zM590 40h10v10h-10zM640 40h50v10h-50zM730 40h40v10h-40zM810 40h50v10h-50zM900 40h40v10h-40zM10 50h40v10h-40zM100 50h40v10h-40zM180 50h40v10h-40zM270 50h40v10h-40zM350 50h30v10h-30zM540 50h30v10h-30zM640 50h50v10h-50zM730 50h40v10h-40zM810 50h50v10h-50zM900 50h40v10h-40zM10 60h40v10h-40zM100 60h40v10h-40zM180 60h40v10h-40zM270 60h40v10h-40zM350 60h30v10h-30zM540 60h30v10h-30zM640 60h60v10h-60zM730 60h40v10h-40zM810 60h60v10h-60zM900 60h40v10h-40zM10 70h40v10h-40zM100 70h40v10h-40zM180 70h40v10h-40zM270 70h40v10h-40zM350 70h30v10h-30zM540 70h30v10h-30zM640 70h60v10h-60zM730 70h40v10h-40zM810 70h60v10h-60zM900 70h40v10h-40zM10 80h130v10h-130zM180 80h40v10h-40zM270 80h40v10h-40zM350 80h30v10h-30zM540 80h30v10h-30zM590 80h10v10h-10zM640 80h70v10h-70zM730 80h40v10h-40zM810 80h70v10h-70zM900 80h40v10h-40zM10 90h130v10h-130zM180 90h40v10h-40zM270 90h40v10h-40zM350 90h30v10h-30zM540 90h30v10h-30zM640 90h40v10h-40zM690 90h20v10h-20zM730 90h40v10h-40zM810 90h40v10h-40zM860 90h20v10h-20zM900 90h40v10h-40zM10 100h40v10h-40zM100 100h40v10h-40zM180 100h40v10h-40zM270 100h40v10h-40zM350 100h30v10h-30zM420 100h60v10h-60zM540 100h30v10h-30zM640 100h40v10h-40zM690 100h30v10h-30zM730 100h40v10h-40zM810 100h40v10h-40zM860 100h30v10h-30zM900 100h40v10h-40zM10 110h40v10h-40zM100 110h40v10h-40zM180 110h40v10h-40zM270 110h40v10h-40zM350 110h30v10h-30zM450 110h30v10h-30zM540 110h30v10h-30zM640 110h40v10h-40zM700 110h70v10h-70zM810 110h40v10h-40zM870 110h70v10h-70zM10 120h40v10h-40zM100 120h40v10h-40zM180 120h40v10h-40zM270 120h40v10h-40zM350 120h30v10h-30zM450 120h30v10h-30zM540 120h30v10h-30zM640 120h40v10h-40zM710 120h60v10h-60zM810 120h40v10h-40zM880 120h60v10h-60zM10 130h40v10h-40zM100 130h40v10h-40zM180 130h50v10h-50zM270 130h40v10h-40zM350 130h30v10h-30zM450 130h30v10h-30zM540 130h30v10h-30zM640 130h40v10h-40zM710 130h60v10h-60zM810 130h40v10h-40zM880 130h60v10h-60zM10 140h40v10h-40zM100 140h40v10h-40zM190 140h40v10h-40zM270 140h40v10h-40zM350 140h30v10h-30zM450 140h30v10h-30zM540 140h30v10h-30zM640 140h40v10h-40zM720 140h50v10h-50zM810 140h40v10h-40zM890 140h50v10h-50zM10 150h30v10h-30zM100 150h30v10h-30zM190 150h50v10h-50zM270 150h40v10h-40zM350 150h40v10h-40zM450 150h20v10h-20zM540 150h30v10h-30zM640 150h40v10h-40zM720 150h50v10h-50zM810 150h40v10h-40zM890 150h50v10h-50zM10 160h20v10h-20zM100 160h20v10h-20zM200 160h100v10h-100zM350 160h50v10h-50zM540 160h30v10h-30zM640 160h40v10h-40zM730 160h40v10h-40zM810 160h40v10h-40zM900 160h40v10h-40zM210 170h80v10h-80zM360 170h90v10h-90zM530 170h60v10h-60zM640 170h30v10h-30zM730 170h30v10h-30zM810 170h30v10h-30zM900 170h30v10h-30zM210 180h50v10h-50zM370 180h70v10h-70zM540 180h10v10h-10zM640 180h20v10h-20zM730 180h20v10h-20zM810 180h20v10h-20zM900 180h20v10h-20zM380 190h50v10h-50z\"/></svg>\n",
+      "wordmark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 950 200\" width=\"950\" height=\"200\" fill=\"currentColor\" role=\"img\" aria-label=\"Huginn\"><path fill=\"currentColor\" d=\"M410 0h40v10h-40zM560 0h10v10h-10zM0 10h20v10h-20zM30 10h20v10h-20zM120 10h20v10h-20zM170 10h20v10h-20zM200 10h20v10h-20zM290 10h20v10h-20zM390 10h80v10h-80zM520 10h50v10h-50zM630 10h20v10h-20zM660 10h20v10h-20zM750 10h20v10h-20zM800 10h20v10h-20zM830 10h20v10h-20zM920 10h20v10h-20zM0 20h50v10h-50zM110 20h30v10h-30zM170 20h50v10h-50zM280 20h30v10h-30zM380 20h90v10h-90zM520 20h10v10h-10zM540 20h30v10h-30zM630 20h50v10h-50zM740 20h30v10h-30zM800 20h50v10h-50zM910 20h30v10h-30zM10 30h40v10h-40zM100 30h40v10h-40zM180 30h40v10h-40zM270 30h40v10h-40zM370 30h10v10h-10zM430 30h40v10h-40zM540 30h30v10h-30zM640 30h40v10h-40zM730 30h40v10h-40zM810 30h40v10h-40zM900 30h40v10h-40zM10 40h40v10h-40zM100 40h40v10h-40zM180 40h40v10h-40zM270 40h40v10h-40zM360 40h20v10h-20zM540 40h30v10h-30zM590 40h10v10h-10zM640 40h50v10h-50zM730 40h40v10h-40zM810 40h50v10h-50zM900 40h40v10h-40zM10 50h40v10h-40zM100 50h40v10h-40zM180 50h40v10h-40zM270 50h40v10h-40zM350 50h30v10h-30zM540 50h30v10h-30zM640 50h50v10h-50zM730 50h40v10h-40zM810 50h50v10h-50zM900 50h40v10h-40zM10 60h40v10h-40zM100 60h40v10h-40zM180 60h40v10h-40zM270 60h40v10h-40zM350 60h30v10h-30zM540 60h30v10h-30zM640 60h60v10h-60zM730 60h40v10h-40zM810 60h60v10h-60zM900 60h40v10h-40zM10 70h40v10h-40zM100 70h40v10h-40zM180 70h40v10h-40zM270 70h40v10h-40zM350 70h30v10h-30zM540 70h30v10h-30zM640 70h60v10h-60zM730 70h40v10h-40zM810 70h60v10h-60zM900 70h40v10h-40zM10 80h130v10h-130zM180 80h40v10h-40zM270 80h40v10h-40zM350 80h30v10h-30zM540 80h30v10h-30zM590 80h10v10h-10zM640 80h70v10h-70zM730 80h40v10h-40zM810 80h70v10h-70zM900 80h40v10h-40zM10 90h130v10h-130zM180 90h40v10h-40zM270 90h40v10h-40zM350 90h30v10h-30zM540 90h30v10h-30zM640 90h40v10h-40zM690 90h20v10h-20zM730 90h40v10h-40zM810 90h40v10h-40zM860 90h20v10h-20zM900 90h40v10h-40zM10 100h40v10h-40zM100 100h40v10h-40zM180 100h40v10h-40zM270 100h40v10h-40zM350 100h30v10h-30zM420 100h60v10h-60zM540 100h30v10h-30zM640 100h40v10h-40zM690 100h30v10h-30zM730 100h40v10h-40zM810 100h40v10h-40zM860 100h30v10h-30zM900 100h40v10h-40zM10 110h40v10h-40zM100 110h40v10h-40zM180 110h40v10h-40zM270 110h40v10h-40zM350 110h30v10h-30zM450 110h30v10h-30zM540 110h30v10h-30zM640 110h40v10h-40zM700 110h70v10h-70zM810 110h40v10h-40zM870 110h70v10h-70zM10 120h40v10h-40zM100 120h40v10h-40zM180 120h40v10h-40zM270 120h40v10h-40zM350 120h30v10h-30zM450 120h30v10h-30zM540 120h30v10h-30zM640 120h40v10h-40zM710 120h60v10h-60zM810 120h40v10h-40zM880 120h60v10h-60zM10 130h40v10h-40zM100 130h40v10h-40zM180 130h50v10h-50zM270 130h40v10h-40zM350 130h30v10h-30zM450 130h30v10h-30zM540 130h30v10h-30zM640 130h40v10h-40zM710 130h60v10h-60zM810 130h40v10h-40zM880 130h60v10h-60zM10 140h40v10h-40zM100 140h40v10h-40zM190 140h40v10h-40zM270 140h40v10h-40zM350 140h30v10h-30zM450 140h30v10h-30zM540 140h30v10h-30zM640 140h40v10h-40zM720 140h50v10h-50zM810 140h40v10h-40zM890 140h50v10h-50zM10 150h30v10h-30zM100 150h30v10h-30zM190 150h50v10h-50zM270 150h40v10h-40zM350 150h40v10h-40zM450 150h20v10h-20zM540 150h30v10h-30zM640 150h40v10h-40zM720 150h50v10h-50zM810 150h40v10h-40zM890 150h50v10h-50zM10 160h20v10h-20zM100 160h20v10h-20zM200 160h100v10h-100zM350 160h50v10h-50zM540 160h30v10h-30zM640 160h40v10h-40zM730 160h40v10h-40zM810 160h40v10h-40zM900 160h40v10h-40zM210 170h80v10h-80zM360 170h90v10h-90zM530 170h60v10h-60zM640 170h30v10h-30zM730 170h30v10h-30zM810 170h30v10h-30zM900 170h30v10h-30zM210 180h50v10h-50zM370 180h70v10h-70zM540 180h10v10h-10zM640 180h20v10h-20zM730 180h20v10h-20zM810 180h20v10h-20zM900 180h20v10h-20zM380 190h50v10h-50z\"/></svg>\n"
+    },
+    "castSvgs": {
+      "beam.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Beam companion mark\">\n  <path d=\"M14 14l36 36-6 6L8 20z\" fill=\"#100f0e\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "grid.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Grid companion mark\">\n  <path d=\"M10 10H28V28H10Z M36 10H54V28H36Z M10 36H28V54H10Z M36 36H54V54H36Z\" fill=\"#100f0e\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "keystone.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Keystone companion mark\">\n  <path d=\"M32 12l18 20-18 20-18-20z\" fill=\"#100f0e\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "notch.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Notch companion mark\">\n  <path d=\"M10 10H54V54H10V36H26V28H10Z\" fill=\"#100f0e\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "slab.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Slab companion mark\">\n  <path d=\"M10 40h44v8H10z\" fill=\"#100f0e\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "spark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Spark companion mark\">\n  <path d=\"M32 10l5 17 17 5-17 5-5 17-5-17-17-5 17-5 5-17z\" fill=\"#100f0e\" fill-rule=\"evenodd\"/>\n</svg>\n"
+    },
+    "boardNote": "Board verified at 3000x2250 WebP <= 750KB; historical Playwright/photographic boards retain their custom visual composition."
+  }
+}

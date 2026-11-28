@@ -1,0 +1,794 @@
+{
+  "name": "Cove",
+  "slug": "cove",
+  "namespace": "--cv-",
+  "case": "06",
+  "polarity": "light",
+  "collection": "press",
+  "fonts": {
+    "display": "Sora",
+    "reading": "Geist",
+    "mono": "JetBrains Mono"
+  },
+  "primitives": [
+    {
+      "name": "abyss",
+      "value": "#060B18",
+      "role": "The night ground. Deep water at 02:00."
+    },
+    {
+      "name": "deep",
+      "value": "#0B1326",
+      "role": "Panel fill — one step up from the ground"
+    },
+    {
+      "name": "raise",
+      "value": "#111D36",
+      "role": "Raised panel for a hovered or selected row"
+    },
+    {
+      "name": "ink",
+      "value": "#E9F0FF",
+      "role": "Primary text, moon on water"
+    },
+    {
+      "name": "haze",
+      "value": "#8FA3C4",
+      "role": "Secondary text, axis labels, captions"
+    },
+    {
+      "name": "lumen",
+      "value": "#3FE3C6",
+      "role": "The signal. Bioluminescence — live data only"
+    },
+    {
+      "name": "lumen-ink",
+      "value": "#04211C",
+      "role": "Text that sits on the signal"
+    },
+    {
+      "name": "ember",
+      "value": "#FF7E9D",
+      "role": "Threshold crossed. A state, never decoration"
+    },
+    {
+      "name": "mist",
+      "value": "#EDF1F7",
+      "role": "Daylight ground"
+    },
+    {
+      "name": "quartz",
+      "value": "#FFFFFF",
+      "role": "Daylight panel"
+    },
+    {
+      "name": "slate",
+      "value": "#0A1224",
+      "role": "Daylight text"
+    },
+    {
+      "name": "slate-mute",
+      "value": "#4E5D7A",
+      "role": "Daylight secondary text"
+    },
+    {
+      "name": "tide",
+      "value": "#0A7367",
+      "role": "Daylight signal"
+    },
+    {
+      "name": "ember-day",
+      "value": "#B92F55",
+      "role": "Daylight alarm"
+    }
+  ],
+  "synthesis": {
+    "essence": "The cove is the cut.",
+    "oneSentence": "Cove is a tidal observatory for the hours after dark: a near-black indigo field, one lumen signal that lights only where a reading is live, and numbers set in mono like an instrument face.",
+    "surface": "ink-and-lumen",
+    "material": "ink-and-lumen",
+    "edge": "hairline",
+    "track": "constructed"
+  },
+  "mark": {
+    "geometry": "carved-corner",
+    "wordmark": "COVE"
+  },
+  "overrides": {
+    "reason": "Retrofitted v7.0 case (cove) — preserves exact shipped marks, CSS scopes, token schema, and editorial DESIGN.md without redesign.",
+    "deviations": [
+      "hand-tuned brand SVGs & wordmarks preserved from shipped case",
+      "6-mark companion cast SVGs preserved",
+      "shipped DESIGN.md narrative & contrast/CVD tables preserved",
+      "legacy token schema & multi-layer CSS preserved without redesign",
+      "canonical tokens.json lives in src/features/<slug>/ only (no public copy)",
+      "no brandkit.html shipped (sharp SVG board only)"
+    ],
+    "skipGeneratedFields": true,
+    "skipBrandkitHtml": true,
+    "publicTokensCopy": false,
+    "tokensJson": {
+      "meta": {
+        "name": "Cove",
+        "version": "2.0.0",
+        "year": 2026,
+        "author": "Aditya Himawan",
+        "case": "Case 09",
+        "namespace": "--cv-",
+        "essence": "The cove is the cut.",
+        "promise": "Read the water after dark.",
+        "family": "Carved block",
+        "track": "constructed",
+        "gate": "v3.0 constructed",
+        "oneSentence": "Cove is a tidal observatory for the hours after dark: a near-black indigo field, one lumen signal that lights only where a reading is live, and numbers set in mono like an instrument face.",
+        "material": "ink-and-lumen",
+        "fieldImage": "/brand/cove/hero.webp",
+        "sections": [
+          "foundation",
+          "material",
+          "tide",
+          "marks",
+          "palette",
+          "type",
+          "parts",
+          "instruments",
+          "motion",
+          "voice",
+          "tokens",
+          "audit"
+        ],
+        "detach": {
+          "floor": 70,
+          "weakest": 70,
+          "note": "Measured with skills/sunnyside-brand-system/scripts/detach-check.mjs; Strand 70, Hachure 73, Riso 74, Vitrine 75. Clearing has no tokens.json and is not scored."
+        },
+        "glass": null,
+        "slug": "cove",
+        "polarity": "light",
+        "legacy": true
+      },
+      "theme": {
+        "family": "carved-block",
+        "material": "ink-and-lumen",
+        "edge": "hairline",
+        "offset": "0",
+        "stroke": "1px",
+        "tile": "none",
+        "radius": "12px",
+        "ring": "offset-ring",
+        "density": "measured",
+        "label": "mono-tabular",
+        "field-recipe": "ink-panel",
+        "mark-form": "carved-corner",
+        "mark-cut": "26 units",
+        "mark-reading": "14-unit block",
+        "mark-accent": "the reading is lumen",
+        "plate-rule": "flat-panel-no-shadow"
+      },
+      "primitives": [
+        {
+          "name": "abyss",
+          "value": "#060B18",
+          "role": "The night ground. Deep water at 02:00."
+        },
+        {
+          "name": "deep",
+          "value": "#0B1326",
+          "role": "Panel fill — one step up from the ground"
+        },
+        {
+          "name": "raise",
+          "value": "#111D36",
+          "role": "Raised panel for a hovered or selected row"
+        },
+        {
+          "name": "ink",
+          "value": "#E9F0FF",
+          "role": "Primary text, moon on water"
+        },
+        {
+          "name": "haze",
+          "value": "#8FA3C4",
+          "role": "Secondary text, axis labels, captions"
+        },
+        {
+          "name": "lumen",
+          "value": "#3FE3C6",
+          "role": "The signal. Bioluminescence — live data only"
+        },
+        {
+          "name": "lumen-ink",
+          "value": "#04211C",
+          "role": "Text that sits on the signal"
+        },
+        {
+          "name": "ember",
+          "value": "#FF7E9D",
+          "role": "Threshold crossed. A state, never decoration"
+        },
+        {
+          "name": "mist",
+          "value": "#EDF1F7",
+          "role": "Daylight ground"
+        },
+        {
+          "name": "quartz",
+          "value": "#FFFFFF",
+          "role": "Daylight panel"
+        },
+        {
+          "name": "slate",
+          "value": "#0A1224",
+          "role": "Daylight text"
+        },
+        {
+          "name": "slate-mute",
+          "value": "#4E5D7A",
+          "role": "Daylight secondary text"
+        },
+        {
+          "name": "tide",
+          "value": "#0A7367",
+          "role": "Daylight signal"
+        },
+        {
+          "name": "ember-day",
+          "value": "#B92F55",
+          "role": "Daylight alarm"
+        }
+      ],
+      "semantic": {
+        "dark": [
+          {
+            "name": "bg",
+            "value": "#060B18",
+            "role": "Ground canvas"
+          },
+          {
+            "name": "plate",
+            "value": "#0B1326",
+            "role": "Reading panel"
+          },
+          {
+            "name": "raise",
+            "value": "#111D36",
+            "role": "Hovered panel, active row"
+          },
+          {
+            "name": "fg",
+            "value": "#E9F0FF",
+            "role": "Primary text"
+          },
+          {
+            "name": "muted",
+            "value": "#8FA3C4",
+            "role": "Secondary text"
+          },
+          {
+            "name": "signal",
+            "value": "#3FE3C6",
+            "role": "Live reading, the one accent"
+          },
+          {
+            "name": "signal-ink",
+            "value": "#04211C",
+            "role": "Text on the signal"
+          },
+          {
+            "name": "alarm",
+            "value": "#FF7E9D",
+            "role": "Threshold state"
+          },
+          {
+            "name": "line",
+            "value": "rgb(150 180 240 / 0.14)",
+            "role": "Hairline between panels"
+          },
+          {
+            "name": "line-strong",
+            "value": "rgb(160 190 255 / 0.3)",
+            "role": "Rule under a heading"
+          },
+          {
+            "name": "field",
+            "value": "rgb(63 227 198 / 0.1)",
+            "role": "Signal wash behind a live value"
+          },
+          {
+            "name": "grid",
+            "value": "rgb(150 180 240 / 0.08)",
+            "role": "Chart gridline"
+          }
+        ],
+        "light": [
+          {
+            "name": "bg",
+            "value": "#EDF1F7",
+            "role": "Ground canvas"
+          },
+          {
+            "name": "plate",
+            "value": "#FFFFFF",
+            "role": "Reading panel"
+          },
+          {
+            "name": "raise",
+            "value": "#F7F9FD",
+            "role": "Hovered panel, active row"
+          },
+          {
+            "name": "fg",
+            "value": "#0A1224",
+            "role": "Primary text"
+          },
+          {
+            "name": "muted",
+            "value": "#4E5D7A",
+            "role": "Secondary text"
+          },
+          {
+            "name": "signal",
+            "value": "#0A7367",
+            "role": "Live reading, the one accent"
+          },
+          {
+            "name": "signal-ink",
+            "value": "#FFFFFF",
+            "role": "Text on the signal"
+          },
+          {
+            "name": "alarm",
+            "value": "#B92F55",
+            "role": "Threshold state"
+          },
+          {
+            "name": "line",
+            "value": "rgb(10 18 36 / 0.12)",
+            "role": "Hairline between panels"
+          },
+          {
+            "name": "line-strong",
+            "value": "rgb(10 18 36 / 0.24)",
+            "role": "Rule under a heading"
+          },
+          {
+            "name": "field",
+            "value": "rgb(11 127 114 / 0.1)",
+            "role": "Signal wash behind a live value"
+          },
+          {
+            "name": "grid",
+            "value": "rgb(10 18 36 / 0.08)",
+            "role": "Chart gridline"
+          }
+        ]
+      },
+      "components": {
+        "dark": [
+          {
+            "name": "btn-primary-bg",
+            "value": "var(--cv-signal)",
+            "role": "Primary button fill"
+          },
+          {
+            "name": "btn-primary-fg",
+            "value": "var(--cv-signal-ink)",
+            "role": "Primary button label"
+          },
+          {
+            "name": "btn-secondary-bg",
+            "value": "rgb(150 180 240 / 0.06)",
+            "role": "Secondary button fill"
+          },
+          {
+            "name": "btn-secondary-fg",
+            "value": "var(--cv-fg)",
+            "role": "Secondary button label"
+          },
+          {
+            "name": "field-bg",
+            "value": "rgb(6 11 24 / 0.72)",
+            "role": "Input fill"
+          },
+          {
+            "name": "field-edge",
+            "value": "var(--cv-line-strong)",
+            "role": "Input border"
+          },
+          {
+            "name": "field-focus",
+            "value": "var(--cv-signal)",
+            "role": "Focus ring"
+          },
+          {
+            "name": "panel-edge",
+            "value": "var(--cv-line)",
+            "role": "Panel hairline"
+          },
+          {
+            "name": "row-hover",
+            "value": "var(--cv-raise)",
+            "role": "Row hover fill"
+          },
+          {
+            "name": "gauge-track",
+            "value": "rgb(150 180 240 / 0.16)",
+            "role": "Gauge rail"
+          },
+          {
+            "name": "spark-line",
+            "value": "var(--cv-signal)",
+            "role": "Sparkline stroke"
+          },
+          {
+            "name": "topbar-bg",
+            "value": "rgb(6 11 24 / 0.82)",
+            "role": "Topbar fill"
+          }
+        ],
+        "light": [
+          {
+            "name": "btn-primary-bg",
+            "value": "var(--cv-signal)",
+            "role": "Primary button fill"
+          },
+          {
+            "name": "btn-primary-fg",
+            "value": "var(--cv-signal-ink)",
+            "role": "Primary button label"
+          },
+          {
+            "name": "btn-secondary-bg",
+            "value": "rgb(10 18 36 / 0.04)",
+            "role": "Secondary button fill"
+          },
+          {
+            "name": "btn-secondary-fg",
+            "value": "var(--cv-fg)",
+            "role": "Secondary button label"
+          },
+          {
+            "name": "field-bg",
+            "value": "var(--cv-plate)",
+            "role": "Input fill"
+          },
+          {
+            "name": "field-edge",
+            "value": "var(--cv-line-strong)",
+            "role": "Input border"
+          },
+          {
+            "name": "field-focus",
+            "value": "var(--cv-signal)",
+            "role": "Focus ring"
+          },
+          {
+            "name": "panel-edge",
+            "value": "var(--cv-line)",
+            "role": "Panel hairline"
+          },
+          {
+            "name": "row-hover",
+            "value": "var(--cv-raise)",
+            "role": "Row hover fill"
+          },
+          {
+            "name": "gauge-track",
+            "value": "rgb(10 18 36 / 0.14)",
+            "role": "Gauge rail"
+          },
+          {
+            "name": "spark-line",
+            "value": "var(--cv-signal)",
+            "role": "Sparkline stroke"
+          },
+          {
+            "name": "topbar-bg",
+            "value": "rgb(237 241 247 / 0.84)",
+            "role": "Topbar fill"
+          }
+        ]
+      },
+      "type": [
+        {
+          "name": "font-display",
+          "value": "var(--font-sora), 'Sora', -apple-system, sans-serif",
+          "role": "Names, headings, the promise"
+        },
+        {
+          "name": "font-reading",
+          "value": "var(--font-geist), 'Geist', -apple-system, sans-serif",
+          "role": "Body copy and interface text"
+        },
+        {
+          "name": "font-mono",
+          "value": "var(--font-jetbrains), 'JetBrains Mono', ui-monospace, monospace",
+          "role": "Readings, units, axis labels, timestamps"
+        },
+        {
+          "name": "scale-display",
+          "value": "clamp(2.9rem, 6.4vw, 4.75rem)",
+          "role": "Hero, once per page"
+        },
+        {
+          "name": "scale-h2",
+          "value": "clamp(1.75rem, 3vw, 2.4rem)",
+          "role": "Section headings"
+        },
+        {
+          "name": "scale-h3",
+          "value": "1.125rem",
+          "role": "Card and block headings"
+        },
+        {
+          "name": "scale-body",
+          "value": "1.0625rem",
+          "role": "Reading copy, 17px"
+        },
+        {
+          "name": "scale-small",
+          "value": "0.9375rem",
+          "role": "Dense copy, table cells"
+        },
+        {
+          "name": "scale-caption",
+          "value": "0.8125rem",
+          "role": "Captions, labels on controls"
+        },
+        {
+          "name": "scale-label",
+          "value": "0.6875rem",
+          "role": "Mono caps: eyebrows, axis labels"
+        },
+        {
+          "name": "scale-reading",
+          "value": "1.5rem",
+          "role": "A live number in a gauge"
+        },
+        {
+          "name": "tracking-display",
+          "value": "-0.035em",
+          "role": "Display only, never body"
+        },
+        {
+          "name": "tracking-label",
+          "value": "0.14em",
+          "role": "Mono caps"
+        },
+        {
+          "name": "leading-body",
+          "value": "1.62",
+          "role": "Reading copy"
+        },
+        {
+          "name": "leading-heading",
+          "value": "1.08",
+          "role": "Headings"
+        }
+      ],
+      "space": [
+        {
+          "name": "space-1",
+          "value": "0.25rem",
+          "role": "4"
+        },
+        {
+          "name": "space-2",
+          "value": "0.5rem",
+          "role": "8"
+        },
+        {
+          "name": "space-3",
+          "value": "0.75rem",
+          "role": "12"
+        },
+        {
+          "name": "space-4",
+          "value": "1rem",
+          "role": "16"
+        },
+        {
+          "name": "space-5",
+          "value": "1.5rem",
+          "role": "24"
+        },
+        {
+          "name": "space-6",
+          "value": "2rem",
+          "role": "32"
+        },
+        {
+          "name": "space-7",
+          "value": "3rem",
+          "role": "48"
+        },
+        {
+          "name": "space-8",
+          "value": "4rem",
+          "role": "64"
+        },
+        {
+          "name": "space-9",
+          "value": "6rem",
+          "role": "96"
+        }
+      ],
+      "radius": [
+        {
+          "name": "radius-xs",
+          "value": "4px",
+          "role": "Tags, chips"
+        },
+        {
+          "name": "radius-sm",
+          "value": "8px",
+          "role": "Inputs, small panels"
+        },
+        {
+          "name": "radius-md",
+          "value": "12px",
+          "role": "Panels, cards"
+        },
+        {
+          "name": "radius-lg",
+          "value": "18px",
+          "role": "The hero plate, the footer plate"
+        },
+        {
+          "name": "radius-pill",
+          "value": "9999px",
+          "role": "Pills, the theme switch"
+        }
+      ],
+      "motion": [
+        {
+          "name": "duration-fast",
+          "value": "120ms",
+          "role": "Press, colour, toggle"
+        },
+        {
+          "name": "duration-base",
+          "value": "200ms",
+          "role": "Hover, theme cross-fade"
+        },
+        {
+          "name": "duration-slow",
+          "value": "380ms",
+          "role": "A reading settling into place"
+        },
+        {
+          "name": "ease-out",
+          "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+          "role": "One curve out"
+        },
+        {
+          "name": "ease-in-out",
+          "value": "cubic-bezier(0.65, 0, 0.35, 1)",
+          "role": "One curve in-out"
+        }
+      ],
+      "contrast": [
+        {
+          "label": "Ink on abyss",
+          "fg": "#E9F0FF",
+          "bg": "#060B18",
+          "use": "Body copy on the night ground",
+          "ratio": 17.19
+        },
+        {
+          "label": "Ink on panel",
+          "fg": "#E9F0FF",
+          "bg": "#0B1326",
+          "use": "Body copy on a reading panel",
+          "ratio": 16.18
+        },
+        {
+          "label": "Haze on abyss",
+          "fg": "#8FA3C4",
+          "bg": "#060B18",
+          "use": "Metadata, axis labels, captions",
+          "ratio": 7.68
+        },
+        {
+          "label": "Lumen on abyss",
+          "fg": "#3FE3C6",
+          "bg": "#060B18",
+          "use": "The signal as text — links, live labels",
+          "ratio": 12.18
+        },
+        {
+          "label": "Abyss on lumen",
+          "fg": "#060B18",
+          "bg": "#3FE3C6",
+          "use": "Primary button label, 14px and up",
+          "ratio": 12.18
+        },
+        {
+          "label": "Ember on abyss",
+          "fg": "#FF7E9D",
+          "bg": "#060B18",
+          "use": "Threshold crossed — the only alarm",
+          "ratio": 8.16
+        },
+        {
+          "label": "Slate on mist",
+          "fg": "#0A1224",
+          "bg": "#EDF1F7",
+          "use": "Body copy on the daylight ground",
+          "ratio": 16.47
+        },
+        {
+          "label": "Slate on quartz",
+          "fg": "#0A1224",
+          "bg": "#FFFFFF",
+          "use": "Body copy on a daylight panel",
+          "ratio": 18.67
+        },
+        {
+          "label": "Slate mute on mist",
+          "fg": "#4E5D7A",
+          "bg": "#EDF1F7",
+          "use": "Metadata on the daylight ground",
+          "ratio": 5.84
+        },
+        {
+          "label": "Tide on mist",
+          "fg": "#0A7367",
+          "bg": "#EDF1F7",
+          "use": "The signal as text, daylight",
+          "ratio": 5.06
+        },
+        {
+          "label": "White on tide",
+          "fg": "#FFFFFF",
+          "bg": "#0A7367",
+          "use": "Primary button label, daylight",
+          "ratio": 5.74
+        },
+        {
+          "label": "Lumen on mist (night signal on daylight — prohibited)",
+          "fg": "#3FE3C6",
+          "bg": "#EDF1F7",
+          "use": "Fails 3:1; night lumen is replaced by Tide (#0A7367) in daylight",
+          "ratio": 1.41
+        }
+      ],
+      "mark": {
+        "grid": 64,
+        "block": "M8 8H56V30H30V56H8Z",
+        "reading": "M36 36H50V50H36Z",
+        "compact": "M8 8H56V33H33V56H8Z",
+        "gap": 6,
+        "bounding": "48 × 48",
+        "cut": "26 × 26",
+        "note": "A carved corner with one reading nested in the cut. The cut is the cove; the lumen block is the number that arrived."
+      }
+    },
+    "tokensCss": "/* Generated by scripts/generate-cove-tokens.mjs — edit tokens.json. */\n/* Three layers: primitive → semantic → component. Namespaced --cv-* */\n\n.cv-scope {\n  /* Theme DNA: the mark, the panels and the fields read this object */\n  --cv-dna-family: carved-block;\n  --cv-dna-material: ink-and-lumen;\n  --cv-dna-edge: hairline;\n  --cv-dna-offset: 0;\n  --cv-dna-stroke: 1px;\n  --cv-dna-tile: none;\n  --cv-dna-radius: 12px;\n  --cv-dna-ring: offset-ring;\n  --cv-dna-density: measured;\n  --cv-dna-label: mono-tabular;\n  --cv-dna-field-recipe: ink-panel;\n  --cv-dna-mark-form: carved-corner;\n  --cv-dna-mark-cut: 26 units;\n  --cv-dna-mark-reading: 14-unit block;\n  --cv-dna-mark-accent: the reading is lumen;\n  --cv-dna-plate-rule: flat-panel-no-shadow;\n\n  /* Primitive */\n  --cv-abyss: #060B18;\n  --cv-deep: #0B1326;\n  --cv-raise: #111D36;\n  --cv-ink: #E9F0FF;\n  --cv-haze: #8FA3C4;\n  --cv-lumen: #3FE3C6;\n  --cv-lumen-ink: #04211C;\n  --cv-ember: #FF7E9D;\n  --cv-mist: #EDF1F7;\n  --cv-quartz: #FFFFFF;\n  --cv-slate: #0A1224;\n  --cv-slate-mute: #4E5D7A;\n  --cv-tide: #0A7367;\n  --cv-ember-day: #B92F55;\n\n  /* Type, space, radius, motion */\n  --cv-font-display: var(--font-sora), 'Sora', -apple-system, sans-serif;\n  --cv-font-reading: var(--font-geist), 'Geist', -apple-system, sans-serif;\n  --cv-font-mono: var(--font-jetbrains), 'JetBrains Mono', ui-monospace, monospace;\n  --cv-scale-display: clamp(2.9rem, 6.4vw, 4.75rem);\n  --cv-scale-h2: clamp(1.75rem, 3vw, 2.4rem);\n  --cv-scale-h3: 1.125rem;\n  --cv-scale-body: 1.0625rem;\n  --cv-scale-small: 0.9375rem;\n  --cv-scale-caption: 0.8125rem;\n  --cv-scale-label: 0.6875rem;\n  --cv-scale-reading: 1.5rem;\n  --cv-tracking-display: -0.035em;\n  --cv-tracking-label: 0.14em;\n  --cv-leading-body: 1.62;\n  --cv-leading-heading: 1.08;\n  --cv-space-1: 0.25rem;\n  --cv-space-2: 0.5rem;\n  --cv-space-3: 0.75rem;\n  --cv-space-4: 1rem;\n  --cv-space-5: 1.5rem;\n  --cv-space-6: 2rem;\n  --cv-space-7: 3rem;\n  --cv-space-8: 4rem;\n  --cv-space-9: 6rem;\n  --cv-radius-xs: 4px;\n  --cv-radius-sm: 8px;\n  --cv-radius-md: 12px;\n  --cv-radius-lg: 18px;\n  --cv-radius-pill: 9999px;\n  --cv-duration-fast: 120ms;\n  --cv-duration-base: 200ms;\n  --cv-duration-slow: 380ms;\n  --cv-ease-out: cubic-bezier(0.16, 1, 0.3, 1);\n  --cv-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);\n\n  /* Semantic — Night (the default surface) */\n  --cv-bg: #060B18;\n  --cv-plate: #0B1326;\n  --cv-raise: #111D36;\n  --cv-fg: #E9F0FF;\n  --cv-muted: #8FA3C4;\n  --cv-signal: #3FE3C6;\n  --cv-signal-ink: #04211C;\n  --cv-alarm: #FF7E9D;\n  --cv-line: rgb(150 180 240 / 0.14);\n  --cv-line-strong: rgb(160 190 255 / 0.3);\n  --cv-field: rgb(63 227 198 / 0.1);\n  --cv-grid: rgb(150 180 240 / 0.08);\n\n  /* Component — Night */\n  --cv-btn-primary-bg: var(--cv-signal);\n  --cv-btn-primary-fg: var(--cv-signal-ink);\n  --cv-btn-secondary-bg: rgb(150 180 240 / 0.06);\n  --cv-btn-secondary-fg: var(--cv-fg);\n  --cv-field-bg: rgb(6 11 24 / 0.72);\n  --cv-field-edge: var(--cv-line-strong);\n  --cv-field-focus: var(--cv-signal);\n  --cv-panel-edge: var(--cv-line);\n  --cv-row-hover: var(--cv-raise);\n  --cv-gauge-track: rgb(150 180 240 / 0.16);\n  --cv-spark-line: var(--cv-signal);\n  --cv-topbar-bg: rgb(6 11 24 / 0.82);\n\n  background: var(--cv-bg);\n  color: var(--cv-fg);\n  font-family: var(--cv-font-reading);\n  min-height: 100vh;\n  color-scheme: dark;\n}\n\nhtml[data-cove='day'] .cv-scope, .cv-scope[data-cove='day'] {\n  /* Semantic — Daylight */\n  --cv-bg: #EDF1F7;\n  --cv-plate: #FFFFFF;\n  --cv-raise: #F7F9FD;\n  --cv-fg: #0A1224;\n  --cv-muted: #4E5D7A;\n  --cv-signal: #0A7367;\n  --cv-signal-ink: #FFFFFF;\n  --cv-alarm: #B92F55;\n  --cv-line: rgb(10 18 36 / 0.12);\n  --cv-line-strong: rgb(10 18 36 / 0.24);\n  --cv-field: rgb(11 127 114 / 0.1);\n  --cv-grid: rgb(10 18 36 / 0.08);\n\n  /* Component — Daylight */\n  --cv-btn-primary-bg: var(--cv-signal);\n  --cv-btn-primary-fg: var(--cv-signal-ink);\n  --cv-btn-secondary-bg: rgb(10 18 36 / 0.04);\n  --cv-btn-secondary-fg: var(--cv-fg);\n  --cv-field-bg: var(--cv-plate);\n  --cv-field-edge: var(--cv-line-strong);\n  --cv-field-focus: var(--cv-signal);\n  --cv-panel-edge: var(--cv-line);\n  --cv-row-hover: var(--cv-raise);\n  --cv-gauge-track: rgb(10 18 36 / 0.14);\n  --cv-spark-line: var(--cv-signal);\n  --cv-topbar-bg: rgb(237 241 247 / 0.84);\n\n  color-scheme: light;\n}\n\n",
+    "designMd": "---\nversion: alpha\nname: \"Cove\"\ndescription: \"Cove is a tidal observatory for the hours after dark: a near-black indigo field, one lumen signal that lights only where a reading is live, and numbers set in mono like an instrument face.\"\ncolors:\n  abyss: \"#060B18\"\n  deep: \"#0B1326\"\n  raise: \"#111D36\"\n  ink: \"#E9F0FF\"\n  haze: \"#8FA3C4\"\n  lumen: \"#3FE3C6\"\n  lumen-ink: \"#04211C\"\n  ember: \"#FF7E9D\"\n  mist: \"#EDF1F7\"\n  quartz: \"#FFFFFF\"\n  slate: \"#0A1224\"\n  slate-mute: \"#4E5D7A\"\n  tide: \"#0A7367\"\n  ember-day: \"#B92F55\"\n  primary: \"#060B18\"\n  neutral: \"#FFFFFF\"\n  tertiary: \"#3FE3C6\"\n  secondary: \"#8FA3C4\"\ntypography:\n  font-display:\n    fontFamily: \"Sora\"\n  font-reading:\n    fontFamily: \"Geist\"\n  font-mono:\n    fontFamily: \"JetBrains Mono\"\n  scale-display:\n    fontFamily: \"clamp(2.9rem\"\n  scale-h2:\n    fontFamily: \"clamp(1.75rem\"\n  scale-h3:\n    fontFamily: \"1.125rem\"\n  scale-body:\n    fontFamily: \"1.0625rem\"\n  scale-small:\n    fontFamily: \"0.9375rem\"\n  scale-caption:\n    fontFamily: \"0.8125rem\"\n  scale-label:\n    fontFamily: \"0.6875rem\"\n  scale-reading:\n    fontFamily: \"1.5rem\"\n  tracking-display:\n    fontFamily: \"-0.035em\"\n  tracking-label:\n    fontFamily: \"0.14em\"\n  leading-body:\n    fontFamily: \"1.62\"\n  leading-heading:\n    fontFamily: \"1.08\"\nrounded:\n  xs: \"4px\"\n  sm: \"8px\"\n  md: \"12px\"\n  lg: \"18px\"\n  pill: \"9999px\"\nspacing:\n  1: \"0.25rem\"\n  2: \"0.5rem\"\n  3: \"0.75rem\"\n  4: \"1rem\"\n  5: \"1.5rem\"\n  6: \"2rem\"\n  7: \"3rem\"\n  8: \"4rem\"\n  9: \"6rem\"\n---\n\n# Cove\n\n## Overview\n\nCove is a tidal observatory for the hours after dark: a near-black indigo field, one lumen signal that lights only where a reading is live, and numbers set in mono like an instrument face.\n\nGenerated from `src/features/cove/tokens.json` (or `features/cove/tokens.json`); edit the spec or tokens, not this file.\n\n## Colors\n\n- **abyss (#060B18):** The night ground. Deep water at 02:00.\n- **deep (#0B1326):** Panel fill — one step up from the ground\n- **raise (#111D36):** Raised panel for a hovered or selected row\n- **ink (#E9F0FF):** Primary text, moon on water\n- **haze (#8FA3C4):** Secondary text, axis labels, captions\n- **lumen (#3FE3C6):** The signal. Bioluminescence — live data only\n- **lumen-ink (#04211C):** Text that sits on the signal\n- **ember (#FF7E9D):** Threshold crossed. A state, never decoration\n- **mist (#EDF1F7):** Daylight ground\n- **quartz (#FFFFFF):** Daylight panel\n- **slate (#0A1224):** Daylight text\n- **slate-mute (#4E5D7A):** Daylight secondary text\n- **tide (#0A7367):** Daylight signal\n- **ember-day (#B92F55):** Daylight alarm\n\n## Typography\n\n- **font-display:** Sora\n- **font-reading:** Geist\n- **font-mono:** JetBrains Mono\n- **scale-display:** clamp(2.9rem\n- **scale-h2:** clamp(1.75rem\n- **scale-h3:** 1.125rem\n- **scale-body:** 1.0625rem\n- **scale-small:** 0.9375rem\n- **scale-caption:** 0.8125rem\n- **scale-label:** 0.6875rem\n- **scale-reading:** 1.5rem\n- **tracking-display:** -0.035em\n- **tracking-label:** 0.14em\n- **leading-body:** 1.62\n- **leading-heading:** 1.08\n\n## Honest Contrast Ledger\n\n12 pairs computed from hex (1 published FAIL pair(s) < 4.5:1):\n\n| Pair | Ratio | Verdict | Permitted Job |\n|---|---:|---|---|\n| Ink on abyss (`#E9F0FF` on `#060B18`) | 17.19:1 | PASS | Text at any size |\n| Ink on panel (`#E9F0FF` on `#0B1326`) | 16.18:1 | PASS | Text at any size |\n| Haze on abyss (`#8FA3C4` on `#060B18`) | 7.68:1 | PASS | Text at any size |\n| Lumen on abyss (`#3FE3C6` on `#060B18`) | 12.18:1 | PASS | Text at any size |\n| Abyss on lumen (`#060B18` on `#3FE3C6`) | 12.18:1 | PASS | Text at any size |\n| Ember on abyss (`#FF7E9D` on `#060B18`) | 8.16:1 | PASS | Text at any size |\n| Slate on mist (`#0A1224` on `#EDF1F7`) | 16.47:1 | PASS | Text at any size |\n| Slate on quartz (`#0A1224` on `#FFFFFF`) | 18.67:1 | PASS | Text at any size |\n| Slate mute on mist (`#4E5D7A` on `#EDF1F7`) | 5.84:1 | PASS | Text at any size |\n| Tide on mist (`#0A7367` on `#EDF1F7`) | 5.06:1 | PASS | Text at any size |\n| White on tide (`#FFFFFF` on `#0A7367`) | 5.74:1 | PASS | Text at any size |\n| Lumen on mist (night signal on daylight — prohibited) (`#3FE3C6` on `#EDF1F7`) | 1.42:1 | FAIL | Wash / fill / graphic only — never body type |\n\n## CVD Safety Gate\n\nDeuteranopia, Protanopia, and Tritanopia simulated in OKLab across 2 pair(s) (threshold: ΔE_OK ≥ 0.045). Minimum ΔE_OK = **0.361** — **PASS**.\n\n| Pair | Deuteranopia ΔE_OK | Protanopia ΔE_OK | Tritanopia ΔE_OK | Min ΔE_OK | Status |\n|---|---:|---:|---:|---:|---|\n| Accent vs Ink | 0.428 | 0.449 | 0.459 | 0.428 | PASS |\n| Accent vs Ground | 0.382 | 0.361 | 0.416 | 0.361 | PASS |\n\n",
+    "svgs": {
+      "glyph.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" role=\"img\" aria-label=\"Cove glyph\"><path fill=\"#E9F0FF\" d=\"M4 4H28V17H17V28H4Z\"/></svg>\n",
+      "icon.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\" role=\"img\" aria-label=\"Cove\"><rect width=\"512\" height=\"512\" rx=\"104\" fill=\"#060B18\"/><g transform=\"translate(96 96) scale(5)\"><path fill=\"#E9F0FF\" d=\"M8 8H56V30H30V56H8Z\"/><path fill=\"#3FE3C6\" d=\"M36 36H50V50H36Z\"/></g></svg>\n",
+      "lockup-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 165.4075286415712 64\" role=\"img\" aria-label=\"cove\"><path fill=\"#060B18\" d=\"M8 8H56V30H30V56H8Z\"/><path fill=\"#3FE3C6\" d=\"M36 36H50V50H36Z\"/><g transform=\"translate(80.00 21.00) scale(0.03601)\" fill=\"#060B18\"><path transform=\"translate(15 577) scale(1 -1)\" d=\"M320 -19Q249 -19 197.5 5.0Q146 29 111.5 69.0Q77 109 60.0 159.0Q43 209 43 261V280Q43 335 60.5 385.5Q78 436 113.0 475.5Q148 515 199.5 538.5Q251 562 319 562Q390 562 446.0 534.5Q502 507 535.5 458.0Q569 409 573 344H438Q433 386 402.5 414.0Q372 442 319 442Q273 442 242.5 420.0Q212 398 197.0 359.5Q182 321 182 271Q182 223 196.5 184.0Q211 145 241.5 123.0Q272 101 320 101Q356 101 382.0 114.0Q408 127 423.5 150.0Q439 173 443 202H578Q574 136 539.5 86.5Q505 37 448.5 9.0Q392 -19 320 -19Z\"/><path transform=\"translate(595 577) scale(1 -1)\" d=\"M340 -19Q268 -19 213.0 4.0Q158 27 120.0 66.5Q82 106 62.5 156.0Q43 206 43 260V281Q43 337 63.5 387.5Q84 438 122.5 477.5Q161 517 216.0 539.5Q271 562 340 562Q409 562 464.0 539.5Q519 517 557.5 477.5Q596 438 616.0 387.5Q636 337 636 281V260Q636 206 616.5 156.0Q597 106 559.0 66.5Q521 27 466.0 4.0Q411 -19 340 -19ZM340 100Q391 100 426.0 122.5Q461 145 479.0 183.5Q497 222 497 271Q497 321 478.5 359.5Q460 398 424.5 420.5Q389 443 340 443Q291 443 255.5 420.5Q220 398 201.0 359.5Q182 321 182 271Q182 222 200.5 183.5Q219 145 254.0 122.5Q289 100 340 100Z\"/><path transform=\"translate(1232 577) scale(1 -1)\" d=\"M188 0 18 543H161L324 0ZM229 0V114H376V0ZM284 0 424 543H558L411 0Z\"/><path transform=\"translate(1774 577) scale(1 -1)\" d=\"M322 -19Q252 -19 199.5 5.0Q147 29 112.5 69.5Q78 110 60.5 160.0Q43 210 43 262V281Q43 335 60.5 385.5Q78 436 112.5 475.5Q147 515 198.0 538.5Q249 562 316 562Q404 562 463.5 523.5Q523 485 553.0 422.5Q583 360 583 288V238H102V323H496L453 281Q453 333 438.0 370.0Q423 407 392.5 427.0Q362 447 316 447Q270 447 238.0 426.0Q206 405 189.5 365.5Q173 326 173 271Q173 220 189.0 180.5Q205 141 238.0 118.5Q271 96 322 96Q373 96 405.0 116.5Q437 137 446 167H574Q562 111 528.0 69.0Q494 27 441.5 4.0Q389 -19 322 -19Z\"/></g></svg>\n",
+      "lockup-stacked-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 91.84907251264755\" role=\"img\" aria-label=\"cove\"><path fill=\"#060B18\" d=\"M8 8H56V30H30V56H8Z\"/><path fill=\"#3FE3C6\" d=\"M36 36H50V50H36Z\"/><g transform=\"translate(9.00 80.00) scale(0.01939)\" fill=\"#060B18\"><path transform=\"translate(15 577) scale(1 -1)\" d=\"M320 -19Q249 -19 197.5 5.0Q146 29 111.5 69.0Q77 109 60.0 159.0Q43 209 43 261V280Q43 335 60.5 385.5Q78 436 113.0 475.5Q148 515 199.5 538.5Q251 562 319 562Q390 562 446.0 534.5Q502 507 535.5 458.0Q569 409 573 344H438Q433 386 402.5 414.0Q372 442 319 442Q273 442 242.5 420.0Q212 398 197.0 359.5Q182 321 182 271Q182 223 196.5 184.0Q211 145 241.5 123.0Q272 101 320 101Q356 101 382.0 114.0Q408 127 423.5 150.0Q439 173 443 202H578Q574 136 539.5 86.5Q505 37 448.5 9.0Q392 -19 320 -19Z\"/><path transform=\"translate(595 577) scale(1 -1)\" d=\"M340 -19Q268 -19 213.0 4.0Q158 27 120.0 66.5Q82 106 62.5 156.0Q43 206 43 260V281Q43 337 63.5 387.5Q84 438 122.5 477.5Q161 517 216.0 539.5Q271 562 340 562Q409 562 464.0 539.5Q519 517 557.5 477.5Q596 438 616.0 387.5Q636 337 636 281V260Q636 206 616.5 156.0Q597 106 559.0 66.5Q521 27 466.0 4.0Q411 -19 340 -19ZM340 100Q391 100 426.0 122.5Q461 145 479.0 183.5Q497 222 497 271Q497 321 478.5 359.5Q460 398 424.5 420.5Q389 443 340 443Q291 443 255.5 420.5Q220 398 201.0 359.5Q182 321 182 271Q182 222 200.5 183.5Q219 145 254.0 122.5Q289 100 340 100Z\"/><path transform=\"translate(1232 577) scale(1 -1)\" d=\"M188 0 18 543H161L324 0ZM229 0V114H376V0ZM284 0 424 543H558L411 0Z\"/><path transform=\"translate(1774 577) scale(1 -1)\" d=\"M322 -19Q252 -19 199.5 5.0Q147 29 112.5 69.5Q78 110 60.5 160.0Q43 210 43 262V281Q43 335 60.5 385.5Q78 436 112.5 475.5Q147 515 198.0 538.5Q249 562 316 562Q404 562 463.5 523.5Q523 485 553.0 422.5Q583 360 583 288V238H102V323H496L453 281Q453 333 438.0 370.0Q423 407 392.5 427.0Q362 447 316 447Q270 447 238.0 426.0Q206 405 189.5 365.5Q173 326 173 271Q173 220 189.0 180.5Q205 141 238.0 118.5Q271 96 322 96Q373 96 405.0 116.5Q437 137 446 167H574Q562 111 528.0 69.0Q494 27 441.5 4.0Q389 -19 322 -19Z\"/></g></svg>\n",
+      "lockup-stacked.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 91.84907251264755\" role=\"img\" aria-label=\"cove\"><path fill=\"#E9F0FF\" d=\"M8 8H56V30H30V56H8Z\"/><path fill=\"#3FE3C6\" d=\"M36 36H50V50H36Z\"/><g transform=\"translate(9.00 80.00) scale(0.01939)\" fill=\"#E9F0FF\"><path transform=\"translate(15 577) scale(1 -1)\" d=\"M320 -19Q249 -19 197.5 5.0Q146 29 111.5 69.0Q77 109 60.0 159.0Q43 209 43 261V280Q43 335 60.5 385.5Q78 436 113.0 475.5Q148 515 199.5 538.5Q251 562 319 562Q390 562 446.0 534.5Q502 507 535.5 458.0Q569 409 573 344H438Q433 386 402.5 414.0Q372 442 319 442Q273 442 242.5 420.0Q212 398 197.0 359.5Q182 321 182 271Q182 223 196.5 184.0Q211 145 241.5 123.0Q272 101 320 101Q356 101 382.0 114.0Q408 127 423.5 150.0Q439 173 443 202H578Q574 136 539.5 86.5Q505 37 448.5 9.0Q392 -19 320 -19Z\"/><path transform=\"translate(595 577) scale(1 -1)\" d=\"M340 -19Q268 -19 213.0 4.0Q158 27 120.0 66.5Q82 106 62.5 156.0Q43 206 43 260V281Q43 337 63.5 387.5Q84 438 122.5 477.5Q161 517 216.0 539.5Q271 562 340 562Q409 562 464.0 539.5Q519 517 557.5 477.5Q596 438 616.0 387.5Q636 337 636 281V260Q636 206 616.5 156.0Q597 106 559.0 66.5Q521 27 466.0 4.0Q411 -19 340 -19ZM340 100Q391 100 426.0 122.5Q461 145 479.0 183.5Q497 222 497 271Q497 321 478.5 359.5Q460 398 424.5 420.5Q389 443 340 443Q291 443 255.5 420.5Q220 398 201.0 359.5Q182 321 182 271Q182 222 200.5 183.5Q219 145 254.0 122.5Q289 100 340 100Z\"/><path transform=\"translate(1232 577) scale(1 -1)\" d=\"M188 0 18 543H161L324 0ZM229 0V114H376V0ZM284 0 424 543H558L411 0Z\"/><path transform=\"translate(1774 577) scale(1 -1)\" d=\"M322 -19Q252 -19 199.5 5.0Q147 29 112.5 69.5Q78 110 60.5 160.0Q43 210 43 262V281Q43 335 60.5 385.5Q78 436 112.5 475.5Q147 515 198.0 538.5Q249 562 316 562Q404 562 463.5 523.5Q523 485 553.0 422.5Q583 360 583 288V238H102V323H496L453 281Q453 333 438.0 370.0Q423 407 392.5 427.0Q362 447 316 447Q270 447 238.0 426.0Q206 405 189.5 365.5Q173 326 173 271Q173 220 189.0 180.5Q205 141 238.0 118.5Q271 96 322 96Q373 96 405.0 116.5Q437 137 446 167H574Q562 111 528.0 69.0Q494 27 441.5 4.0Q389 -19 322 -19Z\"/></g></svg>\n",
+      "lockup.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 165.4075286415712 64\" role=\"img\" aria-label=\"cove\"><path fill=\"#E9F0FF\" d=\"M8 8H56V30H30V56H8Z\"/><path fill=\"#3FE3C6\" d=\"M36 36H50V50H36Z\"/><g transform=\"translate(80.00 21.00) scale(0.03601)\" fill=\"#E9F0FF\"><path transform=\"translate(15 577) scale(1 -1)\" d=\"M320 -19Q249 -19 197.5 5.0Q146 29 111.5 69.0Q77 109 60.0 159.0Q43 209 43 261V280Q43 335 60.5 385.5Q78 436 113.0 475.5Q148 515 199.5 538.5Q251 562 319 562Q390 562 446.0 534.5Q502 507 535.5 458.0Q569 409 573 344H438Q433 386 402.5 414.0Q372 442 319 442Q273 442 242.5 420.0Q212 398 197.0 359.5Q182 321 182 271Q182 223 196.5 184.0Q211 145 241.5 123.0Q272 101 320 101Q356 101 382.0 114.0Q408 127 423.5 150.0Q439 173 443 202H578Q574 136 539.5 86.5Q505 37 448.5 9.0Q392 -19 320 -19Z\"/><path transform=\"translate(595 577) scale(1 -1)\" d=\"M340 -19Q268 -19 213.0 4.0Q158 27 120.0 66.5Q82 106 62.5 156.0Q43 206 43 260V281Q43 337 63.5 387.5Q84 438 122.5 477.5Q161 517 216.0 539.5Q271 562 340 562Q409 562 464.0 539.5Q519 517 557.5 477.5Q596 438 616.0 387.5Q636 337 636 281V260Q636 206 616.5 156.0Q597 106 559.0 66.5Q521 27 466.0 4.0Q411 -19 340 -19ZM340 100Q391 100 426.0 122.5Q461 145 479.0 183.5Q497 222 497 271Q497 321 478.5 359.5Q460 398 424.5 420.5Q389 443 340 443Q291 443 255.5 420.5Q220 398 201.0 359.5Q182 321 182 271Q182 222 200.5 183.5Q219 145 254.0 122.5Q289 100 340 100Z\"/><path transform=\"translate(1232 577) scale(1 -1)\" d=\"M188 0 18 543H161L324 0ZM229 0V114H376V0ZM284 0 424 543H558L411 0Z\"/><path transform=\"translate(1774 577) scale(1 -1)\" d=\"M322 -19Q252 -19 199.5 5.0Q147 29 112.5 69.5Q78 110 60.5 160.0Q43 210 43 262V281Q43 335 60.5 385.5Q78 436 112.5 475.5Q147 515 198.0 538.5Q249 562 316 562Q404 562 463.5 523.5Q523 485 553.0 422.5Q583 360 583 288V238H102V323H496L453 281Q453 333 438.0 370.0Q423 407 392.5 427.0Q362 447 316 447Q270 447 238.0 426.0Q206 405 189.5 365.5Q173 326 173 271Q173 220 189.0 180.5Q205 141 238.0 118.5Q271 96 322 96Q373 96 405.0 116.5Q437 137 446 167H574Q562 111 528.0 69.0Q494 27 441.5 4.0Q389 -19 322 -19Z\"/></g></svg>\n",
+      "mark-compact-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Cove\"><path fill=\"#060B18\" d=\"M8 8H56V33H33V56H8Z\"/></svg>\n",
+      "mark-compact.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Cove\"><path fill=\"#E9F0FF\" d=\"M8 8H56V33H33V56H8Z\"/></svg>\n",
+      "mark-mono.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Cove\"><path fill=\"#E9F0FF\" d=\"M8 8H56V30H30V56H8Z\"/><path fill=\"#E9F0FF\" d=\"M36 36H50V50H36Z\"/></svg>\n",
+      "mark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Cove\"><path fill=\"#060B18\" d=\"M8 8H56V30H30V56H8Z\"/><path fill=\"#3FE3C6\" d=\"M36 36H50V50H36Z\"/></svg>\n",
+      "mark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" role=\"img\" aria-label=\"Cove\"><path fill=\"#E9F0FF\" d=\"M8 8H56V30H30V56H8Z\"/><path fill=\"#3FE3C6\" d=\"M36 36H50V50H36Z\"/></svg>\n",
+      "wordmark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 2372 611\" role=\"img\" aria-label=\"cove\"><g fill=\"#E9F0FF\"><path transform=\"translate(15 577) scale(1 -1)\" d=\"M320 -19Q249 -19 197.5 5.0Q146 29 111.5 69.0Q77 109 60.0 159.0Q43 209 43 261V280Q43 335 60.5 385.5Q78 436 113.0 475.5Q148 515 199.5 538.5Q251 562 319 562Q390 562 446.0 534.5Q502 507 535.5 458.0Q569 409 573 344H438Q433 386 402.5 414.0Q372 442 319 442Q273 442 242.5 420.0Q212 398 197.0 359.5Q182 321 182 271Q182 223 196.5 184.0Q211 145 241.5 123.0Q272 101 320 101Q356 101 382.0 114.0Q408 127 423.5 150.0Q439 173 443 202H578Q574 136 539.5 86.5Q505 37 448.5 9.0Q392 -19 320 -19Z\"/><path transform=\"translate(595 577) scale(1 -1)\" d=\"M340 -19Q268 -19 213.0 4.0Q158 27 120.0 66.5Q82 106 62.5 156.0Q43 206 43 260V281Q43 337 63.5 387.5Q84 438 122.5 477.5Q161 517 216.0 539.5Q271 562 340 562Q409 562 464.0 539.5Q519 517 557.5 477.5Q596 438 616.0 387.5Q636 337 636 281V260Q636 206 616.5 156.0Q597 106 559.0 66.5Q521 27 466.0 4.0Q411 -19 340 -19ZM340 100Q391 100 426.0 122.5Q461 145 479.0 183.5Q497 222 497 271Q497 321 478.5 359.5Q460 398 424.5 420.5Q389 443 340 443Q291 443 255.5 420.5Q220 398 201.0 359.5Q182 321 182 271Q182 222 200.5 183.5Q219 145 254.0 122.5Q289 100 340 100Z\"/><path transform=\"translate(1232 577) scale(1 -1)\" d=\"M188 0 18 543H161L324 0ZM229 0V114H376V0ZM284 0 424 543H558L411 0Z\"/><path transform=\"translate(1774 577) scale(1 -1)\" d=\"M322 -19Q252 -19 199.5 5.0Q147 29 112.5 69.5Q78 110 60.5 160.0Q43 210 43 262V281Q43 335 60.5 385.5Q78 436 112.5 475.5Q147 515 198.0 538.5Q249 562 316 562Q404 562 463.5 523.5Q523 485 553.0 422.5Q583 360 583 288V238H102V323H496L453 281Q453 333 438.0 370.0Q423 407 392.5 427.0Q362 447 316 447Q270 447 238.0 426.0Q206 405 189.5 365.5Q173 326 173 271Q173 220 189.0 180.5Q205 141 238.0 118.5Q271 96 322 96Q373 96 405.0 116.5Q437 137 446 167H574Q562 111 528.0 69.0Q494 27 441.5 4.0Q389 -19 322 -19Z\"/></g></svg>\n",
+      "wordmark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 2372 611\" role=\"img\" aria-label=\"cove\"><g fill=\"#E9F0FF\"><path transform=\"translate(15 577) scale(1 -1)\" d=\"M320 -19Q249 -19 197.5 5.0Q146 29 111.5 69.0Q77 109 60.0 159.0Q43 209 43 261V280Q43 335 60.5 385.5Q78 436 113.0 475.5Q148 515 199.5 538.5Q251 562 319 562Q390 562 446.0 534.5Q502 507 535.5 458.0Q569 409 573 344H438Q433 386 402.5 414.0Q372 442 319 442Q273 442 242.5 420.0Q212 398 197.0 359.5Q182 321 182 271Q182 223 196.5 184.0Q211 145 241.5 123.0Q272 101 320 101Q356 101 382.0 114.0Q408 127 423.5 150.0Q439 173 443 202H578Q574 136 539.5 86.5Q505 37 448.5 9.0Q392 -19 320 -19Z\"/><path transform=\"translate(595 577) scale(1 -1)\" d=\"M340 -19Q268 -19 213.0 4.0Q158 27 120.0 66.5Q82 106 62.5 156.0Q43 206 43 260V281Q43 337 63.5 387.5Q84 438 122.5 477.5Q161 517 216.0 539.5Q271 562 340 562Q409 562 464.0 539.5Q519 517 557.5 477.5Q596 438 616.0 387.5Q636 337 636 281V260Q636 206 616.5 156.0Q597 106 559.0 66.5Q521 27 466.0 4.0Q411 -19 340 -19ZM340 100Q391 100 426.0 122.5Q461 145 479.0 183.5Q497 222 497 271Q497 321 478.5 359.5Q460 398 424.5 420.5Q389 443 340 443Q291 443 255.5 420.5Q220 398 201.0 359.5Q182 321 182 271Q182 222 200.5 183.5Q219 145 254.0 122.5Q289 100 340 100Z\"/><path transform=\"translate(1232 577) scale(1 -1)\" d=\"M188 0 18 543H161L324 0ZM229 0V114H376V0ZM284 0 424 543H558L411 0Z\"/><path transform=\"translate(1774 577) scale(1 -1)\" d=\"M322 -19Q252 -19 199.5 5.0Q147 29 112.5 69.5Q78 110 60.5 160.0Q43 210 43 262V281Q43 335 60.5 385.5Q78 436 112.5 475.5Q147 515 198.0 538.5Q249 562 316 562Q404 562 463.5 523.5Q523 485 553.0 422.5Q583 360 583 288V238H102V323H496L453 281Q453 333 438.0 370.0Q423 407 392.5 427.0Q362 447 316 447Q270 447 238.0 426.0Q206 405 189.5 365.5Q173 326 173 271Q173 220 189.0 180.5Q205 141 238.0 118.5Q271 96 322 96Q373 96 405.0 116.5Q437 137 446 167H574Q562 111 528.0 69.0Q494 27 441.5 4.0Q389 -19 322 -19Z\"/></g></svg>\n"
+    },
+    "castSvgs": {
+      "arc.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Arc companion mark\">\n  <path d=\"M12 44a20 20 0 0 1 40 0h-8a12 12 0 0 0-24 0h-8z\" fill=\"#E9F0FF\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "caustic.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Caustic companion mark\">\n  <path d=\"M10 46H54V52H10Z M16 40C20 24 44 24 48 40H40C37 31 27 31 24 40Z\" fill=\"#E9F0FF\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "lens.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Lens companion mark\">\n  <path d=\"M14 14H36V36H14Z M28 28H50V50H28Z\" fill=\"#E9F0FF\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "notch.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Notch companion mark\">\n  <path d=\"M10 10H54V54H10V36H26V28H10Z\" fill=\"#E9F0FF\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "pane.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Pane companion mark\">\n  <path d=\"M8 10H56V16H8Z M8 48H56V54H8Z M8 10H14V54H8Z M50 10H56V54H50Z M29 16H35V48H29Z\" fill=\"#E9F0FF\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "slab.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Slab companion mark\">\n  <path d=\"M10 40h44v8H10z\" fill=\"#E9F0FF\" fill-rule=\"evenodd\"/>\n</svg>\n"
+    },
+    "boardNote": "Board verified at 3000x2250 WebP <= 750KB; historical Playwright/photographic boards retain their custom visual composition."
+  }
+}

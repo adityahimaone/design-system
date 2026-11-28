@@ -175,6 +175,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     coverAlt:
       'The Causeway 6-panel brand board: the green bicycle by the water with the reverse lockup and the headline, the bar-and-arch mark at four sizes, ten primitives, three type voices, six cast marks, and the four laws.',
     tags: ['Bicycle', 'Kraft', 'Waybill', 'Commuter'],
+    landingHref: '/landing-page/causeway',
     tone: 'causeway',
   },
   {
@@ -209,6 +210,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     coverAlt:
       'The Daybook 6-panel brand board: a loft-office plate with the reverse lockup, the nine-cell mark and its Daybook wordmark, ten OKLCH primitives, three type voices, six companion cast marks, and the four laws.',
     tags: ['Consulting', 'Paper', 'Ledger', 'Matrix'],
+    landingHref: '/landing-page/daybook',
     tone: 'daybook',
   },
   {
@@ -395,6 +397,7 @@ export const DESIGN_CASES: readonly DesignCase[] = [
     coverAlt:
       'The Ledger brand board: the grid mark with one lifted tile, the indigo harbor ramp, the glass recipe, the type scale and a dashboard specimen.',
     tags: LEDGER.tags,
+    landingHref: '/landing-page/ledger',
     tone: 'ledger',
   },
   {

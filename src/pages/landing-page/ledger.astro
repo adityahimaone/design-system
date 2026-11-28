@@ -1,0 +1,212 @@
+---
+import Layout from '@/layouts/Layout.astro'
+import '@/features/ledger/ledger-tokens.css'
+import '@/features/ledger/ledger-landing.css'
+
+const B = '/brand/ledger'
+const title = 'Ledger — Harbour Reconciliation & Variance Console'
+const description =
+  'A reconciliation and treasury instrument where every variance tile and journal entry reads on a ruled harbour sheet.'
+
+const ENTRIES = [
+  { id: 'JRN-4081', desk: 'Harbour Ops', currency: 'USD', variance: 420.5, status: 'Flagged', scope: 'variance' },
+  { id: 'JRN-4082', desk: 'Berth Fees', currency: 'EUR', variance: 18.0, status: 'Matched', scope: 'matched' },
+  { id: 'JRN-4083', desk: 'Customs Bond', currency: 'USD', variance: 1890.0, status: 'Flagged', scope: 'variance' },
+  { id: 'JRN-4084', desk: 'Pilotage', currency: 'GBP', variance: 0.0, status: 'Matched', scope: 'matched' },
+  { id: 'JRN-4085', desk: 'Fuel Bunker', currency: 'USD', variance: 612.75, status: 'Flagged', scope: 'variance' },
+] as const
+---
+
+<Layout title={title} description={description} canonical="/landing-page/ledger" image={`${B}/ledger-brandkit.webp`}>
+  <div class="lgp-root" data-ledger id="lgScope">
+    <a class="lgp-skip" href="#main">Skip to content</a>
+
+    <header class="lgp-head">
+      <div class="lgp-wrap lgp-head__in">
+        <a class="lgp-brand" href="/landing-page/ledger">
+          <img src={`${B}/mark.svg`} width="24" height="24" alt="" />
+          <span>Ledger</span>
+        </a>
+        <nav class="lgp-nav" aria-label="Primary">
+          <a href="#workbench">Workbench</a>
+          <a href="#architecture">Architecture</a>
+          <a href="#spec">Specification</a>
+          <a href="/design-system/ledger">Brand kit</a>
+        </nav>
+        <button class="lgp-scope-btn" id="lgThemeToggle" type="button" aria-pressed="false">Night scope</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="lgp-wrap lgp-hero">
+        <div>
+          <h1>Reconciliation on one ruled sheet.</h1>
+          <p class="lgp-lede">
+            Ledger separates verified settlement lines from variance exceptions on an exposed harbour grid, so treasury
+            teams inspect every discrepancy before closing the book.
+          </p>
+          <div class="lgp-actions">
+            <a class="lgp-btn-primary" href="#workbench">Inspect journal queue</a>
+            <a class="lgp-link-plain" href="/design-system/ledger">View token spec &rarr;</a>
+          </div>
+        </div>
+
+        <div class="lgp-stage-wrap" data-faux-ui>
+          <div class="lgp-window">
+            <div class="lgp-window__bar">
+              <div class="lgp-dots"><span /><span /><span /></div>
+              <span class="lgp-window__title">harbour.ledger / close-run-19</span>
+              <span class="lgp-window__badge">3 EXCEPTIONS</span>
+            </div>
+            <div class="lgp-window__body">
+              <dl class="lgp-kpi-row">
+                <div class="lgp-kpi"><dt>Settled lines</dt><dd>1,482</dd></div>
+                <div class="lgp-kpi"><dt>Open variance</dt><dd>$2,923.25</dd></div>
+                <div class="lgp-kpi"><dt>Audit SLA</dt><dd>14 ms</dd></div>
+              </dl>
+              <div class="lgp-table-wrap">
+                <table class="lgp-table">
+                  <thead>
+                    <tr><th>Entry</th><th>Desk</th><th class="lgp-num">Delta</th><th>State</th></tr>
+                  </thead>
+                  <tbody>
+                    {ENTRIES.slice(0, 3).map((e) => (
+                      <tr>
+                        <td><code>{e.id}</code></td>
+                        <td>{e.desk}</td>
+                        <td class="lgp-num">${e.variance.toFixed(2)}</td>
+                        <td class={`lgp-status ${e.status === 'Flagged' ? 'lgp-status--flag' : 'lgp-status--ok'}`}>{e.status}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="workbench" class="lgp-wrap lgp-sec">
+        <h2>Live exception filter</h2>
+        <p class="lgp-sec__sub">
+          Filter settlement rows by status and minimum variance threshold. Every row carries tabular figures and explicit
+          text states.
+        </p>
+        <div class="lgp-live" data-live-thing>
+          <div class="lgp-live__controls">
+            <div class="lgp-tabs" role="group" aria-label="Filter journal entries">
+              <button class="lgp-tab" type="button" data-filter="all" aria-pressed="true">All entries (5)</button>
+              <button class="lgp-tab" type="button" data-filter="variance" aria-pressed="false">Flagged only (3)</button>
+              <button class="lgp-tab" type="button" data-filter="matched" aria-pressed="false">Matched only (2)</button>
+            </div>
+            <label class="lgp-range-label" for="lgMinVar">
+              Min delta: <span id="lgMinVal" data-mono-legal>$0</span>
+              <input id="lgMinVar" type="range" min="0" max="1000" step="100" value="0" />
+            </label>
+          </div>
+          <div class="lgp-table-wrap">
+            <table class="lgp-table" id="lgLiveTable">
+              <thead>
+                <tr><th>Journal ID</th><th>Desk</th><th>Currency</th><th class="lgp-num">Variance</th><th>Status</th></tr>
+              </thead>
+              <tbody>
+                {ENTRIES.map((e) => (
+                  <tr data-scope={e.scope} data-val={String(e.variance)}>
+                    <td><code>{e.id}</code></td>
+                    <td>{e.desk}</td>
+                    <td>{e.currency}</td>
+                    <td class="lgp-num">${e.variance.toFixed(2)}</td>
+                    <td class={`lgp-status ${e.status === 'Flagged' ? 'lgp-status--flag' : 'lgp-status--ok'}`}>{e.status}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="architecture" class="lgp-wrap lgp-sec">
+        <h2>Three operational guarantees</h2>
+        <p class="lgp-sec__sub">Built on Harbor neutral steps, single-action Indigo focus, and Crimson-only exception signalling.</p>
+        <div class="lgp-bento">
+          <article class="lgp-tile">
+            <h3>Deterministic close</h3>
+            <p>Every ledger batch hashes its source feed and variance rule so re-runs produce identical balances.</p>
+          </article>
+          <article class="lgp-tile">
+            <h3>Dual-scope legibility</h3>
+            <p>Night operations shift the entire sheet onto deep harbour slate while preserving 4.5:1 reading contrast.</p>
+          </article>
+          <article class="lgp-tile">
+            <h3>Non-color status parity</h3>
+            <p>Flagged discrepancies pair Crimson type with explicit status labels and tabular deltas.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="spec" class="lgp-wrap lgp-sec">
+        <h2>Verified system specification</h2>
+        <p class="lgp-sec__sub">Measured tokens ingested directly from the approved Ledger kit.</p>
+        <div class="lgp-table-wrap">
+          <table class="lgp-table">
+            <thead>
+              <tr><th>Property</th><th>Value</th><th>Scope</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Surface Contract</td><td>Tactile glass + crisp harbor grid</td><td>Day &amp; Dark</td></tr>
+              <tr><td>Primary Accent</td><td>Harbor Indigo (--lg-indigo-600)</td><td>Action only</td></tr>
+              <tr><td>Typography</td><td>Geist Sans + Geist Mono (tabular-nums)</td><td>All viewports</td></tr>
+              <tr><td>Case Provenance</td><td>Case 09 · Shipped 2026</td><td>Zero-drift</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="lgp-wrap lgp-foot">
+      <p class="lgp-foot__word">Ledger</p>
+      <div class="lgp-foot__meta">
+        <span>Case 09 · Harbour Reconciliation System · Zero-drift tokens</span>
+        <a href="/design-system/ledger">Inspect full design system &rarr;</a>
+      </div>
+    </footer>
+  </div>
+
+  <script is:inline>
+    (() => {
+      const root = document.getElementById('lgScope');
+      const toggle = document.getElementById('lgThemeToggle');
+      toggle?.addEventListener('click', () => {
+        const isDark = root?.classList.toggle('dark');
+        document.documentElement.classList.toggle('dark', Boolean(isDark));
+        toggle.setAttribute('aria-pressed', String(Boolean(isDark)));
+        toggle.textContent = isDark ? 'Day scope' : 'Night scope';
+      });
+
+      let activeFilter = 'all';
+      const slider = document.getElementById('lgMinVar');
+      const valOut = document.getElementById('lgMinVal');
+      const rows = [...document.querySelectorAll('#lgLiveTable tbody tr')];
+      const tabs = [...document.querySelectorAll('.lgp-tab')];
+
+      const apply = () => {
+        const minV = Number(slider?.value || 0);
+        if (valOut) valOut.textContent = `$${minV}`;
+        for (const r of rows) {
+          const matchFilter = activeFilter === 'all' || r.getAttribute('data-scope') === activeFilter;
+          const matchVal = Number(r.getAttribute('data-val') || 0) >= minV;
+          r.style.display = matchFilter && matchVal ? '' : 'none';
+        }
+      };
+
+      tabs.forEach((btn) =>
+        btn.addEventListener('click', () => {
+          activeFilter = btn.getAttribute('data-filter') || 'all';
+          tabs.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+          apply();
+        }),
+      );
+      slider?.addEventListener('input', apply);
+    })();
+  </script>
+</Layout>

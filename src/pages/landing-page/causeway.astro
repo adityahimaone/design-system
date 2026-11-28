@@ -1,0 +1,161 @@
+---
+import Layout from '@/layouts/Layout.astro'
+import '@/features/causeway/causeway-tokens.css'
+import '@/features/causeway/causeway-landing.css'
+
+const B = '/brand/causeway'
+const title = 'Causeway — Single-Carton Commuter Bicycle'
+const description =
+  'A commuter bicycle shipped in one kraft carton with 1px galvanised rules, belt drive, and measured geometry.'
+---
+
+<Layout title={title} description={description} canonical="/landing-page/causeway" image={`${B}/causeway-brandkit.webp`}>
+  <div class="cwp-root cw-scope" data-cw-theme="day" id="cwScope">
+    <a class="cwp-skip" href="#main">Skip to content</a>
+
+    <header class="cwp-head">
+      <div class="cwp-wrap cwp-head__in">
+        <a class="cwp-brand" href="/landing-page/causeway">
+          <img src={`${B}/mark.svg`} width="24" height="24" alt="" />
+          <span>Causeway</span>
+        </a>
+        <nav class="cwp-nav" aria-label="Primary">
+          <a href="#plates">Hardware</a>
+          <a href="#sizing">Sizing</a>
+          <a href="#waybill">Waybill</a>
+          <a href="/design-system/causeway">Brand kit</a>
+        </nav>
+        <button class="cwp-scope-btn" id="cwThemeToggle" type="button" aria-pressed="false">Depot night</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="cwp-wrap cwp-hero">
+        <div>
+          <h1>One carton to the quay.</h1>
+          <p class="cwp-lede">
+            Causeway builds a belt-drive commuter bicycle that ships 94% assembled in one unbleached kraft carton—two
+            bolts, zero grease, and 11.4 kg ready to ride.
+          </p>
+          <div class="cwp-actions">
+            <a class="cwp-btn-primary" href="#sizing">Calculate frame size</a>
+            <a class="cwp-link-plain" href="/design-system/causeway">Inspect brand system &rarr;</a>
+          </div>
+        </div>
+        <div class="cwp-hero-frame">
+          <img src={`${B}/hero-bike-by-water.jpg`} width="1200" height="900" alt="Causeway commuter bicycle parked beside the canal seawall" />
+        </div>
+      </section>
+
+      <section id="plates" class="cwp-wrap cwp-sec">
+        <h2>Hardware in three views</h2>
+        <p class="cwp-sec__sub">Every frame ships with galvanised racks, internal hub gearing, and flat-pack carton protection.</p>
+        <div class="cwp-plates">
+          <article class="cwp-plate">
+            <img src={`${B}/frame-from-above.jpg`} width="960" height="720" loading="lazy" alt="Top-down cockpit and stem alignment" />
+            <div class="cwp-plate__body">
+              <h3>Cockpit alignment</h3>
+              <p>Single 5 mm hex stem lock indexed at the factory before boxing.</p>
+            </div>
+          </article>
+          <article class="cwp-plate">
+            <img src={`${B}/city-street.jpg`} width="960" height="720" loading="lazy" alt="Causeway bicycle in daily street commute" />
+            <div class="cwp-plate__body">
+              <h3>Street clearance</h3>
+              <p>38 mm puncture-belted tyres with full-length anodised mudguards.</p>
+            </div>
+          </article>
+          <article class="cwp-plate">
+            <img src="/brand/thumbs/causeway.webp" width="960" height="720" loading="lazy" alt="Causeway studio archive plate and case index" />
+            <div class="cwp-plate__body">
+              <h3>Carton spec</h3>
+              <p>1380 × 210 × 760 mm recycled board with zero foam inserts.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="sizing" class="cwp-wrap cwp-sec">
+        <h2>Frame &amp; carton sizer</h2>
+        <p class="cwp-sec__sub">Adjust rider inseam to resolve recommended seat-tube size, standover clearance, and packed carton weight.</p>
+        <div class="cwp-calc" data-live-thing>
+          <div class="cwp-calc__form">
+            <label for="cwInseam">
+              Rider inseam: <span id="cwInseamOut" data-mono-legal>80 cm</span>
+              <input id="cwInseam" type="range" min="68" max="94" step="1" value="80" />
+            </label>
+            <p class="cwp-sec__sub" style="margin:0;">Measured barefoot from floor to saddle bone. Covers 50 cm, 54 cm, and 58 cm frames.</p>
+          </div>
+          <dl class="cwp-calc__readout">
+            <div class="cwp-spec-cell"><dt>Frame size</dt><dd id="cwFrameOut">54 cm (M)</dd></div>
+            <div class="cwp-spec-cell"><dt>Standover</dt><dd id="cwStandOut">772 mm</dd></div>
+            <div class="cwp-spec-cell"><dt>Packed weight</dt><dd id="cwWeightOut">14.2 kg</dd></div>
+            <div class="cwp-spec-cell"><dt>Assembly time</dt><dd>8 min</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section id="waybill" class="cwp-wrap cwp-sec">
+        <h2>Closed-form waybill</h2>
+        <p class="cwp-sec__sub">Standard specification shipped inside every carton.</p>
+        <div class="cwp-table-wrap">
+          <table class="cwp-table">
+            <thead>
+              <tr><th>Dimension / Part</th><th>Measurement</th><th>Tolerance</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Frame material</td><td>Double-butted 4130 Chromoly</td><td>ISO 4210</td></tr>
+              <tr><td>Drivetrain</td><td>Carbon belt · 8-speed internal hub</td><td>Zero lube</td></tr>
+              <tr><td>Carton envelope</td><td>1380 × 210 × 760 mm</td><td>±3 mm</td></tr>
+              <tr><td>Braking</td><td>Hydraulic flat-mount 160 mm</td><td>Pre-bled</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="cwp-wrap cwp-foot">
+      <p class="cwp-foot__word">Causeway</p>
+      <div class="cwp-foot__meta">
+        <span>Photography: supplied Causeway archive plates (hero-bike-by-water.jpg, frame-from-above.jpg, city-street.jpg, causeway.webp).</span>
+        <a href="/design-system/causeway">Case 21 · Brand system &rarr;</a>
+      </div>
+    </footer>
+  </div>
+
+  <script is:inline>
+    (() => {
+      const root = document.getElementById('cwScope');
+      const btn = document.getElementById('cwThemeToggle');
+      btn?.addEventListener('click', () => {
+        const next = root?.getAttribute('data-cw-theme') === 'night' ? 'day' : 'night';
+        root?.setAttribute('data-cw-theme', next);
+        btn.setAttribute('aria-pressed', String(next === 'night'));
+        btn.textContent = next === 'night' ? 'Kraft day' : 'Depot night';
+      });
+
+      const range = document.getElementById('cwInseam');
+      const inOut = document.getElementById('cwInseamOut');
+      const fOut = document.getElementById('cwFrameOut');
+      const sOut = document.getElementById('cwStandOut');
+      const wOut = document.getElementById('cwWeightOut');
+      range?.addEventListener('input', () => {
+        const cm = Number(range.value);
+        if (inOut) inOut.textContent = `${cm} cm`;
+        if (cm < 76) {
+          if (fOut) fOut.textContent = '50 cm (S)';
+          if (sOut) sOut.textContent = '738 mm';
+          if (wOut) wOut.textContent = '13.9 kg';
+        } else if (cm <= 84) {
+          if (fOut) fOut.textContent = '54 cm (M)';
+          if (sOut) sOut.textContent = '772 mm';
+          if (wOut) wOut.textContent = '14.2 kg';
+        } else {
+          if (fOut) fOut.textContent = '58 cm (L)';
+          if (sOut) sOut.textContent = '806 mm';
+          if (wOut) wOut.textContent = '14.6 kg';
+        }
+      });
+    })();
+  </script>
+</Layout>

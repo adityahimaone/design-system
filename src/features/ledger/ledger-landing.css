@@ -1,0 +1,209 @@
+/* Ledger Landing Page — Zero-Drift against ledger-tokens.css */
+[data-ledger].lgp-root {
+  min-height: 100svh;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans, 'Geist Sans', system-ui, sans-serif);
+  -webkit-font-smoothing: antialiased;
+}
+.lgp-root * { box-sizing: border-box; }
+.lgp-root a { color: inherit; }
+.lgp-root :focus-visible { outline: 2px solid var(--ring); outline-offset: 3px; }
+.lgp-skip {
+  position: absolute; left: -9999px; top: 0;
+  padding: 10px 16px; background: var(--primary); color: var(--primary-foreground); font-weight: 600;
+}
+.lgp-skip:focus { left: 16px; top: 16px; z-index: 200; }
+
+.lgp-wrap {
+  width: 100%;
+  max-width: 1180px;
+  margin-inline: auto;
+  padding-inline: clamp(20px, 4vw, 48px);
+}
+
+.lgp-head {
+  position: sticky; top: 0; z-index: 50;
+  background: color-mix(in oklab, var(--background) 92%, transparent);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+.lgp-head__in {
+  display: flex; align-items: center; gap: 24px; min-height: 68px;
+}
+.lgp-brand {
+  display: inline-flex; align-items: center; gap: 10px;
+  text-decoration: none; font-weight: 700; font-size: 17px; letter-spacing: -0.02em;
+}
+.lgp-nav { display: flex; gap: 22px; margin-left: auto; font-size: 14px; }
+.lgp-nav a { text-decoration: none; color: var(--muted-foreground); padding: 6px 2px; min-height: 36px; display: inline-flex; align-items: center; }
+.lgp-nav a:hover { color: var(--foreground); }
+.lgp-scope-btn {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--foreground);
+  border-radius: 6px;
+  padding: 8px 14px;
+  min-height: 36px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), background-color 160ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.lgp-scope-btn:active { transform: scale(0.97); }
+
+/* Hero */
+.lgp-hero {
+  padding-block: clamp(56px, 7vw, 96px);
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: clamp(28px, 4vw, 56px);
+  align-items: center;
+  overflow: clip;
+}
+.lgp-hero h1 {
+  font-size: clamp(2.35rem, 4.4vw, 3.75rem);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  margin: 0;
+  max-width: 15ch;
+}
+.lgp-lede {
+  margin: 20px 0 0;
+  font-size: clamp(1rem, 1.25vw, 1.125rem);
+  line-height: 1.6;
+  max-width: 48ch;
+  color: var(--muted-foreground);
+}
+.lgp-actions {
+  display: flex; align-items: center; gap: 22px; flex-wrap: wrap;
+  margin-top: 28px;
+}
+.lgp-root .lgp-btn-primary {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: 11px 22px;
+  background: var(--primary); color: var(--primary-foreground);
+  border-radius: 6px; font-size: 14px; font-weight: 600; text-decoration: none;
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.lgp-btn-primary:active { transform: scale(0.97); }
+.lgp-link-plain {
+  display: inline-flex; align-items: center; min-height: 44px;
+  font-size: 14px; font-weight: 600; text-decoration: none;
+  border-bottom: 1px solid var(--border); padding-bottom: 2px;
+}
+
+/* Living Faux-UI Window Stage */
+.lgp-stage-wrap { margin-right: -32px; }
+.lgp-window {
+  background: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 24px 48px -12px color-mix(in oklab, var(--deep) 16%, transparent);
+}
+.lgp-window__bar {
+  display: flex; align-items: center; gap: 12px; padding: 12px 16px;
+  background: var(--popover); border-bottom: 1px solid var(--border);
+}
+.lgp-dots { display: flex; gap: 6px; }
+.lgp-dots span { width: 8px; height: 8px; border-radius: 999px; background: var(--border); }
+.lgp-window__title { font-family: var(--font-mono, monospace); font-size: 11.5px; color: var(--muted-foreground); }
+.lgp-window__badge {
+  margin-left: auto; font-family: var(--font-mono, monospace); font-size: 11px;
+  color: var(--signal-ink); font-weight: 600;
+}
+.lgp-window__body { padding: 18px; display: grid; gap: 14px; }
+.lgp-kpi-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.lgp-kpi {
+  padding: 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--background);
+}
+.lgp-kpi dt { font-size: 11.5px; color: var(--muted-foreground); }
+.lgp-kpi dd { margin: 4px 0 0; font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+/* Sections */
+.lgp-sec { padding-block: clamp(56px, 6vw, 88px); border-top: 1px solid var(--border); }
+.lgp-sec h2 {
+  font-size: clamp(1.6rem, 2.8vw, 2.25rem);
+  font-weight: 600; letter-spacing: -0.025em; line-height: 1.12; margin: 0 0 12px;
+}
+.lgp-sec__sub { margin: 0 0 28px; color: var(--muted-foreground); max-width: 58ch; line-height: 1.6; }
+
+/* One Live Thing: Reconciliation Filter & Threshold Workbench */
+.lgp-live {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: clamp(18px, 3vw, 28px);
+}
+.lgp-live__controls {
+  display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between;
+  margin-bottom: 20px;
+}
+.lgp-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.lgp-tab {
+  border: 1px solid var(--border); background: var(--background); color: var(--foreground);
+  border-radius: 6px; padding: 8px 14px; min-height: 38px; font-size: 13px; font-weight: 600; cursor: pointer;
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), background-color 160ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.lgp-tab[aria-pressed="true"] {
+  background: var(--primary); color: var(--primary-foreground); border-color: var(--primary);
+}
+.lgp-tab:active { transform: scale(0.97); }
+.lgp-range-label { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; }
+
+.lgp-table-wrap { overflow-x: auto; }
+.lgp-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.lgp-table th {
+  text-align: left; font-family: var(--font-mono, monospace); font-size: 11px;
+  text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted-foreground);
+  padding: 10px 12px; border-bottom: 1px solid var(--border);
+}
+.lgp-table td {
+  padding: 12px; border-bottom: 1px solid var(--border); font-variant-numeric: tabular-nums;
+}
+.lgp-num { text-align: right; font-family: var(--font-mono, monospace); }
+.lgp-status { font-family: var(--font-mono, monospace); font-size: 11.5px; font-weight: 600; }
+.lgp-status--flag { color: var(--destructive); }
+.lgp-status--ok { color: var(--lg-teal-500); }
+
+/* Capability Bento (No nested bordered cards — flat surface plates) */
+.lgp-bento { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.lgp-tile {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 22px; transition: transform 180ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.lgp-tile h3 { margin: 0 0 8px; font-size: 17px; font-weight: 600; }
+.lgp-tile p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--muted-foreground); }
+
+/* Footer */
+.lgp-foot {
+  border-top: 1px solid var(--border);
+  padding-block: clamp(40px, 5vw, 64px);
+}
+.lgp-foot__word {
+  font-size: clamp(2.5rem, 8vw, 5.5rem); font-weight: 700; letter-spacing: -0.04em;
+  line-height: 0.95; margin: 0 0 18px;
+}
+.lgp-foot__meta {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px;
+  font-size: 13px; color: var(--muted-foreground);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .lgp-btn-primary:hover { transform: translateY(-1px); }
+  .lgp-tile:hover { transform: translateY(-2px); }
+}
+@media (max-width: 900px) {
+  .lgp-hero { grid-template-columns: 1fr; }
+  .lgp-stage-wrap { margin-right: 0; }
+  .lgp-bento { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .lgp-nav { display: none; }
+  .lgp-kpi-row { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lgp-btn-primary, .lgp-scope-btn, .lgp-tab, .lgp-tile { transition: background-color 140ms ease; }
+  .lgp-btn-primary:hover, .lgp-tile:hover, .lgp-btn-primary:active, .lgp-scope-btn:active, .lgp-tab:active { transform: none; }
+}

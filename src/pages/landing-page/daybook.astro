@@ -1,0 +1,173 @@
+---
+import Layout from '@/layouts/Layout.astro'
+import '@/features/daybook/daybook-tokens.css'
+import '@/features/daybook/daybook-landing.css'
+
+const B = '/brand/daybook'
+const title = 'Daybook — Engagement Consultancy & Open Record'
+const description =
+  'An advisory practice built around uncoated report stock, ruled engagement ledgers, and decisions logged in the open.'
+---
+
+<Layout title={title} description={description} canonical="/landing-page/daybook" image={`${B}/daybook-brandkit.webp`}>
+  <div class="dbp-root db-scope" data-db-theme="day" id="dbScope">
+    <a class="dbp-skip" href="#main">Skip to content</a>
+
+    <header class="dbp-head">
+      <div class="dbp-wrap dbp-head__in">
+        <a class="dbp-brand" href="/landing-page/daybook">
+          <img src={`${B}/mark.svg`} width="24" height="24" alt="" />
+          <span>Daybook</span>
+        </a>
+        <nav class="dbp-nav" aria-label="Primary">
+          <a href="#practice">Practice</a>
+          <a href="#estimator">Engagement</a>
+          <a href="#record">Record</a>
+          <a href="/design-system/daybook">Brand kit</a>
+        </nav>
+        <button class="dbp-scope-btn" id="dbThemeToggle" type="button" aria-pressed="false">Evening desk</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="dbp-wrap dbp-hero">
+        <div>
+          <h1>The work is the record.</h1>
+          <p class="dbp-lede">
+            Daybook embeds senior product and systems partners for fixed multi-week sprints—every room, assumption, and
+            deliverable stamped in a shared ledger before work starts.
+          </p>
+          <div class="dbp-actions">
+            <a class="dbp-btn-primary" href="#estimator">Estimate engagement</a>
+            <a class="dbp-link-plain" href="/design-system/daybook">Inspect token ledger &rarr;</a>
+          </div>
+        </div>
+        <div class="dbp-hero-photo">
+          <img src={`${B}/loft-office.jpg`} width="1200" height="900" alt="Daybook loft consultancy room with long timber worktable" />
+        </div>
+      </section>
+
+      <section id="practice" class="dbp-wrap dbp-sec">
+        <h2>Three rooms before sign-off</h2>
+        <p class="dbp-sec__sub">Every engagement follows the same sequence: bench audit, live screen review, and signed decision sheet.</p>
+        <div class="dbp-rooms">
+          <article class="dbp-room">
+            <img src={`${B}/desk-flatlay.jpg`} width="960" height="720" loading="lazy" alt="Desk laid out with notebooks and technical briefs" />
+            <div class="dbp-room__body">
+              <h3>01 · Bench audit</h3>
+              <p>Two days reading existing architecture, tokens, and failure logs before proposing scope.</p>
+            </div>
+          </article>
+          <article class="dbp-room">
+            <img src={`${B}/table-session.jpg`} width="960" height="720" loading="lazy" alt="Two partners reviewing a live interface on one screen" />
+            <div class="dbp-room__body">
+              <h3>02 · Working session</h3>
+              <p>Daily side-by-side reviews in the same codebase with zero slide-deck theatre.</p>
+            </div>
+          </article>
+          <article class="dbp-room">
+            <img src="/brand/thumbs/daybook.webp" width="960" height="720" loading="lazy" alt="Daybook studio record archive specimen" />
+            <div class="dbp-room__body">
+              <h3>03 · Handover ledger</h3>
+              <p>Measured contrast, clean token diffs, and runbooks stamped for the internal team.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="estimator" class="dbp-wrap dbp-sec">
+        <h2>Engagement receipt estimator</h2>
+        <p class="dbp-sec__sub">Select a track and sprint duration to inspect the fixed fee and deliverable schedule.</p>
+        <div class="dbp-receipt" data-live-thing>
+          <div>
+            <div class="dbp-tracks" role="group" aria-label="Engagement track">
+              <button class="dbp-track-btn" type="button" data-track="audit" aria-pressed="true">Systems Audit</button>
+              <button class="dbp-track-btn" type="button" data-track="sprint" aria-pressed="false">Build Sprint</button>
+              <button class="dbp-track-btn" type="button" data-track="retainer" aria-pressed="false">Partner Desk</button>
+            </div>
+            <label class="dbp-weeks" for="dbWeeks">
+              Duration: <span id="dbWeeksOut" data-mono-legal>4 weeks</span>
+              <input id="dbWeeks" type="range" min="2" max="12" step="2" value="4" />
+            </label>
+          </div>
+          <div>
+            <table class="dbp-ledger">
+              <thead>
+                <tr><th>Line item</th><th class="dbp-num">Allocation</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Selected track</td><td class="dbp-num" id="dbTrackOut">Systems Audit</td></tr>
+                <tr><td>Weekly rate</td><td class="dbp-num" id="dbRateOut">$6,500</td></tr>
+                <tr><td>Total engagement</td><td class="dbp-num" id="dbTotalOut">$26,000</td></tr>
+                <tr><td>Deliverable seal</td><td class="dbp-num">Signed ledger + repo PR</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="record" class="dbp-wrap dbp-sec">
+        <h2>Recent closed engagements</h2>
+        <p class="dbp-sec__sub">Published scope outcomes without inflated vanity metrics.</p>
+        <table class="dbp-ledger">
+          <thead>
+            <tr><th>Engagement</th><th>Deliverable</th><th class="dbp-num">Duration</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Harbour Settlement Core</td><td>Token architecture &amp; reconciliation UI</td><td class="dbp-num">6 weeks</td></tr>
+            <tr><td>North Ridge Archive</td><td>Editorial showcase &amp; WCAG dual scope</td><td class="dbp-num">4 weeks</td></tr>
+            <tr><td>Causeway Direct</td><td>Single-carton spec &amp; sizing workbench</td><td class="dbp-num">4 weeks</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer class="dbp-wrap dbp-foot">
+      <p class="dbp-foot__word">Daybook</p>
+      <div class="dbp-foot__meta">
+        <span>Photography: supplied Daybook archive plates (loft-office.jpg, desk-flatlay.jpg, table-session.jpg, daybook.webp).</span>
+        <a href="/design-system/daybook">Case 20 · Brand system &rarr;</a>
+      </div>
+    </footer>
+  </div>
+
+  <script is:inline>
+    (() => {
+      const root = document.getElementById('dbScope');
+      const btn = document.getElementById('dbThemeToggle');
+      btn?.addEventListener('click', () => {
+        const next = root?.getAttribute('data-db-theme') === 'night' ? 'day' : 'night';
+        root?.setAttribute('data-db-theme', next);
+        btn.setAttribute('aria-pressed', String(next === 'night'));
+        btn.textContent = next === 'night' ? 'Uncoated day' : 'Evening desk';
+      });
+
+      const rates = { audit: ['Systems Audit', 6500], sprint: ['Build Sprint', 8500], retainer: ['Partner Desk', 5500] };
+      let current = 'audit';
+      const slider = document.getElementById('dbWeeks');
+      const wOut = document.getElementById('dbWeeksOut');
+      const tOut = document.getElementById('dbTrackOut');
+      const rOut = document.getElementById('dbRateOut');
+      const totOut = document.getElementById('dbTotalOut');
+      const btns = [...document.querySelectorAll('.dbp-track-btn')];
+
+      const update = () => {
+        const w = Number(slider?.value || 4);
+        const [label, rate] = rates[current] || rates.audit;
+        if (wOut) wOut.textContent = `${w} weeks`;
+        if (tOut) tOut.textContent = label;
+        if (rOut) rOut.textContent = `$${rate.toLocaleString()}`;
+        if (totOut) totOut.textContent = `$${(rate * w).toLocaleString()}`;
+      };
+
+      btns.forEach((b) =>
+        b.addEventListener('click', () => {
+          current = b.getAttribute('data-track') || 'audit';
+          btns.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+          update();
+        }),
+      );
+      slider?.addEventListener('input', update);
+    })();
+  </script>
+</Layout>

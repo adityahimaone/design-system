@@ -1,0 +1,801 @@
+{
+  "name": "Bluewater Freight",
+  "slug": "bluewater",
+  "namespace": "--bw-",
+  "case": "12",
+  "polarity": "dark",
+  "collection": "press",
+  "fonts": {
+    "display": "Archivo",
+    "reading": "Inter",
+    "mono": "Geist Mono"
+  },
+  "primitives": [
+    {
+      "name": "abyss",
+      "value": "#040B14",
+      "role": "The night ground. Open water with no light on it."
+    },
+    {
+      "name": "deep",
+      "value": "#08141F",
+      "role": "Panel fill — one fathom up from the ground"
+    },
+    {
+      "name": "raise",
+      "value": "#0D1D2C",
+      "role": "Raised panel: hovered row, open disclosure"
+    },
+    {
+      "name": "ink",
+      "value": "#E9F1F8",
+      "role": "Primary text — cold daylight on steel"
+    },
+    {
+      "name": "haze",
+      "value": "#7C93A7",
+      "role": "Secondary text, legend, axis labels"
+    },
+    {
+      "name": "wake",
+      "value": "#8FB6D6",
+      "role": "The signal. Churned water — it marks movement, never decoration"
+    },
+    {
+      "name": "wake-ink",
+      "value": "#04121B",
+      "role": "Text that sits on the signal"
+    },
+    {
+      "name": "foam",
+      "value": "#F4F9FD",
+      "role": "The brightest value allowed; used once per screen at most"
+    },
+    {
+      "name": "mist",
+      "value": "#EDF3F8",
+      "role": "Daylight ground — fog offshore"
+    },
+    {
+      "name": "quartz",
+      "value": "#FFFFFF",
+      "role": "Daylight panel"
+    },
+    {
+      "name": "slate",
+      "value": "#07131F",
+      "role": "Daylight text"
+    },
+    {
+      "name": "slate-mute",
+      "value": "#46586A",
+      "role": "Daylight secondary text"
+    },
+    {
+      "name": "wake-deep",
+      "value": "#17608C",
+      "role": "Daylight signal — the wake has to darken to stay readable on fog"
+    }
+  ],
+  "synthesis": {
+    "essence": "The wake is the only bright thing.",
+    "oneSentence": "Bluewater Freight is a passage system for maritime operators: a near-black sea, one silver wake that marks only what is actually moving, and 1px chart rules that carry every number in mono.",
+    "surface": "deep-water-and-wake",
+    "material": "deep-water-and-wake",
+    "edge": "rule",
+    "track": "constructed"
+  },
+  "mark": {
+    "geometry": "hull-and-waterline",
+    "wordmark": "BLUEWATER FREIGHT"
+  },
+  "overrides": {
+    "reason": "Retrofitted v7.0 case (bluewater) — preserves exact shipped marks, CSS scopes, token schema, and editorial DESIGN.md without redesign.",
+    "deviations": [
+      "hand-tuned brand SVGs & wordmarks preserved from shipped case",
+      "6-mark companion cast SVGs preserved",
+      "shipped DESIGN.md narrative & contrast/CVD tables preserved",
+      "legacy token schema & multi-layer CSS preserved without redesign",
+      "canonical tokens.json lives in src/features/<slug>/ only (no public copy)"
+    ],
+    "skipGeneratedFields": true,
+    "skipBrandkitHtml": false,
+    "publicTokensCopy": false,
+    "tokensJson": {
+      "meta": {
+        "name": "Bluewater Freight",
+        "version": "1.0.0",
+        "year": 2026,
+        "author": "Aditya Himawan",
+        "case": "Case 12",
+        "namespace": "--bw-",
+        "essence": "The wake is the only bright thing.",
+        "promise": "Read the passage, not the picture.",
+        "family": "Hull and waterline",
+        "track": "constructed",
+        "gate": "v3.0 constructed",
+        "oneSentence": "Bluewater Freight is a passage system for maritime operators: a near-black sea, one silver wake that marks only what is actually moving, and 1px chart rules that carry every number in mono.",
+        "material": "deep-water-and-wake",
+        "fieldImage": "/brand/bluewater/hero.webp",
+        "sections": [
+          "crossing",
+          "charter",
+          "grain",
+          "keel",
+          "signal",
+          "manifest",
+          "wake",
+          "chart",
+          "survey"
+        ],
+        "detach": {
+          "floor": 70,
+          "weakest": 71,
+          "note": "Measured with .agents/skills/sunnyside-brand-system/scripts/detach-check.mjs against cove, strand, riso, hachure, vitrine, huginn, ledger, porphyry and jakarta."
+        },
+        "glass": null,
+        "slug": "bluewater",
+        "polarity": "dark",
+        "legacy": true
+      },
+      "theme": {
+        "family": "hull-and-waterline",
+        "material": "deep-water-and-wake",
+        "edge": "rule",
+        "offset": "2px",
+        "stroke": "1px",
+        "tile": "none",
+        "radius": "0px",
+        "ring": "offset-ring",
+        "density": "measured",
+        "label": "mono-tabular",
+        "field-recipe": "horizon-band",
+        "mark-form": "hull-and-waterline",
+        "mark-cut": "6-unit passage",
+        "mark-reading": "24-unit hull",
+        "mark-accent": "the passage is wake",
+        "plate-rule": "flat-plate-no-shadow"
+      },
+      "primitives": [
+        {
+          "name": "abyss",
+          "value": "#040B14",
+          "role": "The night ground. Open water with no light on it."
+        },
+        {
+          "name": "deep",
+          "value": "#08141F",
+          "role": "Panel fill — one fathom up from the ground"
+        },
+        {
+          "name": "raise",
+          "value": "#0D1D2C",
+          "role": "Raised panel: hovered row, open disclosure"
+        },
+        {
+          "name": "ink",
+          "value": "#E9F1F8",
+          "role": "Primary text — cold daylight on steel"
+        },
+        {
+          "name": "haze",
+          "value": "#7C93A7",
+          "role": "Secondary text, legend, axis labels"
+        },
+        {
+          "name": "wake",
+          "value": "#8FB6D6",
+          "role": "The signal. Churned water — it marks movement, never decoration"
+        },
+        {
+          "name": "wake-ink",
+          "value": "#04121B",
+          "role": "Text that sits on the signal"
+        },
+        {
+          "name": "foam",
+          "value": "#F4F9FD",
+          "role": "The brightest value allowed; used once per screen at most"
+        },
+        {
+          "name": "mist",
+          "value": "#EDF3F8",
+          "role": "Daylight ground — fog offshore"
+        },
+        {
+          "name": "quartz",
+          "value": "#FFFFFF",
+          "role": "Daylight panel"
+        },
+        {
+          "name": "slate",
+          "value": "#07131F",
+          "role": "Daylight text"
+        },
+        {
+          "name": "slate-mute",
+          "value": "#46586A",
+          "role": "Daylight secondary text"
+        },
+        {
+          "name": "wake-deep",
+          "value": "#17608C",
+          "role": "Daylight signal — the wake has to darken to stay readable on fog"
+        }
+      ],
+      "semantic": {
+        "dark": [
+          {
+            "name": "bg",
+            "value": "#040B14",
+            "role": "Ground canvas"
+          },
+          {
+            "name": "plate",
+            "value": "#08141F",
+            "role": "Reading panel"
+          },
+          {
+            "name": "raise",
+            "value": "#0D1D2C",
+            "role": "Hovered panel, active row"
+          },
+          {
+            "name": "fg",
+            "value": "#E9F1F8",
+            "role": "Primary text"
+          },
+          {
+            "name": "muted",
+            "value": "#7C93A7",
+            "role": "Secondary text"
+          },
+          {
+            "name": "signal",
+            "value": "#8FB6D6",
+            "role": "Movement, live state, the one accent"
+          },
+          {
+            "name": "signal-ink",
+            "value": "#04121B",
+            "role": "Text on the signal"
+          },
+          {
+            "name": "bright",
+            "value": "#F4F9FD",
+            "role": "A single foam highlight"
+          },
+          {
+            "name": "line",
+            "value": "rgb(233 241 248 / 0.13)",
+            "role": "Hairline between panels"
+          },
+          {
+            "name": "line-strong",
+            "value": "rgb(233 241 248 / 0.28)",
+            "role": "Rule under a heading"
+          },
+          {
+            "name": "field",
+            "value": "rgb(143 182 214 / 0.12)",
+            "role": "Signal wash behind a live value"
+          },
+          {
+            "name": "grid",
+            "value": "rgb(233 241 248 / 0.07)",
+            "role": "Chart gridline"
+          }
+        ],
+        "light": [
+          {
+            "name": "bg",
+            "value": "#EDF3F8",
+            "role": "Ground canvas"
+          },
+          {
+            "name": "plate",
+            "value": "#FFFFFF",
+            "role": "Reading panel"
+          },
+          {
+            "name": "raise",
+            "value": "#F6FAFD",
+            "role": "Hovered panel, active row"
+          },
+          {
+            "name": "fg",
+            "value": "#07131F",
+            "role": "Primary text"
+          },
+          {
+            "name": "muted",
+            "value": "#46586A",
+            "role": "Secondary text"
+          },
+          {
+            "name": "signal",
+            "value": "#17608C",
+            "role": "Movement, live state, the one accent"
+          },
+          {
+            "name": "signal-ink",
+            "value": "#FFFFFF",
+            "role": "Text on the signal"
+          },
+          {
+            "name": "bright",
+            "value": "#FFFFFF",
+            "role": "A single foam highlight"
+          },
+          {
+            "name": "line",
+            "value": "rgb(7 19 31 / 0.14)",
+            "role": "Hairline between panels"
+          },
+          {
+            "name": "line-strong",
+            "value": "rgb(7 19 31 / 0.3)",
+            "role": "Rule under a heading"
+          },
+          {
+            "name": "field",
+            "value": "rgb(23 96 140 / 0.1)",
+            "role": "Signal wash behind a live value"
+          },
+          {
+            "name": "grid",
+            "value": "rgb(7 19 31 / 0.08)",
+            "role": "Chart gridline"
+          }
+        ]
+      },
+      "components": {
+        "dark": [
+          {
+            "name": "btn-primary-bg",
+            "value": "var(--bw-signal)",
+            "role": "Primary button fill"
+          },
+          {
+            "name": "btn-primary-fg",
+            "value": "var(--bw-signal-ink)",
+            "role": "Primary button label"
+          },
+          {
+            "name": "btn-secondary-bg",
+            "value": "rgb(233 241 248 / 0.05)",
+            "role": "Secondary button fill"
+          },
+          {
+            "name": "btn-secondary-fg",
+            "value": "var(--bw-fg)",
+            "role": "Secondary button label"
+          },
+          {
+            "name": "field-bg",
+            "value": "rgb(4 11 20 / 0.7)",
+            "role": "Input fill"
+          },
+          {
+            "name": "field-edge",
+            "value": "var(--bw-line-strong)",
+            "role": "Input border"
+          },
+          {
+            "name": "field-focus",
+            "value": "var(--bw-signal)",
+            "role": "Focus ring"
+          },
+          {
+            "name": "panel-edge",
+            "value": "var(--bw-line)",
+            "role": "Panel hairline"
+          },
+          {
+            "name": "row-hover",
+            "value": "var(--bw-raise)",
+            "role": "Row hover fill"
+          },
+          {
+            "name": "rule",
+            "value": "var(--bw-line-strong)",
+            "role": "The 1px chart rule: table rows, chart baselines"
+          },
+          {
+            "name": "chart-line",
+            "value": "var(--bw-signal)",
+            "role": "Route line, sparkline stroke"
+          },
+          {
+            "name": "topbar-bg",
+            "value": "rgb(4 11 20 / 0.84)",
+            "role": "Topbar fill"
+          }
+        ],
+        "light": [
+          {
+            "name": "btn-primary-bg",
+            "value": "var(--bw-signal)",
+            "role": "Primary button fill"
+          },
+          {
+            "name": "btn-primary-fg",
+            "value": "var(--bw-signal-ink)",
+            "role": "Primary button label"
+          },
+          {
+            "name": "btn-secondary-bg",
+            "value": "rgb(7 19 31 / 0.04)",
+            "role": "Secondary button fill"
+          },
+          {
+            "name": "btn-secondary-fg",
+            "value": "var(--bw-fg)",
+            "role": "Secondary button label"
+          },
+          {
+            "name": "field-bg",
+            "value": "var(--bw-plate)",
+            "role": "Input fill"
+          },
+          {
+            "name": "field-edge",
+            "value": "var(--bw-line-strong)",
+            "role": "Input border"
+          },
+          {
+            "name": "field-focus",
+            "value": "var(--bw-signal)",
+            "role": "Focus ring"
+          },
+          {
+            "name": "panel-edge",
+            "value": "var(--bw-line)",
+            "role": "Panel hairline"
+          },
+          {
+            "name": "row-hover",
+            "value": "var(--bw-raise)",
+            "role": "Row hover fill"
+          },
+          {
+            "name": "rule",
+            "value": "var(--bw-line-strong)",
+            "role": "The 1px chart rule: table rows, chart baselines"
+          },
+          {
+            "name": "chart-line",
+            "value": "var(--bw-signal)",
+            "role": "Route line, sparkline stroke"
+          },
+          {
+            "name": "topbar-bg",
+            "value": "rgb(237 243 248 / 0.86)",
+            "role": "Topbar fill"
+          }
+        ]
+      },
+      "type": [
+        {
+          "name": "font-display",
+          "value": "var(--font-archivo), 'Archivo', -apple-system, sans-serif",
+          "role": "Names, headings, the promise"
+        },
+        {
+          "name": "font-reading",
+          "value": "var(--font-inter), 'Inter', -apple-system, sans-serif",
+          "role": "Body copy and interface text"
+        },
+        {
+          "name": "font-mono",
+          "value": "var(--font-geist-mono), 'Geist Mono', ui-monospace, monospace",
+          "role": "Waybills, ETAs, tonnage, axis labels"
+        },
+        {
+          "name": "scale-display",
+          "value": "clamp(2.8rem, 6.2vw, 4.6rem)",
+          "role": "Hero, once per page"
+        },
+        {
+          "name": "scale-h2",
+          "value": "clamp(1.7rem, 2.9vw, 2.3rem)",
+          "role": "Section headings"
+        },
+        {
+          "name": "scale-h3",
+          "value": "1.0625rem",
+          "role": "Card and block headings"
+        },
+        {
+          "name": "scale-body",
+          "value": "1.0625rem",
+          "role": "Reading copy, 17px"
+        },
+        {
+          "name": "scale-small",
+          "value": "0.9375rem",
+          "role": "Dense copy, table cells"
+        },
+        {
+          "name": "scale-caption",
+          "value": "0.8125rem",
+          "role": "Captions, labels on controls"
+        },
+        {
+          "name": "scale-label",
+          "value": "0.6875rem",
+          "role": "Mono caps: chart labels, waybill headers"
+        },
+        {
+          "name": "scale-reading",
+          "value": "1.375rem",
+          "role": "A live number in a manifest row"
+        },
+        {
+          "name": "tracking-display",
+          "value": "-0.03em",
+          "role": "Display only, never body"
+        },
+        {
+          "name": "tracking-label",
+          "value": "0.16em",
+          "role": "Mono caps"
+        },
+        {
+          "name": "leading-body",
+          "value": "1.6",
+          "role": "Reading copy"
+        },
+        {
+          "name": "leading-heading",
+          "value": "1.06",
+          "role": "Headings"
+        }
+      ],
+      "space": [
+        {
+          "name": "space-1",
+          "value": "0.25rem",
+          "role": "4"
+        },
+        {
+          "name": "space-2",
+          "value": "0.5rem",
+          "role": "8"
+        },
+        {
+          "name": "space-3",
+          "value": "0.75rem",
+          "role": "12"
+        },
+        {
+          "name": "space-4",
+          "value": "1rem",
+          "role": "16"
+        },
+        {
+          "name": "space-5",
+          "value": "1.5rem",
+          "role": "24"
+        },
+        {
+          "name": "space-6",
+          "value": "2rem",
+          "role": "32"
+        },
+        {
+          "name": "space-7",
+          "value": "3rem",
+          "role": "48"
+        },
+        {
+          "name": "space-8",
+          "value": "4rem",
+          "role": "64"
+        },
+        {
+          "name": "space-9",
+          "value": "6rem",
+          "role": "96"
+        }
+      ],
+      "radius": [
+        {
+          "name": "radius-none",
+          "value": "0px",
+          "role": "Every loud surface: plates, charts, the hero band"
+        },
+        {
+          "name": "radius-sm",
+          "value": "2px",
+          "role": "Inputs and the theme switch rail — the only soft corners"
+        },
+        {
+          "name": "radius-line",
+          "value": "1px",
+          "role": "A rule that must overlap a photo edge cleanly"
+        },
+        {
+          "name": "radius-pill",
+          "value": "9999px",
+          "role": "Dots on the chart legend"
+        }
+      ],
+      "motion": [
+        {
+          "name": "duration-fast",
+          "value": "110ms",
+          "role": "Press, colour, toggle"
+        },
+        {
+          "name": "duration-base",
+          "value": "190ms",
+          "role": "Hover, theme cross-fade"
+        },
+        {
+          "name": "duration-slow",
+          "value": "340ms",
+          "role": "A route drawing itself once"
+        },
+        {
+          "name": "ease-out",
+          "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+          "role": "One curve out"
+        },
+        {
+          "name": "ease-in-out",
+          "value": "cubic-bezier(0.65, 0, 0.35, 1)",
+          "role": "One curve in-out"
+        }
+      ],
+      "contrast": [
+        {
+          "label": "Ink on abyss",
+          "fg": "#E9F1F8",
+          "bg": "#040B14",
+          "use": "Body copy on the night ground",
+          "ratio": 17.31
+        },
+        {
+          "label": "Ink on deep",
+          "fg": "#E9F1F8",
+          "bg": "#08141F",
+          "use": "Body copy on a reading panel",
+          "ratio": 16.28
+        },
+        {
+          "label": "Ink on raise",
+          "fg": "#E9F1F8",
+          "bg": "#0D1D2C",
+          "use": "Body copy in a hovered row",
+          "ratio": 14.97
+        },
+        {
+          "label": "Haze on abyss",
+          "fg": "#7C93A7",
+          "bg": "#040B14",
+          "use": "Metadata, axis labels, captions",
+          "ratio": 6.2
+        },
+        {
+          "label": "Haze on deep",
+          "fg": "#7C93A7",
+          "bg": "#08141F",
+          "use": "Metadata on a panel",
+          "ratio": 5.83
+        },
+        {
+          "label": "Wake on abyss",
+          "fg": "#8FB6D6",
+          "bg": "#040B14",
+          "use": "The signal as text — links, live labels",
+          "ratio": 9.25
+        },
+        {
+          "label": "Wake ink on wake",
+          "fg": "#04121B",
+          "bg": "#8FB6D6",
+          "use": "Primary button label, 14px and up",
+          "ratio": 8.88
+        },
+        {
+          "label": "Foam on abyss",
+          "fg": "#F4F9FD",
+          "bg": "#040B14",
+          "use": "The single brightest heading on a screen",
+          "ratio": 18.64
+        },
+        {
+          "label": "Slate on mist",
+          "fg": "#07131F",
+          "bg": "#EDF3F8",
+          "use": "Body copy on the daylight ground",
+          "ratio": 16.74
+        },
+        {
+          "label": "Slate on quartz",
+          "fg": "#07131F",
+          "bg": "#FFFFFF",
+          "use": "Body copy on a daylight panel",
+          "ratio": 18.72
+        },
+        {
+          "label": "Slate mute on mist",
+          "fg": "#46586A",
+          "bg": "#EDF3F8",
+          "use": "Metadata on the daylight ground",
+          "ratio": 6.56
+        },
+        {
+          "label": "Wake deep on mist",
+          "fg": "#17608C",
+          "bg": "#EDF3F8",
+          "use": "The signal as text, daylight",
+          "ratio": 6.08
+        },
+        {
+          "label": "Wake deep on quartz",
+          "fg": "#17608C",
+          "bg": "#FFFFFF",
+          "use": "The signal as text on a daylight panel",
+          "ratio": 6.8
+        },
+        {
+          "label": "Muted on the footer plate",
+          "fg": "#A9BECD",
+          "bg": "#040B14",
+          "use": "Footer copy over the closing photograph — the one place secondary text is not Haze, because Haze goes to 6.20:1 and this needs the plate's own weight",
+          "ratio": 10.28
+        },
+        {
+          "label": "Wake on mist (night signal on daylight — prohibited)",
+          "fg": "#8FB6D6",
+          "bg": "#EDF3F8",
+          "use": "Fails 3:1. The night wake may never carry light-mode text; in daylight it becomes Wake deep (#17608C), and raw #8FB6D6 survives only as a graphic on a dark ground.",
+          "ratio": 1.91
+        }
+      ],
+      "mark": {
+        "grid": 64,
+        "waterline": "M4 13H29V20H4ZM35 13H60V20H35Z",
+        "keel": "M20 20C20 40 26 52 32 58C38 52 44 40 44 20ZM27 20C27 37 29 45 32 50C35 45 37 37 37 20Z",
+        "passage": "M29 13H35V24H29Z",
+        "compact": [
+          "M3 14H28V24H3ZM36 14H61V24H36Z",
+          "M28 14H36V24H28Z",
+          "M18 24C18 42 24 52 32 59C40 52 46 42 46 24Z"
+        ],
+        "gap": 14,
+        "bounding": "56 × 45",
+        "cut": "6 × 11",
+        "note": "A waterline rule split by a 6-unit passage, over a hollow keel that falls to a point. The rule is the horizon, the keel is the hull, and the passage is the only place the wake is allowed to show."
+      }
+    },
+    "tokensCss": "/* Bluewater Freight — three-layer tokens.\n   primitives → semantic → component. Namespaced --bw- so the case never touches\n   the host's tokens.\n\n   Deep (the night ground) is the page default. Fog is a *scope*, not a second\n   palette: `html[data-bluewater='light']` re-points the same semantic names at\n   the daylight primitives, so no component knows which ramp it is on.\n\n   Regenerate the page's swatches from features/bluewater/tokens.json; the two\n   files must never disagree. */\n\n.bw-scope {\n  /* ── DNA — the mark, the plate and the fields all read this object ────── */\n  --bw-dna-family: hull-and-waterline;\n  --bw-dna-material: deep-water-and-wake;\n  --bw-dna-edge: rule;\n  --bw-dna-offset: 2px;\n  --bw-dna-stroke: 1px;\n  --bw-dna-tile: none;\n  --bw-dna-radius: 0px;\n  --bw-dna-ring: offset-ring;\n  --bw-dna-density: measured;\n  --bw-dna-label: mono-tabular;\n\n  /* ── 1 · primitive — deep ─────────────────────────────────────────────── */\n  --bw-abyss: #040B14;\n  --bw-deep: #08141F;\n  --bw-raise: #0D1D2C;\n  --bw-ink: #E9F1F8;\n  --bw-haze: #7C93A7;\n  --bw-wake: #8FB6D6;\n  --bw-wake-ink: #04121B;\n  --bw-foam: #F4F9FD;\n\n  /* ── 1 · primitive — fog ──────────────────────────────────────────────── */\n  --bw-mist: #EDF3F8;\n  --bw-quartz: #FFFFFF;\n  --bw-slate: #07131F;\n  --bw-slate-mute: #46586A;\n  --bw-wake-deep: #17608C;\n\n  /* ── 2 · semantic — deep is the default ───────────────────────────────── */\n  --bw-surface-page: var(--bw-abyss);\n  --bw-surface-plate: var(--bw-deep);\n  --bw-surface-raise: var(--bw-raise);\n  --bw-text-primary: var(--bw-ink);\n  --bw-text-secondary: var(--bw-haze);\n  --bw-text-bright: var(--bw-foam);\n  --bw-accent: var(--bw-wake);\n  --bw-accent-ink: var(--bw-wake-ink);\n  --bw-on-photo: var(--bw-foam);\n  --bw-on-photo-muted: #A9BECD;\n  --bw-line: rgb(233 241 248 / 0.13);\n  --bw-line-strong: rgb(233 241 248 / 0.28);\n  --bw-field: rgb(143 182 214 / 0.12);\n  --bw-grid: rgb(233 241 248 / 0.07);\n  --bw-scrim: rgb(4 11 20 / 0.62);\n  --bw-focus-ring: var(--bw-wake);\n\n  /* ── type ─────────────────────────────────────────────────────────────── */\n  --bw-font-display: var(--font-archivo), 'Archivo', -apple-system, sans-serif;\n  --bw-font-reading: var(--font-inter), 'Inter', -apple-system, sans-serif;\n  --bw-font-mono: var(--font-geist-mono), 'Geist Mono', ui-monospace, monospace;\n\n  --bw-display: clamp(2.8rem, 6.2vw, 4.6rem);\n  --bw-h2: clamp(1.7rem, 2.9vw, 2.3rem);\n  --bw-h3: 1.0625rem;\n  --bw-body: 1.0625rem;\n  --bw-small: 0.9375rem;\n  --bw-caption: 0.8125rem;\n  --bw-label: 0.6875rem;\n  --bw-reading: 1.375rem;\n  --bw-track-display: -0.03em;\n  --bw-track-label: 0.16em;\n  --bw-leading-body: 1.6;\n  --bw-leading-heading: 1.06;\n\n  /* ── space · radius · motion ──────────────────────────────────────────── */\n  --bw-s1: 0.25rem;\n  --bw-s2: 0.5rem;\n  --bw-s3: 0.75rem;\n  --bw-s4: 1rem;\n  --bw-s5: 1.5rem;\n  --bw-s6: 2rem;\n  --bw-s7: 3rem;\n  --bw-s8: 4rem;\n  --bw-s9: 6rem;\n\n  --bw-r-none: 0px;\n  --bw-r-sm: 2px;\n  --bw-r-line: 1px;\n  --bw-r-pill: 9999px;\n\n  --bw-t-fast: 110ms;\n  --bw-t-base: 190ms;\n  --bw-t-slow: 340ms;\n  --bw-ease-out: cubic-bezier(0.16, 1, 0.3, 1);\n  --bw-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);\n\n  /* ── 3 · component ────────────────────────────────────────────────────── */\n  --bw-btn-bg: var(--bw-accent);\n  --bw-btn-fg: var(--bw-accent-ink);\n  --bw-btn-quiet-bg: rgb(233 241 248 / 0.05);\n  --bw-btn-quiet-fg: var(--bw-text-primary);\n  --bw-field-bg: rgb(4 11 20 / 0.7);\n  --bw-field-edge: var(--bw-line-strong);\n  --bw-panel-edge: var(--bw-line);\n  --bw-row-hover: var(--bw-surface-raise);\n  --bw-rule: var(--bw-line-strong);\n  --bw-chart-line: var(--bw-accent);\n  --bw-topbar-bg: rgb(4 11 20 / 0.84);\n}\n\n/* ── fog: same names, different values. Nothing else in the case changes. ── */\n\nhtml[data-bluewater='light'] .bw-scope {\n  --bw-surface-page: var(--bw-mist);\n  --bw-surface-plate: var(--bw-quartz);\n  --bw-surface-raise: #F6FAFD;\n  --bw-text-primary: var(--bw-slate);\n  --bw-text-secondary: var(--bw-slate-mute);\n  --bw-text-bright: var(--bw-quartz);\n  --bw-accent: var(--bw-wake-deep);\n  --bw-accent-ink: var(--bw-quartz);\n  --bw-on-photo: var(--bw-foam);\n  /* stays cold-light in both ramps: the footer photograph is dark in fog too */\n  --bw-on-photo-muted: #A9BECD;\n  --bw-line: rgb(7 19 31 / 0.14);\n  --bw-line-strong: rgb(7 19 31 / 0.3);\n  --bw-field: rgb(23 96 140 / 0.1);\n  --bw-grid: rgb(7 19 31 / 0.08);\n  --bw-scrim: rgb(4 11 20 / 0.5);\n  --bw-focus-ring: var(--bw-wake-deep);\n\n  --bw-btn-quiet-bg: rgb(7 19 31 / 0.04);\n  --bw-field-bg: var(--bw-quartz);\n  --bw-topbar-bg: rgb(237 243 248 / 0.86);\n}\n",
+    "designMd": "---\nversion: alpha\nname: \"Bluewater Freight\"\ndescription: \"Bluewater Freight is a passage system for maritime operators: a near-black sea, one silver wake that marks only what is actually moving, and 1px chart rules that carry every number in mono.\"\ncolors:\n  abyss: \"#040B14\"\n  deep: \"#08141F\"\n  raise: \"#0D1D2C\"\n  ink: \"#E9F1F8\"\n  haze: \"#7C93A7\"\n  wake: \"#8FB6D6\"\n  wake-ink: \"#04121B\"\n  foam: \"#F4F9FD\"\n  mist: \"#EDF3F8\"\n  quartz: \"#FFFFFF\"\n  slate: \"#07131F\"\n  slate-mute: \"#46586A\"\n  wake-deep: \"#17608C\"\n  primary: \"#040B14\"\n  neutral: \"#FFFFFF\"\n  tertiary: \"#8FB6D6\"\n  secondary: \"#7C93A7\"\ntypography:\n  font-display:\n    fontFamily: \"Archivo\"\n  font-reading:\n    fontFamily: \"Inter\"\n  font-mono:\n    fontFamily: \"Geist Mono\"\n  scale-display:\n    fontFamily: \"clamp(2.8rem\"\n  scale-h2:\n    fontFamily: \"clamp(1.7rem\"\n  scale-h3:\n    fontFamily: \"1.0625rem\"\n  scale-body:\n    fontFamily: \"1.0625rem\"\n  scale-small:\n    fontFamily: \"0.9375rem\"\n  scale-caption:\n    fontFamily: \"0.8125rem\"\n  scale-label:\n    fontFamily: \"0.6875rem\"\n  scale-reading:\n    fontFamily: \"1.375rem\"\n  tracking-display:\n    fontFamily: \"-0.03em\"\n  tracking-label:\n    fontFamily: \"0.16em\"\n  leading-body:\n    fontFamily: \"1.6\"\n  leading-heading:\n    fontFamily: \"1.06\"\nrounded:\n  none: \"0px\"\n  sm: \"2px\"\n  line: \"1px\"\n  pill: \"9999px\"\nspacing:\n  1: \"0.25rem\"\n  2: \"0.5rem\"\n  3: \"0.75rem\"\n  4: \"1rem\"\n  5: \"1.5rem\"\n  6: \"2rem\"\n  7: \"3rem\"\n  8: \"4rem\"\n  9: \"6rem\"\n---\n\n# Bluewater Freight\n\n## Overview\n\nBluewater Freight is a passage system for maritime operators: a near-black sea, one silver wake that marks only what is actually moving, and 1px chart rules that carry every number in mono.\n\nGenerated from `src/features/bluewater/tokens.json` (or `features/bluewater/tokens.json`); edit the spec or tokens, not this file.\n\n## Colors\n\n- **abyss (#040B14):** The night ground. Open water with no light on it.\n- **deep (#08141F):** Panel fill — one fathom up from the ground\n- **raise (#0D1D2C):** Raised panel: hovered row, open disclosure\n- **ink (#E9F1F8):** Primary text — cold daylight on steel\n- **haze (#7C93A7):** Secondary text, legend, axis labels\n- **wake (#8FB6D6):** The signal. Churned water — it marks movement, never decoration\n- **wake-ink (#04121B):** Text that sits on the signal\n- **foam (#F4F9FD):** The brightest value allowed; used once per screen at most\n- **mist (#EDF3F8):** Daylight ground — fog offshore\n- **quartz (#FFFFFF):** Daylight panel\n- **slate (#07131F):** Daylight text\n- **slate-mute (#46586A):** Daylight secondary text\n- **wake-deep (#17608C):** Daylight signal — the wake has to darken to stay readable on fog\n\n## Typography\n\n- **font-display:** Archivo\n- **font-reading:** Inter\n- **font-mono:** Geist Mono\n- **scale-display:** clamp(2.8rem\n- **scale-h2:** clamp(1.7rem\n- **scale-h3:** 1.0625rem\n- **scale-body:** 1.0625rem\n- **scale-small:** 0.9375rem\n- **scale-caption:** 0.8125rem\n- **scale-label:** 0.6875rem\n- **scale-reading:** 1.375rem\n- **tracking-display:** -0.03em\n- **tracking-label:** 0.16em\n- **leading-body:** 1.6\n- **leading-heading:** 1.06\n\n## Honest Contrast Ledger\n\n15 pairs computed from hex (1 published FAIL pair(s) < 4.5:1):\n\n| Pair | Ratio | Verdict | Permitted Job |\n|---|---:|---|---|\n| Ink on abyss (`#E9F1F8` on `#040B14`) | 17.31:1 | PASS | Text at any size |\n| Ink on deep (`#E9F1F8` on `#08141F`) | 16.28:1 | PASS | Text at any size |\n| Ink on raise (`#E9F1F8` on `#0D1D2C`) | 14.97:1 | PASS | Text at any size |\n| Haze on abyss (`#7C93A7` on `#040B14`) | 6.20:1 | PASS | Text at any size |\n| Haze on deep (`#7C93A7` on `#08141F`) | 5.83:1 | PASS | Text at any size |\n| Wake on abyss (`#8FB6D6` on `#040B14`) | 9.25:1 | PASS | Text at any size |\n| Wake ink on wake (`#04121B` on `#8FB6D6`) | 8.88:1 | PASS | Text at any size |\n| Foam on abyss (`#F4F9FD` on `#040B14`) | 18.64:1 | PASS | Text at any size |\n| Slate on mist (`#07131F` on `#EDF3F8`) | 16.74:1 | PASS | Text at any size |\n| Slate on quartz (`#07131F` on `#FFFFFF`) | 18.72:1 | PASS | Text at any size |\n| Slate mute on mist (`#46586A` on `#EDF3F8`) | 6.56:1 | PASS | Text at any size |\n| Wake deep on mist (`#17608C` on `#EDF3F8`) | 6.08:1 | PASS | Text at any size |\n| Wake deep on quartz (`#17608C` on `#FFFFFF`) | 6.80:1 | PASS | Text at any size |\n| Muted on the footer plate (`#A9BECD` on `#040B14`) | 10.28:1 | PASS | Text at any size |\n| Wake on mist (night signal on daylight — prohibited) (`#8FB6D6` on `#EDF3F8`) | 1.91:1 | FAIL | Wash / fill / graphic only — never body type |\n\n## CVD Safety Gate\n\nDeuteranopia, Protanopia, and Tritanopia simulated in OKLab across 2 pair(s) (threshold: ΔE_OK ≥ 0.045). Minimum ΔE_OK = **0.324** — **PASS**.\n\n| Pair | Deuteranopia ΔE_OK | Protanopia ΔE_OK | Tritanopia ΔE_OK | Min ΔE_OK | Status |\n|---|---:|---:|---:|---:|---|\n| Accent vs Ink | 0.492 | 0.487 | 0.488 | 0.487 | PASS |\n| Accent vs Ground | 0.328 | 0.333 | 0.324 | 0.324 | PASS |\n\n",
+    "svgs": {
+      "glyph.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" role=\"img\" aria-label=\"Bluewater Freight\"><g transform=\"scale(0.5)\"><g transform=\"translate(0 -3)\"><path d=\"M3 14H28V24H3ZM36 14H61V24H36Z\" fill=\"#E9F1F8\"/><path d=\"M28 14H36V24H28Z\" fill=\"#8FB6D6\"/><path d=\"M18 24C18 42 24 52 32 59C40 52 46 42 46 24Z\" fill=\"#E9F1F8\"/></g></g></svg>\n",
+      "icon.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Bluewater Freight\"><rect width=\"64\" height=\"64\" rx=\"6\" fill=\"#040B14\"/><g transform=\"translate(4 4) scale(0.875)\"><g transform=\"translate(0 -3)\"><path d=\"M3 14H28V24H3ZM36 14H61V24H36Z\" fill=\"#E9F1F8\"/><path d=\"M28 14H36V24H28Z\" fill=\"#8FB6D6\"/><path d=\"M18 24C18 42 24 52 32 59C40 52 46 42 46 24Z\" fill=\"#E9F1F8\"/></g></g></svg>\n",
+      "lockup-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 415.76 64\" width=\"415.76\" height=\"64\" role=\"img\" aria-label=\"Bluewater Freight\"><g><g transform=\"translate(0 -3)\"><path d=\"M4 13H29V20H4ZM35 13H60V20H35Z\" fill=\"#07131F\"/><path d=\"M20 20C20 40 26 52 32 58C38 52 44 40 44 20ZM27 20C27 37 29 45 32 50C35 45 37 37 37 20Z\" fill=\"#07131F\" fill-rule=\"evenodd\"/><path d=\"M29 13H35V24H29Z\" fill=\"#17608C\"/></g></g><g transform=\"translate(78 20)\"><g transform=\"scale(0.031996) translate(0 0.00)\" fill=\"#07131F\">\n    <path transform=\"translate(20.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H453.5634765625Q508.43310546875 686.0869140625 551.911376953125 665.065185546875Q595.3896484375 644.04345703125 620.43310546875 606.04345703125Q645.4765625 568.04345703125 645.4765625 517.0869140625Q645.4765625 477.60888671875 630.43310546875 445.60888671875Q615.3896484375 413.60888671875 589.867919921875 392.2392578125Q564.34619140625 370.86962890625 532.3896484375 359.95654296875V355.95654296875Q570.302734375 347.95654296875 600.281005859375 325.5869140625Q630.25927734375 303.21728515625 647.302734375 268.695556640625Q664.34619140625 234.173828125 664.34619140625 188.7392578125Q664.34619140625 125.13037109375 635.911376953125 83.173828125Q607.4765625 41.21728515625 560.085205078125 20.608642578125Q512.69384765625 0 453.82421875 0ZM209.86767578125 113.12939453125H434.3037109375Q474.521484375 113.12939453125 500.478271484375 135.346923828125Q526.43505859375 157.564453125 526.43505859375 204.869140625Q526.43505859375 232.30419921875 515.630615234375 252.934814453125Q504.826171875 273.5654296875 482.80419921875 284.869873046875Q460.7822265625 296.17431640625 426.6513671875 296.17431640625H209.86767578125ZM209.86767578125 406.6083984375H417.34716796875Q446.73876953125 406.6083984375 466.825927734375 417.456298828125Q486.9130859375 428.30419921875 497.2392578125 447.0869140625Q507.5654296875 465.86962890625 507.5654296875 488.78271484375Q507.5654296875 531.82666015625 484.434814453125 552.587646484375Q461.30419921875 573.3486328125 424.04296875 573.3486328125H209.86767578125Z\"/>\n    <path transform=\"translate(709.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H209.86767578125V115.73779296875H554.2587890625V0Z\"/>\n    <path transform=\"translate(1228.00 718.09) scale(1 -1)\" d=\"M363.43359375 -12Q272.6513671875 -12 207.151611328125 17.152099609375Q141.65185546875 46.30419921875 106.869384765625 106.021484375Q72.0869140625 165.73876953125 72.0869140625 254.99951171875V686.0869140625H206.04150390625V258.9560546875Q206.04150390625 180.9990234375 247.041748046875 140.694580078125Q288.0419921875 100.39013671875 363.39013671875 100.39013671875Q438.73828125 100.39013671875 480.716796875 140.694580078125Q522.6953125 180.9990234375 522.6953125 258.9560546875V686.0869140625H656.64990234375V254.99951171875Q656.64990234375 165.73876953125 621.410888671875 106.021484375Q586.171875 46.30419921875 520.672119140625 17.152099609375Q455.17236328125 -12 363.43359375 -12Z\"/>\n    <path transform=\"translate(1937.00 718.09) scale(1 -1)\" d=\"M76.04345703125 0V686.0869140625H613.65087890625V572.740234375H209.998046875V406.9560546875H569.21630859375V293.91357421875H209.998046875V113.3466796875H619.6943359375V0Z\"/>\n    <path transform=\"translate(2591.00 718.09) scale(1 -1)\" d=\"M194.6962890625 0 9.78271484375 686.0869140625H151.78076171875L260.564453125 251.47509765625Q263.52099609375 241.56201171875 266.52099609375 224.10546875Q269.52099609375 206.64892578125 272.564453125 187.627197265625Q275.60791015625 168.60546875 277.6513671875 153.56201171875H282.60791015625Q284.60791015625 165.431640625 286.1513671875 179.366455078125Q287.69482421875 193.30126953125 290.19482421875 207.2578125Q292.69482421875 221.21435546875 294.716552734375 232.779541015625Q296.73828125 244.3447265625 297.78173828125 251.47509765625L398.86962890625 686.0869140625H568.0859375L669.34765625 251.47509765625Q672.30419921875 241.47509765625 675.325927734375 223.996826171875Q678.34765625 206.5185546875 681.39111328125 187.540283203125Q684.4345703125 168.56201171875 686.47802734375 153.56201171875H691.4345703125Q693.4345703125 164.5185546875 695.9345703125 177.97509765625Q698.4345703125 191.431640625 700.912841796875 204.909912109375Q703.39111328125 218.38818359375 706.369384765625 230.409912109375Q709.34765625 242.431640625 711.34765625 251.47509765625L819.95751953125 686.0869140625H946.21630859375L760.34619140625 0H607.26123046875L498.1298828125 444.4375Q495.17333984375 458.39404296875 491.651611328125 476.8505859375Q488.1298828125 495.30712890625 485.564697265625 513.785400390625Q482.99951171875 532.263671875 480.9560546875 546.22021484375H476.9560546875Q475.869140625 531.3505859375 473.32568359375 511.9375Q470.7822265625 492.5244140625 467.73876953125 474.546142578125Q464.6953125 456.56787109375 461.6953125 444.4375L353.5205078125 0Z\"/>\n    <path transform=\"translate(3491.00 718.09) scale(1 -1)\" d=\"M5.21728515625 0 271.52197265625 686.0869140625H439.5634765625L706.82470703125 0H561.783203125L507.9130859375 143.87060546875H197.08544921875L143.21533203125 0ZM238.302734375 255.78271484375H465.78271484375L398.34716796875 438.47998046875Q394.34716796875 448.56689453125 388.868896484375 464.132080078125Q383.390625 479.697265625 377.43408203125 498.218994140625Q371.4775390625 516.74072265625 365.52099609375 535.718994140625Q359.564453125 554.697265625 354.60791015625 569.65380859375H349.4775390625Q343.564453125 549.74072265625 335.1513671875 523.87109375Q326.73828125 498.00146484375 318.78173828125 474.936279296875Q310.8251953125 451.87109375 305.73828125 438.47998046875Z\"/>\n    <path transform=\"translate(4098.00 718.09) scale(1 -1)\" d=\"M244.21728515625 0V571.3056640625H24.9130859375V686.0869140625H598.38916015625V571.3056640625H378.171875V0Z\"/>\n    <path transform=\"translate(4701.00 718.09) scale(1 -1)\" d=\"M76.04345703125 0V686.0869140625H613.65087890625V572.740234375H209.998046875V406.9560546875H569.21630859375V293.91357421875H209.998046875V113.3466796875H619.6943359375V0Z\"/>\n    <path transform=\"translate(5355.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H439.955078125Q515.99853515625 686.0869140625 566.063720703125 659.86962890625Q616.12890625 633.65234375 641.17236328125 585.5654296875Q666.2158203125 537.478515625 666.2158203125 472.78271484375Q666.2158203125 405.826171875 636.17236328125 354.326171875Q606.12890625 302.826171875 548.34619140625 276.60888671875L690.0419921875 0H543.435546875L418.34814453125 253.95703125H209.86767578125V0ZM209.86767578125 364.869140625H427.99951171875Q476.95654296875 364.869140625 503.5654296875 393.499755859375Q530.17431640625 422.13037109375 530.17431640625 472.3916015625Q530.17431640625 504.8701171875 518.34814453125 527.087646484375Q506.52197265625 549.30517578125 483.9130859375 561.196533203125Q461.30419921875 573.087890625 427.99951171875 573.087890625H209.86767578125Z\"/>\n    <path transform=\"translate(6234.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H571.65087890625V572.740234375H209.86767578125V391.6083984375H535.1728515625V278.56591796875H209.86767578125V0Z\"/>\n    <path transform=\"translate(6826.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H439.955078125Q515.99853515625 686.0869140625 566.063720703125 659.86962890625Q616.12890625 633.65234375 641.17236328125 585.5654296875Q666.2158203125 537.478515625 666.2158203125 472.78271484375Q666.2158203125 405.826171875 636.17236328125 354.326171875Q606.12890625 302.826171875 548.34619140625 276.60888671875L690.0419921875 0H543.435546875L418.34814453125 253.95703125H209.86767578125V0ZM209.86767578125 364.869140625H427.99951171875Q476.95654296875 364.869140625 503.5654296875 393.499755859375Q530.17431640625 422.13037109375 530.17431640625 472.3916015625Q530.17431640625 504.8701171875 518.34814453125 527.087646484375Q506.52197265625 549.30517578125 483.9130859375 561.196533203125Q461.30419921875 573.087890625 427.99951171875 573.087890625H209.86767578125Z\"/>\n    <path transform=\"translate(7526.00 718.09) scale(1 -1)\" d=\"M76.04345703125 0V686.0869140625H613.65087890625V572.740234375H209.998046875V406.9560546875H569.21630859375V293.91357421875H209.998046875V113.3466796875H619.6943359375V0Z\"/>\n    <path transform=\"translate(8180.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H209.86767578125V0Z\"/>\n    <path transform=\"translate(8446.00 718.09) scale(1 -1)\" d=\"M388 -12Q228.43505859375 -12 140.543701171875 73.695556640625Q52.65234375 159.39111328125 52.65234375 343.04345703125Q52.65234375 463.9130859375 94.260986328125 542.434814453125Q135.86962890625 620.95654296875 214.608642578125 659.521728515625Q293.34765625 698.0869140625 403.73876953125 698.0869140625Q469.99951171875 698.0869140625 528.238525390625 683.021728515625Q586.4775390625 667.95654296875 631.1513671875 637.36962890625Q675.8251953125 606.78271484375 700.912109375 560.65234375Q725.9990234375 514.52197265625 725.9990234375 451.43505859375H588.65283203125Q588.65283203125 483.95703125 574.32666015625 509.131103515625Q560.00048828125 534.30517578125 534.826416015625 551.587890625Q509.65234375 568.87060546875 477.065185546875 577.28369140625Q444.47802734375 585.69677734375 407.9560546875 585.69677734375Q353.6513671875 585.69677734375 312.651123046875 571.37060546875Q271.65087890625 557.04443359375 244.49853515625 527.913818359375Q217.34619140625 498.783203125 203.998291015625 455.43505859375Q190.650390625 412.0869140625 190.650390625 353.99951171875V331.130859375Q190.650390625 251.47802734375 213.411376953125 200.195068359375Q236.17236328125 148.912109375 282.1943359375 124.651123046875Q328.21630859375 100.39013671875 396.4775390625 100.39013671875Q454.4345703125 100.39013671875 498.28271484375 118.064208984375Q542.130859375 135.73828125 567.304931640625 169.608154296875Q592.47900390625 203.47802734375 592.47900390625 252.43505859375V259.3046875H376.216796875V368.6953125H725.9990234375V0H632.08642578125L620.6083984375 75.65234375Q590.56494140625 45.826171875 556.4345703125 26.391357421875Q522.30419921875 6.95654296875 481.173828125 -2.521728515625Q440.04345703125 -12 388 -12Z\"/>\n    <path transform=\"translate(9222.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H209.86767578125V408.3037109375H526.521484375V686.0869140625H660.47607421875V0H526.521484375V293.5224609375H209.86767578125V0Z\"/>\n    <path transform=\"translate(9938.00 718.09) scale(1 -1)\" d=\"M244.21728515625 0V571.3056640625H24.9130859375V686.0869140625H598.38916015625V571.3056640625H378.171875V0Z\"/>\n  </g></g></svg>\n",
+      "lockup-stacked-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 337.76 106\" width=\"337.76\" height=\"106\" role=\"img\" aria-label=\"Bluewater Freight\"><g transform=\"translate(136.88 0)\"><g transform=\"translate(0 -3)\"><path d=\"M4 13H29V20H4ZM35 13H60V20H35Z\" fill=\"#07131F\"/><path d=\"M20 20C20 40 26 52 32 58C38 52 44 40 44 20ZM27 20C27 37 29 45 32 50C35 45 37 37 37 20Z\" fill=\"#07131F\" fill-rule=\"evenodd\"/><path d=\"M29 13H35V24H29Z\" fill=\"#17608C\"/></g></g><g transform=\"translate(0 82)\"><g transform=\"scale(0.031996) translate(0 0.00)\" fill=\"#07131F\">\n    <path transform=\"translate(20.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H453.5634765625Q508.43310546875 686.0869140625 551.911376953125 665.065185546875Q595.3896484375 644.04345703125 620.43310546875 606.04345703125Q645.4765625 568.04345703125 645.4765625 517.0869140625Q645.4765625 477.60888671875 630.43310546875 445.60888671875Q615.3896484375 413.60888671875 589.867919921875 392.2392578125Q564.34619140625 370.86962890625 532.3896484375 359.95654296875V355.95654296875Q570.302734375 347.95654296875 600.281005859375 325.5869140625Q630.25927734375 303.21728515625 647.302734375 268.695556640625Q664.34619140625 234.173828125 664.34619140625 188.7392578125Q664.34619140625 125.13037109375 635.911376953125 83.173828125Q607.4765625 41.21728515625 560.085205078125 20.608642578125Q512.69384765625 0 453.82421875 0ZM209.86767578125 113.12939453125H434.3037109375Q474.521484375 113.12939453125 500.478271484375 135.346923828125Q526.43505859375 157.564453125 526.43505859375 204.869140625Q526.43505859375 232.30419921875 515.630615234375 252.934814453125Q504.826171875 273.5654296875 482.80419921875 284.869873046875Q460.7822265625 296.17431640625 426.6513671875 296.17431640625H209.86767578125ZM209.86767578125 406.6083984375H417.34716796875Q446.73876953125 406.6083984375 466.825927734375 417.456298828125Q486.9130859375 428.30419921875 497.2392578125 447.0869140625Q507.5654296875 465.86962890625 507.5654296875 488.78271484375Q507.5654296875 531.82666015625 484.434814453125 552.587646484375Q461.30419921875 573.3486328125 424.04296875 573.3486328125H209.86767578125Z\"/>\n    <path transform=\"translate(709.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H209.86767578125V115.73779296875H554.2587890625V0Z\"/>\n    <path transform=\"translate(1228.00 718.09) scale(1 -1)\" d=\"M363.43359375 -12Q272.6513671875 -12 207.151611328125 17.152099609375Q141.65185546875 46.30419921875 106.869384765625 106.021484375Q72.0869140625 165.73876953125 72.0869140625 254.99951171875V686.0869140625H206.04150390625V258.9560546875Q206.04150390625 180.9990234375 247.041748046875 140.694580078125Q288.0419921875 100.39013671875 363.39013671875 100.39013671875Q438.73828125 100.39013671875 480.716796875 140.694580078125Q522.6953125 180.9990234375 522.6953125 258.9560546875V686.0869140625H656.64990234375V254.99951171875Q656.64990234375 165.73876953125 621.410888671875 106.021484375Q586.171875 46.30419921875 520.672119140625 17.152099609375Q455.17236328125 -12 363.43359375 -12Z\"/>\n    <path transform=\"translate(1937.00 718.09) scale(1 -1)\" d=\"M76.04345703125 0V686.0869140625H613.65087890625V572.740234375H209.998046875V406.9560546875H569.21630859375V293.91357421875H209.998046875V113.3466796875H619.6943359375V0Z\"/>\n    <path transform=\"translate(2591.00 718.09) scale(1 -1)\" d=\"M194.6962890625 0 9.78271484375 686.0869140625H151.78076171875L260.564453125 251.47509765625Q263.52099609375 241.56201171875 266.52099609375 224.10546875Q269.52099609375 206.64892578125 272.564453125 187.627197265625Q275.60791015625 168.60546875 277.6513671875 153.56201171875H282.60791015625Q284.60791015625 165.431640625 286.1513671875 179.366455078125Q287.69482421875 193.30126953125 290.19482421875 207.2578125Q292.69482421875 221.21435546875 294.716552734375 232.779541015625Q296.73828125 244.3447265625 297.78173828125 251.47509765625L398.86962890625 686.0869140625H568.0859375L669.34765625 251.47509765625Q672.30419921875 241.47509765625 675.325927734375 223.996826171875Q678.34765625 206.5185546875 681.39111328125 187.540283203125Q684.4345703125 168.56201171875 686.47802734375 153.56201171875H691.4345703125Q693.4345703125 164.5185546875 695.9345703125 177.97509765625Q698.4345703125 191.431640625 700.912841796875 204.909912109375Q703.39111328125 218.38818359375 706.369384765625 230.409912109375Q709.34765625 242.431640625 711.34765625 251.47509765625L819.95751953125 686.0869140625H946.21630859375L760.34619140625 0H607.26123046875L498.1298828125 444.4375Q495.17333984375 458.39404296875 491.651611328125 476.8505859375Q488.1298828125 495.30712890625 485.564697265625 513.785400390625Q482.99951171875 532.263671875 480.9560546875 546.22021484375H476.9560546875Q475.869140625 531.3505859375 473.32568359375 511.9375Q470.7822265625 492.5244140625 467.73876953125 474.546142578125Q464.6953125 456.56787109375 461.6953125 444.4375L353.5205078125 0Z\"/>\n    <path transform=\"translate(3491.00 718.09) scale(1 -1)\" d=\"M5.21728515625 0 271.52197265625 686.0869140625H439.5634765625L706.82470703125 0H561.783203125L507.9130859375 143.87060546875H197.08544921875L143.21533203125 0ZM238.302734375 255.78271484375H465.78271484375L398.34716796875 438.47998046875Q394.34716796875 448.56689453125 388.868896484375 464.132080078125Q383.390625 479.697265625 377.43408203125 498.218994140625Q371.4775390625 516.74072265625 365.52099609375 535.718994140625Q359.564453125 554.697265625 354.60791015625 569.65380859375H349.4775390625Q343.564453125 549.74072265625 335.1513671875 523.87109375Q326.73828125 498.00146484375 318.78173828125 474.936279296875Q310.8251953125 451.87109375 305.73828125 438.47998046875Z\"/>\n    <path transform=\"translate(4098.00 718.09) scale(1 -1)\" d=\"M244.21728515625 0V571.3056640625H24.9130859375V686.0869140625H598.38916015625V571.3056640625H378.171875V0Z\"/>\n    <path transform=\"translate(4701.00 718.09) scale(1 -1)\" d=\"M76.04345703125 0V686.0869140625H613.65087890625V572.740234375H209.998046875V406.9560546875H569.21630859375V293.91357421875H209.998046875V113.3466796875H619.6943359375V0Z\"/>\n    <path transform=\"translate(5355.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H439.955078125Q515.99853515625 686.0869140625 566.063720703125 659.86962890625Q616.12890625 633.65234375 641.17236328125 585.5654296875Q666.2158203125 537.478515625 666.2158203125 472.78271484375Q666.2158203125 405.826171875 636.17236328125 354.326171875Q606.12890625 302.826171875 548.34619140625 276.60888671875L690.0419921875 0H543.435546875L418.34814453125 253.95703125H209.86767578125V0ZM209.86767578125 364.869140625H427.99951171875Q476.95654296875 364.869140625 503.5654296875 393.499755859375Q530.17431640625 422.13037109375 530.17431640625 472.3916015625Q530.17431640625 504.8701171875 518.34814453125 527.087646484375Q506.52197265625 549.30517578125 483.9130859375 561.196533203125Q461.30419921875 573.087890625 427.99951171875 573.087890625H209.86767578125Z\"/>\n    <path transform=\"translate(6234.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H571.65087890625V572.740234375H209.86767578125V391.6083984375H535.1728515625V278.56591796875H209.86767578125V0Z\"/>\n    <path transform=\"translate(6826.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H439.955078125Q515.99853515625 686.0869140625 566.063720703125 659.86962890625Q616.12890625 633.65234375 641.17236328125 585.5654296875Q666.2158203125 537.478515625 666.2158203125 472.78271484375Q666.2158203125 405.826171875 636.17236328125 354.326171875Q606.12890625 302.826171875 548.34619140625 276.60888671875L690.0419921875 0H543.435546875L418.34814453125 253.95703125H209.86767578125V0ZM209.86767578125 364.869140625H427.99951171875Q476.95654296875 364.869140625 503.5654296875 393.499755859375Q530.17431640625 422.13037109375 530.17431640625 472.3916015625Q530.17431640625 504.8701171875 518.34814453125 527.087646484375Q506.52197265625 549.30517578125 483.9130859375 561.196533203125Q461.30419921875 573.087890625 427.99951171875 573.087890625H209.86767578125Z\"/>\n    <path transform=\"translate(7526.00 718.09) scale(1 -1)\" d=\"M76.04345703125 0V686.0869140625H613.65087890625V572.740234375H209.998046875V406.9560546875H569.21630859375V293.91357421875H209.998046875V113.3466796875H619.6943359375V0Z\"/>\n    <path transform=\"translate(8180.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H209.86767578125V0Z\"/>\n    <path transform=\"translate(8446.00 718.09) scale(1 -1)\" d=\"M388 -12Q228.43505859375 -12 140.543701171875 73.695556640625Q52.65234375 159.39111328125 52.65234375 343.04345703125Q52.65234375 463.9130859375 94.260986328125 542.434814453125Q135.86962890625 620.95654296875 214.608642578125 659.521728515625Q293.34765625 698.0869140625 403.73876953125 698.0869140625Q469.99951171875 698.0869140625 528.238525390625 683.021728515625Q586.4775390625 667.95654296875 631.1513671875 637.36962890625Q675.8251953125 606.78271484375 700.912109375 560.65234375Q725.9990234375 514.52197265625 725.9990234375 451.43505859375H588.65283203125Q588.65283203125 483.95703125 574.32666015625 509.131103515625Q560.00048828125 534.30517578125 534.826416015625 551.587890625Q509.65234375 568.87060546875 477.065185546875 577.28369140625Q444.47802734375 585.69677734375 407.9560546875 585.69677734375Q353.6513671875 585.69677734375 312.651123046875 571.37060546875Q271.65087890625 557.04443359375 244.49853515625 527.913818359375Q217.34619140625 498.783203125 203.998291015625 455.43505859375Q190.650390625 412.0869140625 190.650390625 353.99951171875V331.130859375Q190.650390625 251.47802734375 213.411376953125 200.195068359375Q236.17236328125 148.912109375 282.1943359375 124.651123046875Q328.21630859375 100.39013671875 396.4775390625 100.39013671875Q454.4345703125 100.39013671875 498.28271484375 118.064208984375Q542.130859375 135.73828125 567.304931640625 169.608154296875Q592.47900390625 203.47802734375 592.47900390625 252.43505859375V259.3046875H376.216796875V368.6953125H725.9990234375V0H632.08642578125L620.6083984375 75.65234375Q590.56494140625 45.826171875 556.4345703125 26.391357421875Q522.30419921875 6.95654296875 481.173828125 -2.521728515625Q440.04345703125 -12 388 -12Z\"/>\n    <path transform=\"translate(9222.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H209.86767578125V408.3037109375H526.521484375V686.0869140625H660.47607421875V0H526.521484375V293.5224609375H209.86767578125V0Z\"/>\n    <path transform=\"translate(9938.00 718.09) scale(1 -1)\" d=\"M244.21728515625 0V571.3056640625H24.9130859375V686.0869140625H598.38916015625V571.3056640625H378.171875V0Z\"/>\n  </g></g></svg>\n",
+      "lockup-stacked.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 337.76 106\" width=\"337.76\" height=\"106\" role=\"img\" aria-label=\"Bluewater Freight\"><g transform=\"translate(136.88 0)\"><g transform=\"translate(0 -3)\"><path d=\"M4 13H29V20H4ZM35 13H60V20H35Z\" fill=\"#E9F1F8\"/><path d=\"M20 20C20 40 26 52 32 58C38 52 44 40 44 20ZM27 20C27 37 29 45 32 50C35 45 37 37 37 20Z\" fill=\"#E9F1F8\" fill-rule=\"evenodd\"/><path d=\"M29 13H35V24H29Z\" fill=\"#8FB6D6\"/></g></g><g transform=\"translate(0 82)\"><g transform=\"scale(0.031996) translate(0 0.00)\" fill=\"#E9F1F8\">\n    <path transform=\"translate(20.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H453.5634765625Q508.43310546875 686.0869140625 551.911376953125 665.065185546875Q595.3896484375 644.04345703125 620.43310546875 606.04345703125Q645.4765625 568.04345703125 645.4765625 517.0869140625Q645.4765625 477.60888671875 630.43310546875 445.60888671875Q615.3896484375 413.60888671875 589.867919921875 392.2392578125Q564.34619140625 370.86962890625 532.3896484375 359.95654296875V355.95654296875Q570.302734375 347.95654296875 600.281005859375 325.5869140625Q630.25927734375 303.21728515625 647.302734375 268.695556640625Q664.34619140625 234.173828125 664.34619140625 188.7392578125Q664.34619140625 125.13037109375 635.911376953125 83.173828125Q607.4765625 41.21728515625 560.085205078125 20.608642578125Q512.69384765625 0 453.82421875 0ZM209.86767578125 113.12939453125H434.3037109375Q474.521484375 113.12939453125 500.478271484375 135.346923828125Q526.43505859375 157.564453125 526.43505859375 204.869140625Q526.43505859375 232.30419921875 515.630615234375 252.934814453125Q504.826171875 273.5654296875 482.80419921875 284.869873046875Q460.7822265625 296.17431640625 426.6513671875 296.17431640625H209.86767578125ZM209.86767578125 406.6083984375H417.34716796875Q446.73876953125 406.6083984375 466.825927734375 417.456298828125Q486.9130859375 428.30419921875 497.2392578125 447.0869140625Q507.5654296875 465.86962890625 507.5654296875 488.78271484375Q507.5654296875 531.82666015625 484.434814453125 552.587646484375Q461.30419921875 573.3486328125 424.04296875 573.3486328125H209.86767578125Z\"/>\n    <path transform=\"translate(709.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H209.86767578125V115.73779296875H554.2587890625V0Z\"/>\n    <path transform=\"translate(1228.00 718.09) scale(1 -1)\" d=\"M363.43359375 -12Q272.6513671875 -12 207.151611328125 17.152099609375Q141.65185546875 46.30419921875 106.869384765625 106.021484375Q72.0869140625 165.73876953125 72.0869140625 254.99951171875V686.0869140625H206.04150390625V258.9560546875Q206.04150390625 180.9990234375 247.041748046875 140.694580078125Q288.0419921875 100.39013671875 363.39013671875 100.39013671875Q438.73828125 100.39013671875 480.716796875 140.694580078125Q522.6953125 180.9990234375 522.6953125 258.9560546875V686.0869140625H656.64990234375V254.99951171875Q656.64990234375 165.73876953125 621.410888671875 106.021484375Q586.171875 46.30419921875 520.672119140625 17.152099609375Q455.17236328125 -12 363.43359375 -12Z\"/>\n    <path transform=\"translate(1937.00 718.09) scale(1 -1)\" d=\"M76.04345703125 0V686.0869140625H613.65087890625V572.740234375H209.998046875V406.9560546875H569.21630859375V293.91357421875H209.998046875V113.3466796875H619.6943359375V0Z\"/>\n    <path transform=\"translate(2591.00 718.09) scale(1 -1)\" d=\"M194.6962890625 0 9.78271484375 686.0869140625H151.78076171875L260.564453125 251.47509765625Q263.52099609375 241.56201171875 266.52099609375 224.10546875Q269.52099609375 206.64892578125 272.564453125 187.627197265625Q275.60791015625 168.60546875 277.6513671875 153.56201171875H282.60791015625Q284.60791015625 165.431640625 286.1513671875 179.366455078125Q287.69482421875 193.30126953125 290.19482421875 207.2578125Q292.69482421875 221.21435546875 294.716552734375 232.779541015625Q296.73828125 244.3447265625 297.78173828125 251.47509765625L398.86962890625 686.0869140625H568.0859375L669.34765625 251.47509765625Q672.30419921875 241.47509765625 675.325927734375 223.996826171875Q678.34765625 206.5185546875 681.39111328125 187.540283203125Q684.4345703125 168.56201171875 686.47802734375 153.56201171875H691.4345703125Q693.4345703125 164.5185546875 695.9345703125 177.97509765625Q698.4345703125 191.431640625 700.912841796875 204.909912109375Q703.39111328125 218.38818359375 706.369384765625 230.409912109375Q709.34765625 242.431640625 711.34765625 251.47509765625L819.95751953125 686.0869140625H946.21630859375L760.34619140625 0H607.26123046875L498.1298828125 444.4375Q495.17333984375 458.39404296875 491.651611328125 476.8505859375Q488.1298828125 495.30712890625 485.564697265625 513.785400390625Q482.99951171875 532.263671875 480.9560546875 546.22021484375H476.9560546875Q475.869140625 531.3505859375 473.32568359375 511.9375Q470.7822265625 492.5244140625 467.73876953125 474.546142578125Q464.6953125 456.56787109375 461.6953125 444.4375L353.5205078125 0Z\"/>\n    <path transform=\"translate(3491.00 718.09) scale(1 -1)\" d=\"M5.21728515625 0 271.52197265625 686.0869140625H439.5634765625L706.82470703125 0H561.783203125L507.9130859375 143.87060546875H197.08544921875L143.21533203125 0ZM238.302734375 255.78271484375H465.78271484375L398.34716796875 438.47998046875Q394.34716796875 448.56689453125 388.868896484375 464.132080078125Q383.390625 479.697265625 377.43408203125 498.218994140625Q371.4775390625 516.74072265625 365.52099609375 535.718994140625Q359.564453125 554.697265625 354.60791015625 569.65380859375H349.4775390625Q343.564453125 549.74072265625 335.1513671875 523.87109375Q326.73828125 498.00146484375 318.78173828125 474.936279296875Q310.8251953125 451.87109375 305.73828125 438.47998046875Z\"/>\n    <path transform=\"translate(4098.00 718.09) scale(1 -1)\" d=\"M244.21728515625 0V571.3056640625H24.9130859375V686.0869140625H598.38916015625V571.3056640625H378.171875V0Z\"/>\n    <path transform=\"translate(4701.00 718.09) scale(1 -1)\" d=\"M76.04345703125 0V686.0869140625H613.65087890625V572.740234375H209.998046875V406.9560546875H569.21630859375V293.91357421875H209.998046875V113.3466796875H619.6943359375V0Z\"/>\n    <path transform=\"translate(5355.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H439.955078125Q515.99853515625 686.0869140625 566.063720703125 659.86962890625Q616.12890625 633.65234375 641.17236328125 585.5654296875Q666.2158203125 537.478515625 666.2158203125 472.78271484375Q666.2158203125 405.826171875 636.17236328125 354.326171875Q606.12890625 302.826171875 548.34619140625 276.60888671875L690.0419921875 0H543.435546875L418.34814453125 253.95703125H209.86767578125V0ZM209.86767578125 364.869140625H427.99951171875Q476.95654296875 364.869140625 503.5654296875 393.499755859375Q530.17431640625 422.13037109375 530.17431640625 472.3916015625Q530.17431640625 504.8701171875 518.34814453125 527.087646484375Q506.52197265625 549.30517578125 483.9130859375 561.196533203125Q461.30419921875 573.087890625 427.99951171875 573.087890625H209.86767578125Z\"/>\n    <path transform=\"translate(6234.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H571.65087890625V572.740234375H209.86767578125V391.6083984375H535.1728515625V278.56591796875H209.86767578125V0Z\"/>\n    <path transform=\"translate(6826.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H439.955078125Q515.99853515625 686.0869140625 566.063720703125 659.86962890625Q616.12890625 633.65234375 641.17236328125 585.5654296875Q666.2158203125 537.478515625 666.2158203125 472.78271484375Q666.2158203125 405.826171875 636.17236328125 354.326171875Q606.12890625 302.826171875 548.34619140625 276.60888671875L690.0419921875 0H543.435546875L418.34814453125 253.95703125H209.86767578125V0ZM209.86767578125 364.869140625H427.99951171875Q476.95654296875 364.869140625 503.5654296875 393.499755859375Q530.17431640625 422.13037109375 530.17431640625 472.3916015625Q530.17431640625 504.8701171875 518.34814453125 527.087646484375Q506.52197265625 549.30517578125 483.9130859375 561.196533203125Q461.30419921875 573.087890625 427.99951171875 573.087890625H209.86767578125Z\"/>\n    <path transform=\"translate(7526.00 718.09) scale(1 -1)\" d=\"M76.04345703125 0V686.0869140625H613.65087890625V572.740234375H209.998046875V406.9560546875H569.21630859375V293.91357421875H209.998046875V113.3466796875H619.6943359375V0Z\"/>\n    <path transform=\"translate(8180.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H209.86767578125V0Z\"/>\n    <path transform=\"translate(8446.00 718.09) scale(1 -1)\" d=\"M388 -12Q228.43505859375 -12 140.543701171875 73.695556640625Q52.65234375 159.39111328125 52.65234375 343.04345703125Q52.65234375 463.9130859375 94.260986328125 542.434814453125Q135.86962890625 620.95654296875 214.608642578125 659.521728515625Q293.34765625 698.0869140625 403.73876953125 698.0869140625Q469.99951171875 698.0869140625 528.238525390625 683.021728515625Q586.4775390625 667.95654296875 631.1513671875 637.36962890625Q675.8251953125 606.78271484375 700.912109375 560.65234375Q725.9990234375 514.52197265625 725.9990234375 451.43505859375H588.65283203125Q588.65283203125 483.95703125 574.32666015625 509.131103515625Q560.00048828125 534.30517578125 534.826416015625 551.587890625Q509.65234375 568.87060546875 477.065185546875 577.28369140625Q444.47802734375 585.69677734375 407.9560546875 585.69677734375Q353.6513671875 585.69677734375 312.651123046875 571.37060546875Q271.65087890625 557.04443359375 244.49853515625 527.913818359375Q217.34619140625 498.783203125 203.998291015625 455.43505859375Q190.650390625 412.0869140625 190.650390625 353.99951171875V331.130859375Q190.650390625 251.47802734375 213.411376953125 200.195068359375Q236.17236328125 148.912109375 282.1943359375 124.651123046875Q328.21630859375 100.39013671875 396.4775390625 100.39013671875Q454.4345703125 100.39013671875 498.28271484375 118.064208984375Q542.130859375 135.73828125 567.304931640625 169.608154296875Q592.47900390625 203.47802734375 592.47900390625 252.43505859375V259.3046875H376.216796875V368.6953125H725.9990234375V0H632.08642578125L620.6083984375 75.65234375Q590.56494140625 45.826171875 556.4345703125 26.391357421875Q522.30419921875 6.95654296875 481.173828125 -2.521728515625Q440.04345703125 -12 388 -12Z\"/>\n    <path transform=\"translate(9222.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H209.86767578125V408.3037109375H526.521484375V686.0869140625H660.47607421875V0H526.521484375V293.5224609375H209.86767578125V0Z\"/>\n    <path transform=\"translate(9938.00 718.09) scale(1 -1)\" d=\"M244.21728515625 0V571.3056640625H24.9130859375V686.0869140625H598.38916015625V571.3056640625H378.171875V0Z\"/>\n  </g></g></svg>\n",
+      "lockup.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 415.76 64\" width=\"415.76\" height=\"64\" role=\"img\" aria-label=\"Bluewater Freight\"><g><g transform=\"translate(0 -3)\"><path d=\"M4 13H29V20H4ZM35 13H60V20H35Z\" fill=\"#E9F1F8\"/><path d=\"M20 20C20 40 26 52 32 58C38 52 44 40 44 20ZM27 20C27 37 29 45 32 50C35 45 37 37 37 20Z\" fill=\"#E9F1F8\" fill-rule=\"evenodd\"/><path d=\"M29 13H35V24H29Z\" fill=\"#8FB6D6\"/></g></g><g transform=\"translate(78 20)\"><g transform=\"scale(0.031996) translate(0 0.00)\" fill=\"#E9F1F8\">\n    <path transform=\"translate(20.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H453.5634765625Q508.43310546875 686.0869140625 551.911376953125 665.065185546875Q595.3896484375 644.04345703125 620.43310546875 606.04345703125Q645.4765625 568.04345703125 645.4765625 517.0869140625Q645.4765625 477.60888671875 630.43310546875 445.60888671875Q615.3896484375 413.60888671875 589.867919921875 392.2392578125Q564.34619140625 370.86962890625 532.3896484375 359.95654296875V355.95654296875Q570.302734375 347.95654296875 600.281005859375 325.5869140625Q630.25927734375 303.21728515625 647.302734375 268.695556640625Q664.34619140625 234.173828125 664.34619140625 188.7392578125Q664.34619140625 125.13037109375 635.911376953125 83.173828125Q607.4765625 41.21728515625 560.085205078125 20.608642578125Q512.69384765625 0 453.82421875 0ZM209.86767578125 113.12939453125H434.3037109375Q474.521484375 113.12939453125 500.478271484375 135.346923828125Q526.43505859375 157.564453125 526.43505859375 204.869140625Q526.43505859375 232.30419921875 515.630615234375 252.934814453125Q504.826171875 273.5654296875 482.80419921875 284.869873046875Q460.7822265625 296.17431640625 426.6513671875 296.17431640625H209.86767578125ZM209.86767578125 406.6083984375H417.34716796875Q446.73876953125 406.6083984375 466.825927734375 417.456298828125Q486.9130859375 428.30419921875 497.2392578125 447.0869140625Q507.5654296875 465.86962890625 507.5654296875 488.78271484375Q507.5654296875 531.82666015625 484.434814453125 552.587646484375Q461.30419921875 573.3486328125 424.04296875 573.3486328125H209.86767578125Z\"/>\n    <path transform=\"translate(709.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H209.86767578125V115.73779296875H554.2587890625V0Z\"/>\n    <path transform=\"translate(1228.00 718.09) scale(1 -1)\" d=\"M363.43359375 -12Q272.6513671875 -12 207.151611328125 17.152099609375Q141.65185546875 46.30419921875 106.869384765625 106.021484375Q72.0869140625 165.73876953125 72.0869140625 254.99951171875V686.0869140625H206.04150390625V258.9560546875Q206.04150390625 180.9990234375 247.041748046875 140.694580078125Q288.0419921875 100.39013671875 363.39013671875 100.39013671875Q438.73828125 100.39013671875 480.716796875 140.694580078125Q522.6953125 180.9990234375 522.6953125 258.9560546875V686.0869140625H656.64990234375V254.99951171875Q656.64990234375 165.73876953125 621.410888671875 106.021484375Q586.171875 46.30419921875 520.672119140625 17.152099609375Q455.17236328125 -12 363.43359375 -12Z\"/>\n    <path transform=\"translate(1937.00 718.09) scale(1 -1)\" d=\"M76.04345703125 0V686.0869140625H613.65087890625V572.740234375H209.998046875V406.9560546875H569.21630859375V293.91357421875H209.998046875V113.3466796875H619.6943359375V0Z\"/>\n    <path transform=\"translate(2591.00 718.09) scale(1 -1)\" d=\"M194.6962890625 0 9.78271484375 686.0869140625H151.78076171875L260.564453125 251.47509765625Q263.52099609375 241.56201171875 266.52099609375 224.10546875Q269.52099609375 206.64892578125 272.564453125 187.627197265625Q275.60791015625 168.60546875 277.6513671875 153.56201171875H282.60791015625Q284.60791015625 165.431640625 286.1513671875 179.366455078125Q287.69482421875 193.30126953125 290.19482421875 207.2578125Q292.69482421875 221.21435546875 294.716552734375 232.779541015625Q296.73828125 244.3447265625 297.78173828125 251.47509765625L398.86962890625 686.0869140625H568.0859375L669.34765625 251.47509765625Q672.30419921875 241.47509765625 675.325927734375 223.996826171875Q678.34765625 206.5185546875 681.39111328125 187.540283203125Q684.4345703125 168.56201171875 686.47802734375 153.56201171875H691.4345703125Q693.4345703125 164.5185546875 695.9345703125 177.97509765625Q698.4345703125 191.431640625 700.912841796875 204.909912109375Q703.39111328125 218.38818359375 706.369384765625 230.409912109375Q709.34765625 242.431640625 711.34765625 251.47509765625L819.95751953125 686.0869140625H946.21630859375L760.34619140625 0H607.26123046875L498.1298828125 444.4375Q495.17333984375 458.39404296875 491.651611328125 476.8505859375Q488.1298828125 495.30712890625 485.564697265625 513.785400390625Q482.99951171875 532.263671875 480.9560546875 546.22021484375H476.9560546875Q475.869140625 531.3505859375 473.32568359375 511.9375Q470.7822265625 492.5244140625 467.73876953125 474.546142578125Q464.6953125 456.56787109375 461.6953125 444.4375L353.5205078125 0Z\"/>\n    <path transform=\"translate(3491.00 718.09) scale(1 -1)\" d=\"M5.21728515625 0 271.52197265625 686.0869140625H439.5634765625L706.82470703125 0H561.783203125L507.9130859375 143.87060546875H197.08544921875L143.21533203125 0ZM238.302734375 255.78271484375H465.78271484375L398.34716796875 438.47998046875Q394.34716796875 448.56689453125 388.868896484375 464.132080078125Q383.390625 479.697265625 377.43408203125 498.218994140625Q371.4775390625 516.74072265625 365.52099609375 535.718994140625Q359.564453125 554.697265625 354.60791015625 569.65380859375H349.4775390625Q343.564453125 549.74072265625 335.1513671875 523.87109375Q326.73828125 498.00146484375 318.78173828125 474.936279296875Q310.8251953125 451.87109375 305.73828125 438.47998046875Z\"/>\n    <path transform=\"translate(4098.00 718.09) scale(1 -1)\" d=\"M244.21728515625 0V571.3056640625H24.9130859375V686.0869140625H598.38916015625V571.3056640625H378.171875V0Z\"/>\n    <path transform=\"translate(4701.00 718.09) scale(1 -1)\" d=\"M76.04345703125 0V686.0869140625H613.65087890625V572.740234375H209.998046875V406.9560546875H569.21630859375V293.91357421875H209.998046875V113.3466796875H619.6943359375V0Z\"/>\n    <path transform=\"translate(5355.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H439.955078125Q515.99853515625 686.0869140625 566.063720703125 659.86962890625Q616.12890625 633.65234375 641.17236328125 585.5654296875Q666.2158203125 537.478515625 666.2158203125 472.78271484375Q666.2158203125 405.826171875 636.17236328125 354.326171875Q606.12890625 302.826171875 548.34619140625 276.60888671875L690.0419921875 0H543.435546875L418.34814453125 253.95703125H209.86767578125V0ZM209.86767578125 364.869140625H427.99951171875Q476.95654296875 364.869140625 503.5654296875 393.499755859375Q530.17431640625 422.13037109375 530.17431640625 472.3916015625Q530.17431640625 504.8701171875 518.34814453125 527.087646484375Q506.52197265625 549.30517578125 483.9130859375 561.196533203125Q461.30419921875 573.087890625 427.99951171875 573.087890625H209.86767578125Z\"/>\n    <path transform=\"translate(6234.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H571.65087890625V572.740234375H209.86767578125V391.6083984375H535.1728515625V278.56591796875H209.86767578125V0Z\"/>\n    <path transform=\"translate(6826.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H439.955078125Q515.99853515625 686.0869140625 566.063720703125 659.86962890625Q616.12890625 633.65234375 641.17236328125 585.5654296875Q666.2158203125 537.478515625 666.2158203125 472.78271484375Q666.2158203125 405.826171875 636.17236328125 354.326171875Q606.12890625 302.826171875 548.34619140625 276.60888671875L690.0419921875 0H543.435546875L418.34814453125 253.95703125H209.86767578125V0ZM209.86767578125 364.869140625H427.99951171875Q476.95654296875 364.869140625 503.5654296875 393.499755859375Q530.17431640625 422.13037109375 530.17431640625 472.3916015625Q530.17431640625 504.8701171875 518.34814453125 527.087646484375Q506.52197265625 549.30517578125 483.9130859375 561.196533203125Q461.30419921875 573.087890625 427.99951171875 573.087890625H209.86767578125Z\"/>\n    <path transform=\"translate(7526.00 718.09) scale(1 -1)\" d=\"M76.04345703125 0V686.0869140625H613.65087890625V572.740234375H209.998046875V406.9560546875H569.21630859375V293.91357421875H209.998046875V113.3466796875H619.6943359375V0Z\"/>\n    <path transform=\"translate(8180.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H209.86767578125V0Z\"/>\n    <path transform=\"translate(8446.00 718.09) scale(1 -1)\" d=\"M388 -12Q228.43505859375 -12 140.543701171875 73.695556640625Q52.65234375 159.39111328125 52.65234375 343.04345703125Q52.65234375 463.9130859375 94.260986328125 542.434814453125Q135.86962890625 620.95654296875 214.608642578125 659.521728515625Q293.34765625 698.0869140625 403.73876953125 698.0869140625Q469.99951171875 698.0869140625 528.238525390625 683.021728515625Q586.4775390625 667.95654296875 631.1513671875 637.36962890625Q675.8251953125 606.78271484375 700.912109375 560.65234375Q725.9990234375 514.52197265625 725.9990234375 451.43505859375H588.65283203125Q588.65283203125 483.95703125 574.32666015625 509.131103515625Q560.00048828125 534.30517578125 534.826416015625 551.587890625Q509.65234375 568.87060546875 477.065185546875 577.28369140625Q444.47802734375 585.69677734375 407.9560546875 585.69677734375Q353.6513671875 585.69677734375 312.651123046875 571.37060546875Q271.65087890625 557.04443359375 244.49853515625 527.913818359375Q217.34619140625 498.783203125 203.998291015625 455.43505859375Q190.650390625 412.0869140625 190.650390625 353.99951171875V331.130859375Q190.650390625 251.47802734375 213.411376953125 200.195068359375Q236.17236328125 148.912109375 282.1943359375 124.651123046875Q328.21630859375 100.39013671875 396.4775390625 100.39013671875Q454.4345703125 100.39013671875 498.28271484375 118.064208984375Q542.130859375 135.73828125 567.304931640625 169.608154296875Q592.47900390625 203.47802734375 592.47900390625 252.43505859375V259.3046875H376.216796875V368.6953125H725.9990234375V0H632.08642578125L620.6083984375 75.65234375Q590.56494140625 45.826171875 556.4345703125 26.391357421875Q522.30419921875 6.95654296875 481.173828125 -2.521728515625Q440.04345703125 -12 388 -12Z\"/>\n    <path transform=\"translate(9222.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H209.86767578125V408.3037109375H526.521484375V686.0869140625H660.47607421875V0H526.521484375V293.5224609375H209.86767578125V0Z\"/>\n    <path transform=\"translate(9938.00 718.09) scale(1 -1)\" d=\"M244.21728515625 0V571.3056640625H24.9130859375V686.0869140625H598.38916015625V571.3056640625H378.171875V0Z\"/>\n  </g></g></svg>\n",
+      "mark-compact-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Bluewater Freight\"><g transform=\"translate(0 -3)\"><path d=\"M3 14H28V24H3ZM36 14H61V24H36Z\" fill=\"#07131F\"/><path d=\"M28 14H36V24H28Z\" fill=\"#17608C\"/><path d=\"M18 24C18 42 24 52 32 59C40 52 46 42 46 24Z\" fill=\"#07131F\"/></g></svg>\n",
+      "mark-compact.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Bluewater Freight\"><g transform=\"translate(0 -3)\"><path d=\"M3 14H28V24H3ZM36 14H61V24H36Z\" fill=\"#E9F1F8\"/><path d=\"M28 14H36V24H28Z\" fill=\"#8FB6D6\"/><path d=\"M18 24C18 42 24 52 32 59C40 52 46 42 46 24Z\" fill=\"#E9F1F8\"/></g></svg>\n",
+      "mark-mono.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Bluewater Freight\"><g transform=\"translate(0 -3)\"><path d=\"M4 13H29V20H4ZM35 13H60V20H35Z\" fill=\"#E9F1F8\"/><path d=\"M20 20C20 40 26 52 32 58C38 52 44 40 44 20ZM27 20C27 37 29 45 32 50C35 45 37 37 37 20Z\" fill=\"#E9F1F8\" fill-rule=\"evenodd\"/><path d=\"M29 13H35V24H29Z\" fill=\"#E9F1F8\"/></g></svg>\n",
+      "mark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Bluewater Freight\"><g transform=\"translate(0 -3)\"><path d=\"M4 13H29V20H4ZM35 13H60V20H35Z\" fill=\"#07131F\"/><path d=\"M20 20C20 40 26 52 32 58C38 52 44 40 44 20ZM27 20C27 37 29 45 32 50C35 45 37 37 37 20Z\" fill=\"#07131F\" fill-rule=\"evenodd\"/><path d=\"M29 13H35V24H29Z\" fill=\"#17608C\"/></g></svg>\n",
+      "mark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Bluewater Freight\"><g transform=\"translate(0 -3)\"><path d=\"M4 13H29V20H4ZM35 13H60V20H35Z\" fill=\"#E9F1F8\"/><path d=\"M20 20C20 40 26 52 32 58C38 52 44 40 44 20ZM27 20C27 37 29 45 32 50C35 45 37 37 37 20Z\" fill=\"#E9F1F8\" fill-rule=\"evenodd\"/><path d=\"M29 13H35V24H29Z\" fill=\"#8FB6D6\"/></g></svg>\n",
+      "wordmark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 337.76 24\" width=\"337.76\" height=\"24\" role=\"img\" aria-label=\"Bluewater Freight\"><g transform=\"scale(0.031996) translate(0 0.00)\" fill=\"#07131F\">\n    <path transform=\"translate(20.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H453.5634765625Q508.43310546875 686.0869140625 551.911376953125 665.065185546875Q595.3896484375 644.04345703125 620.43310546875 606.04345703125Q645.4765625 568.04345703125 645.4765625 517.0869140625Q645.4765625 477.60888671875 630.43310546875 445.60888671875Q615.3896484375 413.60888671875 589.867919921875 392.2392578125Q564.34619140625 370.86962890625 532.3896484375 359.95654296875V355.95654296875Q570.302734375 347.95654296875 600.281005859375 325.5869140625Q630.25927734375 303.21728515625 647.302734375 268.695556640625Q664.34619140625 234.173828125 664.34619140625 188.7392578125Q664.34619140625 125.13037109375 635.911376953125 83.173828125Q607.4765625 41.21728515625 560.085205078125 20.608642578125Q512.69384765625 0 453.82421875 0ZM209.86767578125 113.12939453125H434.3037109375Q474.521484375 113.12939453125 500.478271484375 135.346923828125Q526.43505859375 157.564453125 526.43505859375 204.869140625Q526.43505859375 232.30419921875 515.630615234375 252.934814453125Q504.826171875 273.5654296875 482.80419921875 284.869873046875Q460.7822265625 296.17431640625 426.6513671875 296.17431640625H209.86767578125ZM209.86767578125 406.6083984375H417.34716796875Q446.73876953125 406.6083984375 466.825927734375 417.456298828125Q486.9130859375 428.30419921875 497.2392578125 447.0869140625Q507.5654296875 465.86962890625 507.5654296875 488.78271484375Q507.5654296875 531.82666015625 484.434814453125 552.587646484375Q461.30419921875 573.3486328125 424.04296875 573.3486328125H209.86767578125Z\"/>\n    <path transform=\"translate(709.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H209.86767578125V115.73779296875H554.2587890625V0Z\"/>\n    <path transform=\"translate(1228.00 718.09) scale(1 -1)\" d=\"M363.43359375 -12Q272.6513671875 -12 207.151611328125 17.152099609375Q141.65185546875 46.30419921875 106.869384765625 106.021484375Q72.0869140625 165.73876953125 72.0869140625 254.99951171875V686.0869140625H206.04150390625V258.9560546875Q206.04150390625 180.9990234375 247.041748046875 140.694580078125Q288.0419921875 100.39013671875 363.39013671875 100.39013671875Q438.73828125 100.39013671875 480.716796875 140.694580078125Q522.6953125 180.9990234375 522.6953125 258.9560546875V686.0869140625H656.64990234375V254.99951171875Q656.64990234375 165.73876953125 621.410888671875 106.021484375Q586.171875 46.30419921875 520.672119140625 17.152099609375Q455.17236328125 -12 363.43359375 -12Z\"/>\n    <path transform=\"translate(1937.00 718.09) scale(1 -1)\" d=\"M76.04345703125 0V686.0869140625H613.65087890625V572.740234375H209.998046875V406.9560546875H569.21630859375V293.91357421875H209.998046875V113.3466796875H619.6943359375V0Z\"/>\n    <path transform=\"translate(2591.00 718.09) scale(1 -1)\" d=\"M194.6962890625 0 9.78271484375 686.0869140625H151.78076171875L260.564453125 251.47509765625Q263.52099609375 241.56201171875 266.52099609375 224.10546875Q269.52099609375 206.64892578125 272.564453125 187.627197265625Q275.60791015625 168.60546875 277.6513671875 153.56201171875H282.60791015625Q284.60791015625 165.431640625 286.1513671875 179.366455078125Q287.69482421875 193.30126953125 290.19482421875 207.2578125Q292.69482421875 221.21435546875 294.716552734375 232.779541015625Q296.73828125 244.3447265625 297.78173828125 251.47509765625L398.86962890625 686.0869140625H568.0859375L669.34765625 251.47509765625Q672.30419921875 241.47509765625 675.325927734375 223.996826171875Q678.34765625 206.5185546875 681.39111328125 187.540283203125Q684.4345703125 168.56201171875 686.47802734375 153.56201171875H691.4345703125Q693.4345703125 164.5185546875 695.9345703125 177.97509765625Q698.4345703125 191.431640625 700.912841796875 204.909912109375Q703.39111328125 218.38818359375 706.369384765625 230.409912109375Q709.34765625 242.431640625 711.34765625 251.47509765625L819.95751953125 686.0869140625H946.21630859375L760.34619140625 0H607.26123046875L498.1298828125 444.4375Q495.17333984375 458.39404296875 491.651611328125 476.8505859375Q488.1298828125 495.30712890625 485.564697265625 513.785400390625Q482.99951171875 532.263671875 480.9560546875 546.22021484375H476.9560546875Q475.869140625 531.3505859375 473.32568359375 511.9375Q470.7822265625 492.5244140625 467.73876953125 474.546142578125Q464.6953125 456.56787109375 461.6953125 444.4375L353.5205078125 0Z\"/>\n    <path transform=\"translate(3491.00 718.09) scale(1 -1)\" d=\"M5.21728515625 0 271.52197265625 686.0869140625H439.5634765625L706.82470703125 0H561.783203125L507.9130859375 143.87060546875H197.08544921875L143.21533203125 0ZM238.302734375 255.78271484375H465.78271484375L398.34716796875 438.47998046875Q394.34716796875 448.56689453125 388.868896484375 464.132080078125Q383.390625 479.697265625 377.43408203125 498.218994140625Q371.4775390625 516.74072265625 365.52099609375 535.718994140625Q359.564453125 554.697265625 354.60791015625 569.65380859375H349.4775390625Q343.564453125 549.74072265625 335.1513671875 523.87109375Q326.73828125 498.00146484375 318.78173828125 474.936279296875Q310.8251953125 451.87109375 305.73828125 438.47998046875Z\"/>\n    <path transform=\"translate(4098.00 718.09) scale(1 -1)\" d=\"M244.21728515625 0V571.3056640625H24.9130859375V686.0869140625H598.38916015625V571.3056640625H378.171875V0Z\"/>\n    <path transform=\"translate(4701.00 718.09) scale(1 -1)\" d=\"M76.04345703125 0V686.0869140625H613.65087890625V572.740234375H209.998046875V406.9560546875H569.21630859375V293.91357421875H209.998046875V113.3466796875H619.6943359375V0Z\"/>\n    <path transform=\"translate(5355.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H439.955078125Q515.99853515625 686.0869140625 566.063720703125 659.86962890625Q616.12890625 633.65234375 641.17236328125 585.5654296875Q666.2158203125 537.478515625 666.2158203125 472.78271484375Q666.2158203125 405.826171875 636.17236328125 354.326171875Q606.12890625 302.826171875 548.34619140625 276.60888671875L690.0419921875 0H543.435546875L418.34814453125 253.95703125H209.86767578125V0ZM209.86767578125 364.869140625H427.99951171875Q476.95654296875 364.869140625 503.5654296875 393.499755859375Q530.17431640625 422.13037109375 530.17431640625 472.3916015625Q530.17431640625 504.8701171875 518.34814453125 527.087646484375Q506.52197265625 549.30517578125 483.9130859375 561.196533203125Q461.30419921875 573.087890625 427.99951171875 573.087890625H209.86767578125Z\"/>\n    <path transform=\"translate(6234.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H571.65087890625V572.740234375H209.86767578125V391.6083984375H535.1728515625V278.56591796875H209.86767578125V0Z\"/>\n    <path transform=\"translate(6826.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H439.955078125Q515.99853515625 686.0869140625 566.063720703125 659.86962890625Q616.12890625 633.65234375 641.17236328125 585.5654296875Q666.2158203125 537.478515625 666.2158203125 472.78271484375Q666.2158203125 405.826171875 636.17236328125 354.326171875Q606.12890625 302.826171875 548.34619140625 276.60888671875L690.0419921875 0H543.435546875L418.34814453125 253.95703125H209.86767578125V0ZM209.86767578125 364.869140625H427.99951171875Q476.95654296875 364.869140625 503.5654296875 393.499755859375Q530.17431640625 422.13037109375 530.17431640625 472.3916015625Q530.17431640625 504.8701171875 518.34814453125 527.087646484375Q506.52197265625 549.30517578125 483.9130859375 561.196533203125Q461.30419921875 573.087890625 427.99951171875 573.087890625H209.86767578125Z\"/>\n    <path transform=\"translate(7526.00 718.09) scale(1 -1)\" d=\"M76.04345703125 0V686.0869140625H613.65087890625V572.740234375H209.998046875V406.9560546875H569.21630859375V293.91357421875H209.998046875V113.3466796875H619.6943359375V0Z\"/>\n    <path transform=\"translate(8180.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H209.86767578125V0Z\"/>\n    <path transform=\"translate(8446.00 718.09) scale(1 -1)\" d=\"M388 -12Q228.43505859375 -12 140.543701171875 73.695556640625Q52.65234375 159.39111328125 52.65234375 343.04345703125Q52.65234375 463.9130859375 94.260986328125 542.434814453125Q135.86962890625 620.95654296875 214.608642578125 659.521728515625Q293.34765625 698.0869140625 403.73876953125 698.0869140625Q469.99951171875 698.0869140625 528.238525390625 683.021728515625Q586.4775390625 667.95654296875 631.1513671875 637.36962890625Q675.8251953125 606.78271484375 700.912109375 560.65234375Q725.9990234375 514.52197265625 725.9990234375 451.43505859375H588.65283203125Q588.65283203125 483.95703125 574.32666015625 509.131103515625Q560.00048828125 534.30517578125 534.826416015625 551.587890625Q509.65234375 568.87060546875 477.065185546875 577.28369140625Q444.47802734375 585.69677734375 407.9560546875 585.69677734375Q353.6513671875 585.69677734375 312.651123046875 571.37060546875Q271.65087890625 557.04443359375 244.49853515625 527.913818359375Q217.34619140625 498.783203125 203.998291015625 455.43505859375Q190.650390625 412.0869140625 190.650390625 353.99951171875V331.130859375Q190.650390625 251.47802734375 213.411376953125 200.195068359375Q236.17236328125 148.912109375 282.1943359375 124.651123046875Q328.21630859375 100.39013671875 396.4775390625 100.39013671875Q454.4345703125 100.39013671875 498.28271484375 118.064208984375Q542.130859375 135.73828125 567.304931640625 169.608154296875Q592.47900390625 203.47802734375 592.47900390625 252.43505859375V259.3046875H376.216796875V368.6953125H725.9990234375V0H632.08642578125L620.6083984375 75.65234375Q590.56494140625 45.826171875 556.4345703125 26.391357421875Q522.30419921875 6.95654296875 481.173828125 -2.521728515625Q440.04345703125 -12 388 -12Z\"/>\n    <path transform=\"translate(9222.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H209.86767578125V408.3037109375H526.521484375V686.0869140625H660.47607421875V0H526.521484375V293.5224609375H209.86767578125V0Z\"/>\n    <path transform=\"translate(9938.00 718.09) scale(1 -1)\" d=\"M244.21728515625 0V571.3056640625H24.9130859375V686.0869140625H598.38916015625V571.3056640625H378.171875V0Z\"/>\n  </g></svg>\n",
+      "wordmark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 337.76 24\" width=\"337.76\" height=\"24\" role=\"img\" aria-label=\"Bluewater Freight\"><g transform=\"scale(0.031996) translate(0 0.00)\" fill=\"#E9F1F8\">\n    <path transform=\"translate(20.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H453.5634765625Q508.43310546875 686.0869140625 551.911376953125 665.065185546875Q595.3896484375 644.04345703125 620.43310546875 606.04345703125Q645.4765625 568.04345703125 645.4765625 517.0869140625Q645.4765625 477.60888671875 630.43310546875 445.60888671875Q615.3896484375 413.60888671875 589.867919921875 392.2392578125Q564.34619140625 370.86962890625 532.3896484375 359.95654296875V355.95654296875Q570.302734375 347.95654296875 600.281005859375 325.5869140625Q630.25927734375 303.21728515625 647.302734375 268.695556640625Q664.34619140625 234.173828125 664.34619140625 188.7392578125Q664.34619140625 125.13037109375 635.911376953125 83.173828125Q607.4765625 41.21728515625 560.085205078125 20.608642578125Q512.69384765625 0 453.82421875 0ZM209.86767578125 113.12939453125H434.3037109375Q474.521484375 113.12939453125 500.478271484375 135.346923828125Q526.43505859375 157.564453125 526.43505859375 204.869140625Q526.43505859375 232.30419921875 515.630615234375 252.934814453125Q504.826171875 273.5654296875 482.80419921875 284.869873046875Q460.7822265625 296.17431640625 426.6513671875 296.17431640625H209.86767578125ZM209.86767578125 406.6083984375H417.34716796875Q446.73876953125 406.6083984375 466.825927734375 417.456298828125Q486.9130859375 428.30419921875 497.2392578125 447.0869140625Q507.5654296875 465.86962890625 507.5654296875 488.78271484375Q507.5654296875 531.82666015625 484.434814453125 552.587646484375Q461.30419921875 573.3486328125 424.04296875 573.3486328125H209.86767578125Z\"/>\n    <path transform=\"translate(709.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H209.86767578125V115.73779296875H554.2587890625V0Z\"/>\n    <path transform=\"translate(1228.00 718.09) scale(1 -1)\" d=\"M363.43359375 -12Q272.6513671875 -12 207.151611328125 17.152099609375Q141.65185546875 46.30419921875 106.869384765625 106.021484375Q72.0869140625 165.73876953125 72.0869140625 254.99951171875V686.0869140625H206.04150390625V258.9560546875Q206.04150390625 180.9990234375 247.041748046875 140.694580078125Q288.0419921875 100.39013671875 363.39013671875 100.39013671875Q438.73828125 100.39013671875 480.716796875 140.694580078125Q522.6953125 180.9990234375 522.6953125 258.9560546875V686.0869140625H656.64990234375V254.99951171875Q656.64990234375 165.73876953125 621.410888671875 106.021484375Q586.171875 46.30419921875 520.672119140625 17.152099609375Q455.17236328125 -12 363.43359375 -12Z\"/>\n    <path transform=\"translate(1937.00 718.09) scale(1 -1)\" d=\"M76.04345703125 0V686.0869140625H613.65087890625V572.740234375H209.998046875V406.9560546875H569.21630859375V293.91357421875H209.998046875V113.3466796875H619.6943359375V0Z\"/>\n    <path transform=\"translate(2591.00 718.09) scale(1 -1)\" d=\"M194.6962890625 0 9.78271484375 686.0869140625H151.78076171875L260.564453125 251.47509765625Q263.52099609375 241.56201171875 266.52099609375 224.10546875Q269.52099609375 206.64892578125 272.564453125 187.627197265625Q275.60791015625 168.60546875 277.6513671875 153.56201171875H282.60791015625Q284.60791015625 165.431640625 286.1513671875 179.366455078125Q287.69482421875 193.30126953125 290.19482421875 207.2578125Q292.69482421875 221.21435546875 294.716552734375 232.779541015625Q296.73828125 244.3447265625 297.78173828125 251.47509765625L398.86962890625 686.0869140625H568.0859375L669.34765625 251.47509765625Q672.30419921875 241.47509765625 675.325927734375 223.996826171875Q678.34765625 206.5185546875 681.39111328125 187.540283203125Q684.4345703125 168.56201171875 686.47802734375 153.56201171875H691.4345703125Q693.4345703125 164.5185546875 695.9345703125 177.97509765625Q698.4345703125 191.431640625 700.912841796875 204.909912109375Q703.39111328125 218.38818359375 706.369384765625 230.409912109375Q709.34765625 242.431640625 711.34765625 251.47509765625L819.95751953125 686.0869140625H946.21630859375L760.34619140625 0H607.26123046875L498.1298828125 444.4375Q495.17333984375 458.39404296875 491.651611328125 476.8505859375Q488.1298828125 495.30712890625 485.564697265625 513.785400390625Q482.99951171875 532.263671875 480.9560546875 546.22021484375H476.9560546875Q475.869140625 531.3505859375 473.32568359375 511.9375Q470.7822265625 492.5244140625 467.73876953125 474.546142578125Q464.6953125 456.56787109375 461.6953125 444.4375L353.5205078125 0Z\"/>\n    <path transform=\"translate(3491.00 718.09) scale(1 -1)\" d=\"M5.21728515625 0 271.52197265625 686.0869140625H439.5634765625L706.82470703125 0H561.783203125L507.9130859375 143.87060546875H197.08544921875L143.21533203125 0ZM238.302734375 255.78271484375H465.78271484375L398.34716796875 438.47998046875Q394.34716796875 448.56689453125 388.868896484375 464.132080078125Q383.390625 479.697265625 377.43408203125 498.218994140625Q371.4775390625 516.74072265625 365.52099609375 535.718994140625Q359.564453125 554.697265625 354.60791015625 569.65380859375H349.4775390625Q343.564453125 549.74072265625 335.1513671875 523.87109375Q326.73828125 498.00146484375 318.78173828125 474.936279296875Q310.8251953125 451.87109375 305.73828125 438.47998046875Z\"/>\n    <path transform=\"translate(4098.00 718.09) scale(1 -1)\" d=\"M244.21728515625 0V571.3056640625H24.9130859375V686.0869140625H598.38916015625V571.3056640625H378.171875V0Z\"/>\n    <path transform=\"translate(4701.00 718.09) scale(1 -1)\" d=\"M76.04345703125 0V686.0869140625H613.65087890625V572.740234375H209.998046875V406.9560546875H569.21630859375V293.91357421875H209.998046875V113.3466796875H619.6943359375V0Z\"/>\n    <path transform=\"translate(5355.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H439.955078125Q515.99853515625 686.0869140625 566.063720703125 659.86962890625Q616.12890625 633.65234375 641.17236328125 585.5654296875Q666.2158203125 537.478515625 666.2158203125 472.78271484375Q666.2158203125 405.826171875 636.17236328125 354.326171875Q606.12890625 302.826171875 548.34619140625 276.60888671875L690.0419921875 0H543.435546875L418.34814453125 253.95703125H209.86767578125V0ZM209.86767578125 364.869140625H427.99951171875Q476.95654296875 364.869140625 503.5654296875 393.499755859375Q530.17431640625 422.13037109375 530.17431640625 472.3916015625Q530.17431640625 504.8701171875 518.34814453125 527.087646484375Q506.52197265625 549.30517578125 483.9130859375 561.196533203125Q461.30419921875 573.087890625 427.99951171875 573.087890625H209.86767578125Z\"/>\n    <path transform=\"translate(6234.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H571.65087890625V572.740234375H209.86767578125V391.6083984375H535.1728515625V278.56591796875H209.86767578125V0Z\"/>\n    <path transform=\"translate(6826.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H439.955078125Q515.99853515625 686.0869140625 566.063720703125 659.86962890625Q616.12890625 633.65234375 641.17236328125 585.5654296875Q666.2158203125 537.478515625 666.2158203125 472.78271484375Q666.2158203125 405.826171875 636.17236328125 354.326171875Q606.12890625 302.826171875 548.34619140625 276.60888671875L690.0419921875 0H543.435546875L418.34814453125 253.95703125H209.86767578125V0ZM209.86767578125 364.869140625H427.99951171875Q476.95654296875 364.869140625 503.5654296875 393.499755859375Q530.17431640625 422.13037109375 530.17431640625 472.3916015625Q530.17431640625 504.8701171875 518.34814453125 527.087646484375Q506.52197265625 549.30517578125 483.9130859375 561.196533203125Q461.30419921875 573.087890625 427.99951171875 573.087890625H209.86767578125Z\"/>\n    <path transform=\"translate(7526.00 718.09) scale(1 -1)\" d=\"M76.04345703125 0V686.0869140625H613.65087890625V572.740234375H209.998046875V406.9560546875H569.21630859375V293.91357421875H209.998046875V113.3466796875H619.6943359375V0Z\"/>\n    <path transform=\"translate(8180.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H209.86767578125V0Z\"/>\n    <path transform=\"translate(8446.00 718.09) scale(1 -1)\" d=\"M388 -12Q228.43505859375 -12 140.543701171875 73.695556640625Q52.65234375 159.39111328125 52.65234375 343.04345703125Q52.65234375 463.9130859375 94.260986328125 542.434814453125Q135.86962890625 620.95654296875 214.608642578125 659.521728515625Q293.34765625 698.0869140625 403.73876953125 698.0869140625Q469.99951171875 698.0869140625 528.238525390625 683.021728515625Q586.4775390625 667.95654296875 631.1513671875 637.36962890625Q675.8251953125 606.78271484375 700.912109375 560.65234375Q725.9990234375 514.52197265625 725.9990234375 451.43505859375H588.65283203125Q588.65283203125 483.95703125 574.32666015625 509.131103515625Q560.00048828125 534.30517578125 534.826416015625 551.587890625Q509.65234375 568.87060546875 477.065185546875 577.28369140625Q444.47802734375 585.69677734375 407.9560546875 585.69677734375Q353.6513671875 585.69677734375 312.651123046875 571.37060546875Q271.65087890625 557.04443359375 244.49853515625 527.913818359375Q217.34619140625 498.783203125 203.998291015625 455.43505859375Q190.650390625 412.0869140625 190.650390625 353.99951171875V331.130859375Q190.650390625 251.47802734375 213.411376953125 200.195068359375Q236.17236328125 148.912109375 282.1943359375 124.651123046875Q328.21630859375 100.39013671875 396.4775390625 100.39013671875Q454.4345703125 100.39013671875 498.28271484375 118.064208984375Q542.130859375 135.73828125 567.304931640625 169.608154296875Q592.47900390625 203.47802734375 592.47900390625 252.43505859375V259.3046875H376.216796875V368.6953125H725.9990234375V0H632.08642578125L620.6083984375 75.65234375Q590.56494140625 45.826171875 556.4345703125 26.391357421875Q522.30419921875 6.95654296875 481.173828125 -2.521728515625Q440.04345703125 -12 388 -12Z\"/>\n    <path transform=\"translate(9222.00 718.09) scale(1 -1)\" d=\"M75.9130859375 0V686.0869140625H209.86767578125V408.3037109375H526.521484375V686.0869140625H660.47607421875V0H526.521484375V293.5224609375H209.86767578125V0Z\"/>\n    <path transform=\"translate(9938.00 718.09) scale(1 -1)\" d=\"M244.21728515625 0V571.3056640625H24.9130859375V686.0869140625H598.38916015625V571.3056640625H378.171875V0Z\"/>\n  </g></svg>\n"
+    },
+    "castSvgs": {
+      "arc.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Arc companion mark\">\n  <path d=\"M12 44a20 20 0 0 1 40 0h-8a12 12 0 0 0-24 0h-8z\" fill=\"#E9F1F8\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "beacon.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Beacon companion mark\">\n  <path d=\"M32 8L46 22L32 36L18 22Z M10 46H54V54H10Z\" fill=\"#E9F1F8\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "beam.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Beam companion mark\">\n  <path d=\"M14 14l36 36-6 6L8 20z\" fill=\"#E9F1F8\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "buoy.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Buoy companion mark\">\n  <path d=\"M8 46H56V52H8Z M28 12H36L44 46H20Z\" fill=\"#E9F1F8\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "ridge.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Ridge companion mark\">\n  <path d=\"M6 46H58V52H6Z M8 44L22 22L34 36L46 18L56 44Z\" fill=\"#E9F1F8\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "slab.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Slab companion mark\">\n  <path d=\"M10 40h44v8H10z\" fill=\"#E9F1F8\" fill-rule=\"evenodd\"/>\n</svg>\n"
+    },
+    "boardNote": "Board verified at 3000x2250 WebP <= 750KB; historical Playwright/photographic boards retain their custom visual composition."
+  }
+}

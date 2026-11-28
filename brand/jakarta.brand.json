@@ -1,0 +1,697 @@
+{
+  "name": "Jakarta",
+  "slug": "jakarta",
+  "namespace": "--jk-",
+  "case": "11",
+  "polarity": "dual",
+  "collection": "press",
+  "fonts": {
+    "display": "Plus Jakarta Sans",
+    "reading": "Plus Jakarta Sans",
+    "mono": "SF Mono"
+  },
+  "primitives": [
+    {
+      "name": "kertas",
+      "value": "#F7F4EE",
+      "role": "Warm paper ground"
+    },
+    {
+      "name": "kapur",
+      "value": "#FFFFFF",
+      "role": "Raised card surface"
+    },
+    {
+      "name": "tinta",
+      "value": "#1B2126",
+      "role": "Primary civic ink"
+    },
+    {
+      "name": "hitam",
+      "value": "#000000",
+      "role": "Pure black"
+    },
+    {
+      "name": "kabut",
+      "value": "#EDE8DE",
+      "role": "Sunken paper surface"
+    },
+    {
+      "name": "garis",
+      "value": "#DAD4C9",
+      "role": "Hairline divider"
+    },
+    {
+      "name": "langit-100",
+      "value": "#2830D0",
+      "role": "Langit Senayan — night, links, focus"
+    },
+    {
+      "name": "langit-200",
+      "value": "#454CE3",
+      "role": "Langit Senayan 200"
+    },
+    {
+      "name": "langit-300",
+      "value": "#656CF2",
+      "role": "Langit Senayan 300"
+    },
+    {
+      "name": "langit-400",
+      "value": "#858BF9",
+      "role": "Langit Senayan 400"
+    },
+    {
+      "name": "laut-100",
+      "value": "#148BCD",
+      "role": "Laut Sunda — transit, information"
+    },
+    {
+      "name": "laut-200",
+      "value": "#46A8DB",
+      "role": "Laut Sunda 200"
+    },
+    {
+      "name": "laut-300",
+      "value": "#7AC5EA",
+      "role": "Laut Sunda 300"
+    },
+    {
+      "name": "laut-400",
+      "value": "#A6DEF7",
+      "role": "Laut Sunda 400"
+    },
+    {
+      "name": "menteng-100",
+      "value": "#F53D3F",
+      "role": "Merah Menteng — alert, closure"
+    },
+    {
+      "name": "menteng-200",
+      "value": "#FF6162",
+      "role": "Merah Menteng 200"
+    },
+    {
+      "name": "menteng-300",
+      "value": "#FF9192",
+      "role": "Merah Menteng 300"
+    },
+    {
+      "name": "menteng-400",
+      "value": "#FEA8A9",
+      "role": "Merah Menteng 400"
+    },
+    {
+      "name": "senja-100",
+      "value": "#F7481B",
+      "role": "Senja Palmerah — primary civic accent"
+    },
+    {
+      "name": "senja-200",
+      "value": "#FF663E",
+      "role": "Senja Palmerah 200"
+    },
+    {
+      "name": "senja-300",
+      "value": "#FF9275",
+      "role": "Senja Palmerah 300"
+    },
+    {
+      "name": "senja-400",
+      "value": "#FFB19D",
+      "role": "Senja Palmerah 400"
+    },
+    {
+      "name": "aspal-100",
+      "value": "#323941",
+      "role": "Aspal Sudirman 100"
+    },
+    {
+      "name": "aspal-200",
+      "value": "#515B67",
+      "role": "Aspal Sudirman — muted text"
+    },
+    {
+      "name": "aspal-300",
+      "value": "#6E7884",
+      "role": "Aspal Sudirman — faint text, strong rule"
+    },
+    {
+      "name": "aspal-400",
+      "value": "#8995A3",
+      "role": "Aspal Sudirman 400"
+    },
+    {
+      "name": "kebayoran-100",
+      "value": "#FCD260",
+      "role": "Terang Kebayoran — heritage, highlight field"
+    },
+    {
+      "name": "kebayoran-200",
+      "value": "#FDDE8B",
+      "role": "Terang Kebayoran 200"
+    },
+    {
+      "name": "kebayoran-300",
+      "value": "#FDE9B2",
+      "role": "Terang Kebayoran 300"
+    },
+    {
+      "name": "kebayoran-400",
+      "value": "#FFF2D2",
+      "role": "Terang Kebayoran 400"
+    },
+    {
+      "name": "daun-100",
+      "value": "#00A062",
+      "role": "Menteng Daun — park, sustainability"
+    },
+    {
+      "name": "daun-200",
+      "value": "#2DB26C",
+      "role": "Menteng Daun 200"
+    },
+    {
+      "name": "daun-300",
+      "value": "#6BCB7A",
+      "role": "Menteng Daun 300"
+    },
+    {
+      "name": "daun-400",
+      "value": "#A1E086",
+      "role": "Menteng Daun 400"
+    },
+    {
+      "name": "ancol-100",
+      "value": "#9378F9",
+      "role": "Sinar Ancol — leisure, events"
+    },
+    {
+      "name": "ancol-200",
+      "value": "#AE9BFA",
+      "role": "Sinar Ancol 200"
+    },
+    {
+      "name": "ancol-300",
+      "value": "#C8BDFB",
+      "role": "Sinar Ancol 300"
+    },
+    {
+      "name": "ancol-400",
+      "value": "#DAD4FC",
+      "role": "Sinar Ancol 400"
+    },
+    {
+      "name": "doger-100",
+      "value": "#F194AF",
+      "role": "Doger Mayestik — youth, culture surface"
+    },
+    {
+      "name": "doger-200",
+      "value": "#F4ADC2",
+      "role": "Doger Mayestik 200"
+    },
+    {
+      "name": "doger-300",
+      "value": "#F7C3D3",
+      "role": "Doger Mayestik 300"
+    },
+    {
+      "name": "doger-400",
+      "value": "#F9D7E3",
+      "role": "Doger Mayestik 400"
+    },
+    {
+      "name": "malam-000",
+      "value": "#0E1215",
+      "role": "Night sunken surface"
+    },
+    {
+      "name": "malam-100",
+      "value": "#14181C",
+      "role": "Night page surface"
+    },
+    {
+      "name": "malam-200",
+      "value": "#1D2329",
+      "role": "Night raised card"
+    },
+    {
+      "name": "malam-300",
+      "value": "#2C343B",
+      "role": "Night divider rule"
+    }
+  ],
+  "synthesis": {
+    "essence": "Bergerak Menuju Era Baru Jakarta — HUT ke–499.",
+    "oneSentence": "A city identity for Jakarta’s 499th year: one stroke that turns a corner, nine district ramps named after Jakarta places, and an audit that publishes the six pairs that fail.",
+    "surface": "enamel + vinyl + one orange",
+    "material": "enamel + vinyl + one orange",
+    "edge": "1px hairline",
+    "track": "constructed"
+  },
+  "mark": {
+    "geometry": "single stroke junction + stop",
+    "wordmark": "JAKARTA"
+  },
+  "overrides": {
+    "reason": "Retrofitted v7.0 case (jakarta) — preserves exact shipped marks, CSS scopes, token schema, and editorial DESIGN.md without redesign.",
+    "deviations": [
+      "hand-tuned brand SVGs & wordmarks preserved from shipped case",
+      "6-mark companion cast SVGs preserved",
+      "shipped DESIGN.md narrative & contrast/CVD tables preserved",
+      "legacy token schema & multi-layer CSS preserved without redesign",
+      "canonical tokens.json lives in src/features/<slug>/ only (no public copy)"
+    ],
+    "skipGeneratedFields": true,
+    "skipBrandkitHtml": false,
+    "publicTokensCopy": false,
+    "tokensJson": {
+      "meta": {
+        "name": "Jakarta",
+        "version": "1.1.0",
+        "year": 2026,
+        "case": "Case 11",
+        "namespace": "--jk-",
+        "archetype": "multi-ramp",
+        "primaryAccent": "senja-100",
+        "essence": "Bergerak Menuju Era Baru Jakarta — HUT ke–499.",
+        "promise": "A city identity built for junctions, transit signage, and nine districts without promoting one colour above the others.",
+        "family": "wayfinding-stroke",
+        "track": "constructed",
+        "gate": "v3.7",
+        "oneSentence": "A city identity for Jakarta’s 499th year: one stroke that turns a corner, nine district ramps named after Jakarta places, and an audit that publishes the six pairs that fail.",
+        "slug": "jakarta",
+        "polarity": "dual",
+        "legacy": true
+      },
+      "theme": {
+        "family": "wayfinding-stroke",
+        "material": "enamel + vinyl + one orange",
+        "edge": "1px hairline",
+        "offset": "0",
+        "stroke": "100 units (1S)",
+        "tile": "none",
+        "radius": "8px",
+        "ring": "2px langit-100",
+        "density": "civic",
+        "label": "600 caps 0.16em",
+        "field-recipe": "hard-stop-bands",
+        "mark-form": "single stroke junction + stop"
+      },
+      "sections": [
+        "idea",
+        "mark",
+        "palette",
+        "type",
+        "apps",
+        "tokens",
+        "audit"
+      ],
+      "primitives": [
+        {
+          "name": "kertas",
+          "value": "#F7F4EE",
+          "role": "Warm paper ground"
+        },
+        {
+          "name": "kapur",
+          "value": "#FFFFFF",
+          "role": "Raised card surface"
+        },
+        {
+          "name": "tinta",
+          "value": "#1B2126",
+          "role": "Primary civic ink"
+        },
+        {
+          "name": "hitam",
+          "value": "#000000",
+          "role": "Pure black"
+        },
+        {
+          "name": "kabut",
+          "value": "#EDE8DE",
+          "role": "Sunken paper surface"
+        },
+        {
+          "name": "garis",
+          "value": "#DAD4C9",
+          "role": "Hairline divider"
+        },
+        {
+          "name": "langit-100",
+          "value": "#2830D0",
+          "role": "Langit Senayan — night, links, focus"
+        },
+        {
+          "name": "langit-200",
+          "value": "#454CE3",
+          "role": "Langit Senayan 200"
+        },
+        {
+          "name": "langit-300",
+          "value": "#656CF2",
+          "role": "Langit Senayan 300"
+        },
+        {
+          "name": "langit-400",
+          "value": "#858BF9",
+          "role": "Langit Senayan 400"
+        },
+        {
+          "name": "laut-100",
+          "value": "#148BCD",
+          "role": "Laut Sunda — transit, information"
+        },
+        {
+          "name": "laut-200",
+          "value": "#46A8DB",
+          "role": "Laut Sunda 200"
+        },
+        {
+          "name": "laut-300",
+          "value": "#7AC5EA",
+          "role": "Laut Sunda 300"
+        },
+        {
+          "name": "laut-400",
+          "value": "#A6DEF7",
+          "role": "Laut Sunda 400"
+        },
+        {
+          "name": "menteng-100",
+          "value": "#F53D3F",
+          "role": "Merah Menteng — alert, closure"
+        },
+        {
+          "name": "menteng-200",
+          "value": "#FF6162",
+          "role": "Merah Menteng 200"
+        },
+        {
+          "name": "menteng-300",
+          "value": "#FF9192",
+          "role": "Merah Menteng 300"
+        },
+        {
+          "name": "menteng-400",
+          "value": "#FEA8A9",
+          "role": "Merah Menteng 400"
+        },
+        {
+          "name": "senja-100",
+          "value": "#F7481B",
+          "role": "Senja Palmerah — primary civic accent"
+        },
+        {
+          "name": "senja-200",
+          "value": "#FF663E",
+          "role": "Senja Palmerah 200"
+        },
+        {
+          "name": "senja-300",
+          "value": "#FF9275",
+          "role": "Senja Palmerah 300"
+        },
+        {
+          "name": "senja-400",
+          "value": "#FFB19D",
+          "role": "Senja Palmerah 400"
+        },
+        {
+          "name": "aspal-100",
+          "value": "#323941",
+          "role": "Aspal Sudirman 100"
+        },
+        {
+          "name": "aspal-200",
+          "value": "#515B67",
+          "role": "Aspal Sudirman — muted text"
+        },
+        {
+          "name": "aspal-300",
+          "value": "#6E7884",
+          "role": "Aspal Sudirman — faint text, strong rule"
+        },
+        {
+          "name": "aspal-400",
+          "value": "#8995A3",
+          "role": "Aspal Sudirman 400"
+        },
+        {
+          "name": "kebayoran-100",
+          "value": "#FCD260",
+          "role": "Terang Kebayoran — heritage, highlight field"
+        },
+        {
+          "name": "kebayoran-200",
+          "value": "#FDDE8B",
+          "role": "Terang Kebayoran 200"
+        },
+        {
+          "name": "kebayoran-300",
+          "value": "#FDE9B2",
+          "role": "Terang Kebayoran 300"
+        },
+        {
+          "name": "kebayoran-400",
+          "value": "#FFF2D2",
+          "role": "Terang Kebayoran 400"
+        },
+        {
+          "name": "daun-100",
+          "value": "#00A062",
+          "role": "Menteng Daun — park, sustainability"
+        },
+        {
+          "name": "daun-200",
+          "value": "#2DB26C",
+          "role": "Menteng Daun 200"
+        },
+        {
+          "name": "daun-300",
+          "value": "#6BCB7A",
+          "role": "Menteng Daun 300"
+        },
+        {
+          "name": "daun-400",
+          "value": "#A1E086",
+          "role": "Menteng Daun 400"
+        },
+        {
+          "name": "ancol-100",
+          "value": "#9378F9",
+          "role": "Sinar Ancol — leisure, events"
+        },
+        {
+          "name": "ancol-200",
+          "value": "#AE9BFA",
+          "role": "Sinar Ancol 200"
+        },
+        {
+          "name": "ancol-300",
+          "value": "#C8BDFB",
+          "role": "Sinar Ancol 300"
+        },
+        {
+          "name": "ancol-400",
+          "value": "#DAD4FC",
+          "role": "Sinar Ancol 400"
+        },
+        {
+          "name": "doger-100",
+          "value": "#F194AF",
+          "role": "Doger Mayestik — youth, culture surface"
+        },
+        {
+          "name": "doger-200",
+          "value": "#F4ADC2",
+          "role": "Doger Mayestik 200"
+        },
+        {
+          "name": "doger-300",
+          "value": "#F7C3D3",
+          "role": "Doger Mayestik 300"
+        },
+        {
+          "name": "doger-400",
+          "value": "#F9D7E3",
+          "role": "Doger Mayestik 400"
+        },
+        {
+          "name": "malam-000",
+          "value": "#0E1215",
+          "role": "Night sunken surface"
+        },
+        {
+          "name": "malam-100",
+          "value": "#14181C",
+          "role": "Night page surface"
+        },
+        {
+          "name": "malam-200",
+          "value": "#1D2329",
+          "role": "Night raised card"
+        },
+        {
+          "name": "malam-300",
+          "value": "#2C343B",
+          "role": "Night divider rule"
+        }
+      ],
+      "type": [
+        {
+          "name": "font-display",
+          "value": "'Plus Jakarta Sans', system-ui, sans-serif",
+          "size": "104px",
+          "weight": 800
+        },
+        {
+          "name": "font-reading",
+          "value": "'Plus Jakarta Sans', system-ui, sans-serif",
+          "size": "16.5px",
+          "weight": 400
+        },
+        {
+          "name": "font-mono",
+          "value": "ui-monospace, 'SF Mono', SFMono-Regular, Menlo, monospace",
+          "size": "11.5px",
+          "weight": 600
+        }
+      ],
+      "contrast": [
+        {
+          "label": "tinta on kertas (body)",
+          "fg": "#1B2126",
+          "bg": "#F7F4EE",
+          "ratio": 14.8
+        },
+        {
+          "label": "aspal-100 on kertas",
+          "fg": "#323941",
+          "bg": "#F7F4EE",
+          "ratio": 10.64
+        },
+        {
+          "label": "langit-100 on kertas",
+          "fg": "#2830D0",
+          "bg": "#F7F4EE",
+          "ratio": 7.89
+        },
+        {
+          "label": "aspal-200 on kertas (text-muted)",
+          "fg": "#515B67",
+          "bg": "#F7F4EE",
+          "ratio": 6.29
+        },
+        {
+          "label": "tinta on senja-100 (button ink on accent)",
+          "fg": "#1B2126",
+          "bg": "#F7481B",
+          "ratio": 4.56
+        },
+        {
+          "label": "kertas on malam-100 (night body)",
+          "fg": "#F7F4EE",
+          "bg": "#14181C",
+          "ratio": 16.25
+        },
+        {
+          "label": "aspal-300 on kertas (text-faint — 24px+ only)",
+          "fg": "#6E7884",
+          "bg": "#F7F4EE",
+          "ratio": 4.09
+        },
+        {
+          "label": "laut-100 on kertas (transit — graphic/dot only)",
+          "fg": "#148BCD",
+          "bg": "#F7F4EE",
+          "ratio": 3.41
+        },
+        {
+          "label": "menteng-100 on kertas (alert — field only)",
+          "fg": "#F53D3F",
+          "bg": "#F7F4EE",
+          "ratio": 3.4
+        },
+        {
+          "label": "senja-100 on kertas (accent — rule/band/24px only)",
+          "fg": "#F7481B",
+          "bg": "#F7F4EE",
+          "ratio": 3.24
+        },
+        {
+          "label": "daun-100 on kertas (park — graphic/24px only)",
+          "fg": "#00A062",
+          "bg": "#F7F4EE",
+          "ratio": 3.08
+        },
+        {
+          "label": "ancol-100 on kertas (leisure — graphic/24px only)",
+          "fg": "#9378F9",
+          "bg": "#F7F4EE",
+          "ratio": 3.04
+        },
+        {
+          "label": "doger-100 on kertas (digital — surface only)",
+          "fg": "#F194AF",
+          "bg": "#F7F4EE",
+          "ratio": 1.99
+        },
+        {
+          "label": "kebayoran-100 on kertas (heritage — surface only)",
+          "fg": "#FCD260",
+          "bg": "#F7F4EE",
+          "ratio": 1.32
+        }
+      ],
+      "radius": {
+        "none": "0px",
+        "xs": "2px",
+        "sm": "8px",
+        "lg": "18px",
+        "pill": "999px"
+      },
+      "space": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        48,
+        64,
+        96,
+        128,
+        176
+      ]
+    },
+    "tokensCss": "/* Jakarta — token layer, v1.0.\n *\n * Generated in the design-system workspace by `build-tokens.mjs` from\n * `tokens.json`, then scoped for the portfolio: `.jk-scope` holds the primitives\n * and the light semantic layer, and `html[data-jk='night'] .jk-scope` swaps the\n * semantic layer only. Primitives are identical in both scopes — that is what\n * makes night a scope and not a second palette.\n *\n * 46 primitives · 21 semantic roles · nine district ramps · eleven type roles.\n */\n\n/* One family, variable, self-hosted. The case does not depend on the network or\n   on the OS having a Jakarta typeface installed. */\n@font-face {\n  font-family: 'Plus Jakarta Sans';\n  src: url('/fonts/plus-jakarta-sans-var.woff2') format('woff2-variations');\n  font-weight: 200 800;\n  font-style: normal;\n  font-display: swap;\n}\n\n.jk-scope {\n  /* ── 1 · primitive — the material, named once. Places, not hues. ───────── */\n  --jk-kertas: #F7F4EE;\n  --jk-kapur: #FFFFFF;\n  --jk-tinta: #1B2126;\n  --jk-hitam: #000000;\n  --jk-kabut: #EDE8DE;\n  --jk-garis: #DAD4C9;\n  --jk-langit-100: #2830D0;\n  --jk-langit-200: #454CE3;\n  --jk-langit-300: #656CF2;\n  --jk-langit-400: #858BF9;\n  --jk-laut-100: #148BCD;\n  --jk-laut-200: #46A8DB;\n  --jk-laut-300: #7AC5EA;\n  --jk-laut-400: #A6DEF7;\n  --jk-menteng-100: #F53D3F;\n  --jk-menteng-200: #FF6162;\n  --jk-menteng-300: #FF9192;\n  --jk-menteng-400: #FEA8A9;\n  --jk-senja-100: #F7481B;\n  --jk-senja-200: #FF663E;\n  --jk-senja-300: #FF9275;\n  --jk-senja-400: #FFB19D;\n  --jk-aspal-100: #323941;\n  --jk-aspal-200: #515B67;\n  --jk-aspal-300: #6E7884;\n  --jk-aspal-400: #8995A3;\n  --jk-kebayoran-100: #FCD260;\n  --jk-kebayoran-200: #FDDE8B;\n  --jk-kebayoran-300: #FDE9B2;\n  --jk-kebayoran-400: #FFF2D2;\n  --jk-daun-100: #00A062;\n  --jk-daun-200: #2DB26C;\n  --jk-daun-300: #6BCB7A;\n  --jk-daun-400: #A1E086;\n  --jk-ancol-100: #9378F9;\n  --jk-ancol-200: #AE9BFA;\n  --jk-ancol-300: #C8BDFB;\n  --jk-ancol-400: #DAD4FC;\n  --jk-doger-100: #F194AF;\n  --jk-doger-200: #F4ADC2;\n  --jk-doger-300: #F7C3D3;\n  --jk-doger-400: #F9D7E3;\n  --jk-malam-000: #0E1215;\n  --jk-malam-100: #14181C;\n  --jk-malam-200: #1D2329;\n  --jk-malam-300: #2C343B;\n\n  /* ── 2 · semantic — the job. Never a raw hex downstream. ──────────────── */\n  --jk-surface: var(--jk-kertas);\n  --jk-surface-raised: var(--jk-kapur);\n  --jk-surface-sunken: var(--jk-kabut);\n  --jk-surface-inverse: var(--jk-tinta);\n  --jk-text: var(--jk-tinta);\n  --jk-text-muted: var(--jk-aspal-200);\n  --jk-text-faint: var(--jk-aspal-300);\n  --jk-text-inverse: var(--jk-kertas);\n  --jk-rule: var(--jk-garis);\n  --jk-rule-strong: var(--jk-aspal-300);\n  --jk-accent: var(--jk-senja-100);\n  --jk-accent-hover: var(--jk-senja-200);\n  --jk-accent-quiet: var(--jk-senja-400);\n  --jk-accent-ink: var(--jk-tinta);\n  --jk-transit: var(--jk-laut-100);\n  --jk-park: var(--jk-daun-100);\n  --jk-heritage: var(--jk-kebayoran-100);\n  --jk-digital: var(--jk-doger-100);\n  --jk-night: var(--jk-langit-100);\n  --jk-alert: var(--jk-menteng-100);\n  --jk-focus: var(--jk-langit-100);\n\n  /* ── 3 · type ─────────────────────────────────────────────────────────── */\n  --jk-font-display: 'Plus Jakarta Sans', system-ui, sans-serif;\n  --jk-font-text: 'Plus Jakarta Sans', system-ui, sans-serif;\n  --jk-font-code: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, monospace;\n  /* aliases the Figma export reads — one family, three voices, no second face */\n  --jk-font-reading: 'Plus Jakarta Sans', system-ui, sans-serif;\n  --jk-font-body: 'Plus Jakarta Sans', system-ui, sans-serif;\n  --jk-font-label: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, monospace;\n  --jk-font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, monospace;\n  --jk-text-display-1: 800 104px/0.9 'Plus Jakarta Sans', system-ui, sans-serif;\n  --jk-size-display-1: 104px;\n  --jk-lh-display-1: 0.9;\n  --jk-track-display-1: -0.045em;\n  --jk-text-display-2: 800 72px/0.94 'Plus Jakarta Sans', system-ui, sans-serif;\n  --jk-size-display-2: 72px;\n  --jk-lh-display-2: 0.94;\n  --jk-track-display-2: -0.04em;\n  --jk-text-h1: 700 48px/1.02 'Plus Jakarta Sans', system-ui, sans-serif;\n  --jk-size-h1: 48px;\n  --jk-lh-h1: 1.02;\n  --jk-track-h1: -0.032em;\n  --jk-text-h2: 700 34px/1.1 'Plus Jakarta Sans', system-ui, sans-serif;\n  --jk-size-h2: 34px;\n  --jk-lh-h2: 1.1;\n  --jk-track-h2: -0.024em;\n  --jk-text-h3: 600 24px/1.2 'Plus Jakarta Sans', system-ui, sans-serif;\n  --jk-size-h3: 24px;\n  --jk-lh-h3: 1.2;\n  --jk-track-h3: -0.016em;\n  --jk-text-h4: 600 19px/1.3 'Plus Jakarta Sans', system-ui, sans-serif;\n  --jk-size-h4: 19px;\n  --jk-lh-h4: 1.3;\n  --jk-track-h4: -0.01em;\n  --jk-text-body-l: 400 20px/1.55 'Plus Jakarta Sans', system-ui, sans-serif;\n  --jk-size-body-l: 20px;\n  --jk-lh-body-l: 1.55;\n  --jk-track-body-l: -0.008em;\n  --jk-text-body: 400 16.5px/1.62 'Plus Jakarta Sans', system-ui, sans-serif;\n  --jk-size-body: 16.5px;\n  --jk-lh-body: 1.62;\n  --jk-track-body: 0em;\n  --jk-text-body-s: 400 14.5px/1.55 'Plus Jakarta Sans', system-ui, sans-serif;\n  --jk-size-body-s: 14.5px;\n  --jk-lh-body-s: 1.55;\n  --jk-track-body-s: 0.002em;\n  --jk-text-caption: 600 11.5px/1.4 'Plus Jakarta Sans', system-ui, sans-serif;\n  --jk-size-caption: 11.5px;\n  --jk-lh-caption: 1.4;\n  --jk-track-caption: 0.16em;\n  --jk-text-button: 600 15px/1 'Plus Jakarta Sans', system-ui, sans-serif;\n  --jk-size-button: 15px;\n  --jk-lh-button: 1;\n  --jk-track-button: 0.01em;\n\n  /* ── space · radius · shadow · motion ─────────────────────────────────── */\n  --jk-space-0: 0px;\n  --jk-space-1: 4px;\n  --jk-space-2: 8px;\n  --jk-space-3: 12px;\n  --jk-space-4: 16px;\n  --jk-space-5: 24px;\n  --jk-space-6: 32px;\n  --jk-space-7: 48px;\n  --jk-space-8: 64px;\n  --jk-space-9: 96px;\n  --jk-space-10: 128px;\n  --jk-space-11: 176px;\n  --jk-radius-0: 0px;\n  --jk-radius-1: 2px;\n  --jk-radius-2: 8px;\n  --jk-radius-3: 18px;\n  --jk-radius-full: 999px;\n  --jk-shadow-1: 0 1px 0 0 rgba(27,33,38,.06);\n  --jk-shadow-2: 0 2px 8px -2px rgba(27,33,38,.10), 0 1px 0 0 rgba(27,33,38,.05);\n  --jk-shadow-3: 0 18px 44px -20px rgba(27,33,38,.28), 0 2px 6px -2px rgba(27,33,38,.08);\n  --jk-dur-fast: 120ms;\n  --jk-dur-base: 220ms;\n  --jk-dur-slow: 380ms;\n  --jk-ease: cubic-bezier(.2,.7,.1,1);\n\n  /* The one non-colour scope switch: 0 shows the daytime plate behind the hero\n     field, 1 shows the night plate. A number, not a colour, so the hero needs\n     no JavaScript branch and the server and the client render the same markup. */\n  --jk-hero-night: 0;\n}\n\n/* The night scope. Primitives are untouched — only the semantic layer swaps,\n * which is what makes this a scope and not a second palette. */\nhtml[data-jk='night'] .jk-scope {\n  --jk-surface: var(--jk-malam-100);\n  --jk-surface-raised: var(--jk-malam-200);\n  --jk-surface-sunken: var(--jk-malam-000);\n  --jk-surface-inverse: var(--jk-kertas);\n  --jk-text: var(--jk-kertas);\n  --jk-text-muted: var(--jk-aspal-400);\n  --jk-text-faint: var(--jk-aspal-300);\n  --jk-text-inverse: var(--jk-tinta);\n  --jk-rule: var(--jk-malam-300);\n  --jk-rule-strong: var(--jk-aspal-400);\n  --jk-accent: var(--jk-senja-200);\n  --jk-accent-hover: var(--jk-senja-300);\n  --jk-accent-quiet: var(--jk-senja-100);\n  --jk-accent-ink: var(--jk-tinta);\n  --jk-transit: var(--jk-laut-200);\n  --jk-park: var(--jk-daun-200);\n  --jk-heritage: var(--jk-kebayoran-100);\n  --jk-digital: var(--jk-doger-200);\n  --jk-night: var(--jk-langit-300);\n  --jk-alert: var(--jk-menteng-200);\n  --jk-focus: var(--jk-kebayoran-100);\n  --jk-hero-night: 1;\n}\n\n",
+    "designMd": "---\nversion: alpha\nname: \"Jakarta\"\ndescription: \"A city identity for Jakarta’s 499th year: one stroke that turns a corner, nine district ramps named after Jakarta places, and an audit that publishes the six pairs that fail.\"\ncolors:\n  kertas: \"#F7F4EE\"\n  kapur: \"#FFFFFF\"\n  tinta: \"#1B2126\"\n  hitam: \"#000000\"\n  kabut: \"#EDE8DE\"\n  garis: \"#DAD4C9\"\n  langit-100: \"#2830D0\"\n  langit-200: \"#454CE3\"\n  langit-300: \"#656CF2\"\n  langit-400: \"#858BF9\"\n  laut-100: \"#148BCD\"\n  laut-200: \"#46A8DB\"\n  laut-300: \"#7AC5EA\"\n  laut-400: \"#A6DEF7\"\n  menteng-100: \"#F53D3F\"\n  menteng-200: \"#FF6162\"\n  menteng-300: \"#FF9192\"\n  menteng-400: \"#FEA8A9\"\n  senja-100: \"#F7481B\"\n  senja-200: \"#FF663E\"\n  senja-300: \"#FF9275\"\n  senja-400: \"#FFB19D\"\n  aspal-100: \"#323941\"\n  aspal-200: \"#515B67\"\n  aspal-300: \"#6E7884\"\n  aspal-400: \"#8995A3\"\n  kebayoran-100: \"#FCD260\"\n  kebayoran-200: \"#FDDE8B\"\n  kebayoran-300: \"#FDE9B2\"\n  kebayoran-400: \"#FFF2D2\"\n  daun-100: \"#00A062\"\n  daun-200: \"#2DB26C\"\n  daun-300: \"#6BCB7A\"\n  daun-400: \"#A1E086\"\n  ancol-100: \"#9378F9\"\n  ancol-200: \"#AE9BFA\"\n  ancol-300: \"#C8BDFB\"\n  ancol-400: \"#DAD4FC\"\n  doger-100: \"#F194AF\"\n  doger-200: \"#F4ADC2\"\n  doger-300: \"#F7C3D3\"\n  doger-400: \"#F9D7E3\"\n  malam-000: \"#0E1215\"\n  malam-100: \"#14181C\"\n  malam-200: \"#1D2329\"\n  malam-300: \"#2C343B\"\n  primary: \"#000000\"\n  neutral: \"#FFFFFF\"\n  tertiary: \"#F7481B\"\n  secondary: \"#515B67\"\ntypography:\n  font-display:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: \"104px\"\n    fontWeight: 800\n  font-reading:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: \"16.5px\"\n    fontWeight: 400\n  font-mono:\n    fontFamily: \"SF Mono\"\n    fontSize: \"11.5px\"\n    fontWeight: 600\nrounded:\n  none: \"0px\"\n  xs: \"2px\"\n  sm: \"8px\"\n  lg: \"18px\"\n  pill: \"999px\"\nspacing:\n  1: \"0px\"\n  2: \"4px\"\n  3: \"8px\"\n  4: \"12px\"\n  5: \"16px\"\n  6: \"24px\"\n  7: \"32px\"\n  8: \"48px\"\n  9: \"64px\"\n  10: \"96px\"\n  11: \"128px\"\n  12: \"176px\"\n---\n\n# Jakarta\n\n## Overview\n\nA city identity for Jakarta’s 499th year: one stroke that turns a corner, nine district ramps named after Jakarta places, and an audit that publishes the six pairs that fail.\n\nGenerated from `src/features/jakarta/tokens.json` (or `features/jakarta/tokens.json`); edit the spec or tokens, not this file.\n\n## Colors\n\n- **kertas (#F7F4EE):** Warm paper ground\n- **kapur (#FFFFFF):** Raised card surface\n- **tinta (#1B2126):** Primary civic ink\n- **hitam (#000000):** Pure black\n- **kabut (#EDE8DE):** Sunken paper surface\n- **garis (#DAD4C9):** Hairline divider\n- **langit-100 (#2830D0):** Langit Senayan — night, links, focus\n- **langit-200 (#454CE3):** Langit Senayan 200\n- **langit-300 (#656CF2):** Langit Senayan 300\n- **langit-400 (#858BF9):** Langit Senayan 400\n- **laut-100 (#148BCD):** Laut Sunda — transit, information\n- **laut-200 (#46A8DB):** Laut Sunda 200\n- **laut-300 (#7AC5EA):** Laut Sunda 300\n- **laut-400 (#A6DEF7):** Laut Sunda 400\n- **menteng-100 (#F53D3F):** Merah Menteng — alert, closure\n- **menteng-200 (#FF6162):** Merah Menteng 200\n- **menteng-300 (#FF9192):** Merah Menteng 300\n- **menteng-400 (#FEA8A9):** Merah Menteng 400\n- **senja-100 (#F7481B):** Senja Palmerah — primary civic accent\n- **senja-200 (#FF663E):** Senja Palmerah 200\n- **senja-300 (#FF9275):** Senja Palmerah 300\n- **senja-400 (#FFB19D):** Senja Palmerah 400\n- **aspal-100 (#323941):** Aspal Sudirman 100\n- **aspal-200 (#515B67):** Aspal Sudirman — muted text\n- **aspal-300 (#6E7884):** Aspal Sudirman — faint text, strong rule\n- **aspal-400 (#8995A3):** Aspal Sudirman 400\n- **kebayoran-100 (#FCD260):** Terang Kebayoran — heritage, highlight field\n- **kebayoran-200 (#FDDE8B):** Terang Kebayoran 200\n- **kebayoran-300 (#FDE9B2):** Terang Kebayoran 300\n- **kebayoran-400 (#FFF2D2):** Terang Kebayoran 400\n- **daun-100 (#00A062):** Menteng Daun — park, sustainability\n- **daun-200 (#2DB26C):** Menteng Daun 200\n- **daun-300 (#6BCB7A):** Menteng Daun 300\n- **daun-400 (#A1E086):** Menteng Daun 400\n- **ancol-100 (#9378F9):** Sinar Ancol — leisure, events\n- **ancol-200 (#AE9BFA):** Sinar Ancol 200\n- **ancol-300 (#C8BDFB):** Sinar Ancol 300\n- **ancol-400 (#DAD4FC):** Sinar Ancol 400\n- **doger-100 (#F194AF):** Doger Mayestik — youth, culture surface\n- **doger-200 (#F4ADC2):** Doger Mayestik 200\n- **doger-300 (#F7C3D3):** Doger Mayestik 300\n- **doger-400 (#F9D7E3):** Doger Mayestik 400\n- **malam-000 (#0E1215):** Night sunken surface\n- **malam-100 (#14181C):** Night page surface\n- **malam-200 (#1D2329):** Night raised card\n- **malam-300 (#2C343B):** Night divider rule\n\n## Typography\n\n- **font-display:** Plus Jakarta Sans at 104px\n- **font-reading:** Plus Jakarta Sans at 16.5px\n- **font-mono:** SF Mono at 11.5px\n\n## Honest Contrast Ledger\n\n14 pairs computed from hex (8 published FAIL pair(s) < 4.5:1):\n\n| Pair | Ratio | Verdict | Permitted Job |\n|---|---:|---|---|\n| tinta on kertas (body) (`#1B2126` on `#F7F4EE`) | 14.80:1 | PASS | Text at any size |\n| aspal-100 on kertas (`#323941` on `#F7F4EE`) | 10.64:1 | PASS | Text at any size |\n| langit-100 on kertas (`#2830D0` on `#F7F4EE`) | 7.89:1 | PASS | Text at any size |\n| aspal-200 on kertas (text-muted) (`#515B67` on `#F7F4EE`) | 6.29:1 | PASS | Text at any size |\n| tinta on senja-100 (button ink on accent) (`#1B2126` on `#F7481B`) | 4.56:1 | PASS | Text at any size |\n| kertas on malam-100 (night body) (`#F7F4EE` on `#14181C`) | 16.25:1 | PASS | Text at any size |\n| aspal-300 on kertas (text-faint — 24px+ only) (`#6E7884` on `#F7F4EE`) | 4.09:1 | FAIL | Wash / fill / graphic only — never body type |\n| laut-100 on kertas (transit — graphic/dot only) (`#148BCD` on `#F7F4EE`) | 3.41:1 | FAIL | Wash / fill / graphic only — never body type |\n| menteng-100 on kertas (alert — field only) (`#F53D3F` on `#F7F4EE`) | 3.40:1 | FAIL | Wash / fill / graphic only — never body type |\n| senja-100 on kertas (accent — rule/band/24px only) (`#F7481B` on `#F7F4EE`) | 3.24:1 | FAIL | Wash / fill / graphic only — never body type |\n| daun-100 on kertas (park — graphic/24px only) (`#00A062` on `#F7F4EE`) | 3.08:1 | FAIL | Wash / fill / graphic only — never body type |\n| ancol-100 on kertas (leisure — graphic/24px only) (`#9378F9` on `#F7F4EE`) | 3.04:1 | FAIL | Wash / fill / graphic only — never body type |\n| doger-100 on kertas (digital — surface only) (`#F194AF` on `#F7F4EE`) | 1.99:1 | FAIL | Wash / fill / graphic only — never body type |\n| kebayoran-100 on kertas (heritage — surface only) (`#FCD260` on `#F7F4EE`) | 1.32:1 | FAIL | Wash / fill / graphic only — never body type |\n\n## CVD Safety Gate\n\nDeuteranopia, Protanopia, and Tritanopia simulated in OKLab across 2 pair(s) (threshold: ΔE_OK ≥ 0.045). Minimum ΔE_OK = **0.338** — **PASS**.\n\n| Pair | Deuteranopia ΔE_OK | Protanopia ΔE_OK | Tritanopia ΔE_OK | Min ΔE_OK | Status |\n|---|---:|---:|---:|---:|---|\n| Accent vs Ink | 0.338 | 0.358 | 0.364 | 0.338 | PASS |\n| Accent vs Ground | 0.338 | 0.358 | 0.364 | 0.338 | PASS |\n\n",
+    "svgs": {
+      "favicon.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\" fill=\"none\" role=\"img\" aria-label=\"Jakarta\"><rect width=\"32\" height=\"32\" fill=\"#F7481B\"/><path d=\"M17 4L25 4L25 12A16 16 0 0 1 9 28L7 28L7 20L9 20A8 8 0 0 0 17 12Z\" fill=\"#FFFFFF\"/></svg>\n",
+      "glyph.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\" fill=\"none\" role=\"img\" aria-label=\"Jakarta\"><rect width=\"32\" height=\"32\" fill=\"#F7481B\"/><path d=\"M17 4L25 4L25 12A16 16 0 0 1 9 28L7 28L7 20L9 20A8 8 0 0 0 17 12Z\" fill=\"#FFFFFF\"/></svg>\n",
+      "icon.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\" fill=\"none\" role=\"img\" aria-label=\"Jakarta\"><rect width=\"32\" height=\"32\" fill=\"#F7481B\"/><path d=\"M17 4L25 4L25 12A16 16 0 0 1 9 28L7 28L7 20L9 20A8 8 0 0 0 17 12Z\" fill=\"#FFFFFF\"/></svg>\n",
+      "lockup-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"2330.4\" height=\"576\" viewBox=\"0 0 2330.4 576\" role=\"img\" aria-label=\"Jakarta\">\n<g fill=\"#FFFFFF\"><path d=\"M250 100L350 100L350 275.6A200 200 0 0 1 150 475.6L100 475.6L100 375.6L150 375.6A100 100 0 0 0 250 275.6Z\"/><circle cx=\"481\" cy=\"406.6\" r=\"69\"/></g>\n<g transform=\"translate(810.0 152.6) scale(0.36338)\" fill=\"#FFFFFF\"><path transform=\"translate(-33.00 745.00) scale(1 -1)\" d=\"M33 0V140H78Q123 140 150.5 165.5Q178 191 178 233V745H333V240Q333 168 302.0 114.0Q271 60 213.5 30.0Q156 0 78 0Z\"/><path transform=\"translate(318.00 745.00) scale(1 -1)\" d=\"M11 0 263 745H469L721 0H552L502 152H229L179 0ZM272 287H459L345 639H387Z\"/><path transform=\"translate(1005.00 745.00) scale(1 -1)\" d=\"M66 0V745H221V372L178 387L476 745H670L375 389L384 499L676 0H495L313 315L221 204V0Z\"/><path transform=\"translate(1647.00 745.00) scale(1 -1)\" d=\"M11 0 263 745H469L721 0H552L502 152H229L179 0ZM272 287H459L345 639H387Z\"/><path transform=\"translate(2334.00 745.00) scale(1 -1)\" d=\"M66 0V745H351Q428 745 487.5 718.0Q547 691 581.0 638.0Q615 585 615 507Q615 431 580.0 377.5Q545 324 486 297L656 0H482L298 329L398 270H221V0ZM221 405H352Q385 405 409.0 418.0Q433 431 446.5 454.0Q460 477 460 507Q460 538 446.5 561.0Q433 584 409.0 597.0Q385 610 352 610H221Z\"/><path transform=\"translate(2956.00 745.00) scale(1 -1)\" d=\"M200 0V610H11V745H541V610H355V0Z\"/><path transform=\"translate(3463.00 745.00) scale(1 -1)\" d=\"M11 0 263 745H469L721 0H552L502 152H229L179 0ZM272 287H459L345 639H387Z\"/></g>\n</svg>\n",
+      "lockup-stacked.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 181 112\" width=\"181\" height=\"112\" fill=\"none\" role=\"img\" aria-label=\"Jakarta stacked lockup\">\n  <svg x=\"59\" y=\"4\" width=\"64\" height=\"64\" viewBox=\"0 0 650 576\" color=\"#1B2126\"><path d=\"M250 100L350 100L350 275.6A200 200 0 0 1 150 475.6L100 475.6L100 375.6L150 375.6A100 100 0 0 0 250 275.6Z\"/><circle cx=\"481\" cy=\"406.6\" r=\"69\"/></svg>\n  <svg x=\"12\" y=\"76\" width=\"157\" height=\"28\" viewBox=\"0 0 4184 745\" color=\"#1B2126\"><path transform=\"translate(-33.00 745.00) scale(1 -1)\" d=\"M33 0V140H78Q123 140 150.5 165.5Q178 191 178 233V745H333V240Q333 168 302.0 114.0Q271 60 213.5 30.0Q156 0 78 0Z\"/><path transform=\"translate(318.00 745.00) scale(1 -1)\" d=\"M11 0 263 745H469L721 0H552L502 152H229L179 0ZM272 287H459L345 639H387Z\"/><path transform=\"translate(1005.00 745.00) scale(1 -1)\" d=\"M66 0V745H221V372L178 387L476 745H670L375 389L384 499L676 0H495L313 315L221 204V0Z\"/><path transform=\"translate(1647.00 745.00) scale(1 -1)\" d=\"M11 0 263 745H469L721 0H552L502 152H229L179 0ZM272 287H459L345 639H387Z\"/><path transform=\"translate(2334.00 745.00) scale(1 -1)\" d=\"M66 0V745H351Q428 745 487.5 718.0Q547 691 581.0 638.0Q615 585 615 507Q615 431 580.0 377.5Q545 324 486 297L656 0H482L298 329L398 270H221V0ZM221 405H352Q385 405 409.0 418.0Q433 431 446.5 454.0Q460 477 460 507Q460 538 446.5 561.0Q433 584 409.0 597.0Q385 610 352 610H221Z\"/><path transform=\"translate(2956.00 745.00) scale(1 -1)\" d=\"M200 0V610H11V745H541V610H355V0Z\"/><path transform=\"translate(3463.00 745.00) scale(1 -1)\" d=\"M11 0 263 745H469L721 0H552L502 152H229L179 0ZM272 287H459L345 639H387Z\"/></svg>\n</svg>\n",
+      "lockup.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"2330.4\" height=\"576\" viewBox=\"0 0 2330.4 576\" role=\"img\" aria-label=\"Jakarta\">\n<g fill=\"#1B2126\"><path d=\"M250 100L350 100L350 275.6A200 200 0 0 1 150 475.6L100 475.6L100 375.6L150 375.6A100 100 0 0 0 250 275.6Z\"/><circle cx=\"481\" cy=\"406.6\" r=\"69\"/></g>\n<g transform=\"translate(810.0 152.6) scale(0.36338)\" fill=\"#1B2126\"><path transform=\"translate(-33.00 745.00) scale(1 -1)\" d=\"M33 0V140H78Q123 140 150.5 165.5Q178 191 178 233V745H333V240Q333 168 302.0 114.0Q271 60 213.5 30.0Q156 0 78 0Z\"/><path transform=\"translate(318.00 745.00) scale(1 -1)\" d=\"M11 0 263 745H469L721 0H552L502 152H229L179 0ZM272 287H459L345 639H387Z\"/><path transform=\"translate(1005.00 745.00) scale(1 -1)\" d=\"M66 0V745H221V372L178 387L476 745H670L375 389L384 499L676 0H495L313 315L221 204V0Z\"/><path transform=\"translate(1647.00 745.00) scale(1 -1)\" d=\"M11 0 263 745H469L721 0H552L502 152H229L179 0ZM272 287H459L345 639H387Z\"/><path transform=\"translate(2334.00 745.00) scale(1 -1)\" d=\"M66 0V745H351Q428 745 487.5 718.0Q547 691 581.0 638.0Q615 585 615 507Q615 431 580.0 377.5Q545 324 486 297L656 0H482L298 329L398 270H221V0ZM221 405H352Q385 405 409.0 418.0Q433 431 446.5 454.0Q460 477 460 507Q460 538 446.5 561.0Q433 584 409.0 597.0Q385 610 352 610H221Z\"/><path transform=\"translate(2956.00 745.00) scale(1 -1)\" d=\"M200 0V610H11V745H541V610H355V0Z\"/><path transform=\"translate(3463.00 745.00) scale(1 -1)\" d=\"M11 0 263 745H469L721 0H552L502 152H229L179 0ZM272 287H459L345 639H387Z\"/></g>\n</svg>\n",
+      "mark-compact-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"450\" height=\"376\" viewBox=\"0 0 450 376\" fill=\"#FFFFFF\" role=\"img\" aria-label=\"Jakarta\"><path d=\"M150 0L250 0L250 175.60000000000002A200 200 0 0 1 50 375.6L0 375.6L0 275.6L50 275.6A100 100 0 0 0 150 175.60000000000002Z\"/><circle cx=\"372\" cy=\"297.6\" r=\"78\"/></svg>\n",
+      "mark-compact.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"450\" height=\"376\" viewBox=\"0 0 450 376\" fill=\"currentColor\" role=\"img\" aria-label=\"Jakarta\"><path d=\"M150 0L250 0L250 175.60000000000002A200 200 0 0 1 50 375.6L0 375.6L0 275.6L50 275.6A100 100 0 0 0 150 175.60000000000002Z\"/><circle cx=\"372\" cy=\"297.6\" r=\"78\"/></svg>\n",
+      "mark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"650\" height=\"576\" viewBox=\"0 0 650 576\" fill=\"#FFFFFF\" role=\"img\" aria-label=\"Jakarta\"><path d=\"M250 100L350 100L350 275.6A200 200 0 0 1 150 475.6L100 475.6L100 375.6L150 375.6A100 100 0 0 0 250 275.6Z\"/><circle cx=\"481\" cy=\"406.6\" r=\"69\"/></svg>\n",
+      "mark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"650\" height=\"576\" viewBox=\"0 0 650 576\" fill=\"currentColor\" role=\"img\" aria-label=\"Jakarta\"><path d=\"M250 100L350 100L350 275.6A200 200 0 0 1 150 475.6L100 475.6L100 375.6L150 375.6A100 100 0 0 0 250 275.6Z\"/><circle cx=\"481\" cy=\"406.6\" r=\"69\"/></svg>\n",
+      "wordmark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"4184\" height=\"745\" viewBox=\"0 0 4184 745\" fill=\"#FFFFFF\" role=\"img\" aria-label=\"JAKARTA\"><path transform=\"translate(-33.00 745.00) scale(1 -1)\" d=\"M33 0V140H78Q123 140 150.5 165.5Q178 191 178 233V745H333V240Q333 168 302.0 114.0Q271 60 213.5 30.0Q156 0 78 0Z\"/><path transform=\"translate(318.00 745.00) scale(1 -1)\" d=\"M11 0 263 745H469L721 0H552L502 152H229L179 0ZM272 287H459L345 639H387Z\"/><path transform=\"translate(1005.00 745.00) scale(1 -1)\" d=\"M66 0V745H221V372L178 387L476 745H670L375 389L384 499L676 0H495L313 315L221 204V0Z\"/><path transform=\"translate(1647.00 745.00) scale(1 -1)\" d=\"M11 0 263 745H469L721 0H552L502 152H229L179 0ZM272 287H459L345 639H387Z\"/><path transform=\"translate(2334.00 745.00) scale(1 -1)\" d=\"M66 0V745H351Q428 745 487.5 718.0Q547 691 581.0 638.0Q615 585 615 507Q615 431 580.0 377.5Q545 324 486 297L656 0H482L298 329L398 270H221V0ZM221 405H352Q385 405 409.0 418.0Q433 431 446.5 454.0Q460 477 460 507Q460 538 446.5 561.0Q433 584 409.0 597.0Q385 610 352 610H221Z\"/><path transform=\"translate(2956.00 745.00) scale(1 -1)\" d=\"M200 0V610H11V745H541V610H355V0Z\"/><path transform=\"translate(3463.00 745.00) scale(1 -1)\" d=\"M11 0 263 745H469L721 0H552L502 152H229L179 0ZM272 287H459L345 639H387Z\"/></svg>\n",
+      "wordmark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"4184\" height=\"745\" viewBox=\"0 0 4184 745\" fill=\"#1B2126\" role=\"img\" aria-label=\"JAKARTA\"><path transform=\"translate(-33.00 745.00) scale(1 -1)\" d=\"M33 0V140H78Q123 140 150.5 165.5Q178 191 178 233V745H333V240Q333 168 302.0 114.0Q271 60 213.5 30.0Q156 0 78 0Z\"/><path transform=\"translate(318.00 745.00) scale(1 -1)\" d=\"M11 0 263 745H469L721 0H552L502 152H229L179 0ZM272 287H459L345 639H387Z\"/><path transform=\"translate(1005.00 745.00) scale(1 -1)\" d=\"M66 0V745H221V372L178 387L476 745H670L375 389L384 499L676 0H495L313 315L221 204V0Z\"/><path transform=\"translate(1647.00 745.00) scale(1 -1)\" d=\"M11 0 263 745H469L721 0H552L502 152H229L179 0ZM272 287H459L345 639H387Z\"/><path transform=\"translate(2334.00 745.00) scale(1 -1)\" d=\"M66 0V745H351Q428 745 487.5 718.0Q547 691 581.0 638.0Q615 585 615 507Q615 431 580.0 377.5Q545 324 486 297L656 0H482L298 329L398 270H221V0ZM221 405H352Q385 405 409.0 418.0Q433 431 446.5 454.0Q460 477 460 507Q460 538 446.5 561.0Q433 584 409.0 597.0Q385 610 352 610H221Z\"/><path transform=\"translate(2956.00 745.00) scale(1 -1)\" d=\"M200 0V610H11V745H541V610H355V0Z\"/><path transform=\"translate(3463.00 745.00) scale(1 -1)\" d=\"M11 0 263 745H469L721 0H552L502 152H229L179 0ZM272 287H459L345 639H387Z\"/></svg>\n"
+    },
+    "castSvgs": {
+      "arc.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Arc companion mark\">\n  <path d=\"M12 44a20 20 0 0 1 40 0h-8a12 12 0 0 0-24 0h-8z\" fill=\"#1B2126\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "beacon.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Beacon companion mark\">\n  <path d=\"M32 8L46 22L32 36L18 22Z M10 46H54V54H10Z\" fill=\"#1B2126\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "grid.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Grid companion mark\">\n  <path d=\"M10 10H28V28H10Z M36 10H54V28H36Z M10 36H28V54H10Z M36 36H54V54H36Z\" fill=\"#1B2126\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "notch.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Notch companion mark\">\n  <path d=\"M10 10H54V54H10V36H26V28H10Z\" fill=\"#1B2126\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "slab.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Slab companion mark\">\n  <path d=\"M10 40h44v8H10z\" fill=\"#1B2126\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "step.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Step companion mark\">\n  <path d=\"M8 44H56V54H8Z M18 30H56V40H18Z M32 16H56V26H32Z\" fill=\"#1B2126\" fill-rule=\"evenodd\"/>\n</svg>\n"
+    },
+    "boardNote": "Board verified at 3000x2250 WebP <= 750KB; historical Playwright/photographic boards retain their custom visual composition."
+  }
+}

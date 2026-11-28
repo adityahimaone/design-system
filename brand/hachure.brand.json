@@ -1,0 +1,908 @@
+{
+  "name": "Hachure",
+  "slug": "hachure",
+  "namespace": "--hc-",
+  "case": "05",
+  "polarity": "dual",
+  "collection": "press",
+  "fonts": {
+    "display": "Geist Mono",
+    "reading": "Geist",
+    "mono": "mono"
+  },
+  "primitives": [
+    {
+      "name": "stock",
+      "value": "#F2F4EE",
+      "role": "Cold survey paper, faintly green — the only ground"
+    },
+    {
+      "name": "stock-deep",
+      "value": "#E5E9DF",
+      "role": "The same stock, one band under"
+    },
+    {
+      "name": "ink",
+      "value": "#16211B",
+      "role": "Pine black, the printed line"
+    },
+    {
+      "name": "pine",
+      "value": "#1E3B2C",
+      "role": "Deep forest, the far ridge"
+    },
+    {
+      "name": "lichen",
+      "value": "#C9D94E",
+      "role": "Chartreuse lichen — the one loud field, fills only"
+    },
+    {
+      "name": "moss",
+      "value": "#4A6B33",
+      "role": "Lichen as type: a darker green that can carry a sentence"
+    },
+    {
+      "name": "mist",
+      "value": "#A9BBB0",
+      "role": "Valley fog, and the quiet accent under night"
+    },
+    {
+      "name": "night",
+      "value": "#0A110D",
+      "role": "A range at night, no moon"
+    },
+    {
+      "name": "alert",
+      "value": "#A82A1C",
+      "role": "Survey red — errors only, never identity"
+    }
+  ],
+  "synthesis": {
+    "essence": "Relief drawn by density, never by shadow: seven elevation bands on cold survey stock, one chartreuse lichen field, and monospace bearings.",
+    "oneSentence": "Relief drawn by density, never by shadow: seven elevation bands on cold survey stock, one chartreuse lichen field, and monospace bearings.",
+    "surface": "survey stock + Bayer hachure",
+    "material": "survey stock + Bayer hachure",
+    "edge": "1px survey margin",
+    "track": "constructed"
+  },
+  "mark": {
+    "geometry": "four-ridge hachure block",
+    "wordmark": "HACHURE"
+  },
+  "overrides": {
+    "reason": "Retrofitted v7.0 case (hachure) — preserves exact shipped marks, CSS scopes, token schema, and editorial DESIGN.md without redesign.",
+    "deviations": [
+      "hand-tuned brand SVGs & wordmarks preserved from shipped case",
+      "6-mark companion cast SVGs preserved",
+      "shipped DESIGN.md narrative & contrast/CVD tables preserved",
+      "legacy token schema & multi-layer CSS preserved without redesign",
+      "canonical tokens.json lives in src/features/<slug>/ only (no public copy)"
+    ],
+    "skipGeneratedFields": true,
+    "skipBrandkitHtml": false,
+    "publicTokensCopy": false,
+    "tokensJson": {
+      "name": "Hachure",
+      "version": "1.1.0",
+      "slug": "hachure",
+      "idea": "Relief drawn by density, never by shadow.",
+      "meta": {
+        "name": "Hachure",
+        "version": "1.1.0",
+        "case": "Case 05",
+        "namespace": "--hc-",
+        "track": "constructed",
+        "family": "contour-bands",
+        "material": "survey stock + Bayer hachure",
+        "oneSentence": "Relief drawn by density, never by shadow: seven elevation bands on cold survey stock, one chartreuse lichen field, and monospace bearings.",
+        "slug": "hachure",
+        "polarity": "dual",
+        "legacy": true
+      },
+      "theme": {
+        "family": "contour-bands",
+        "material": "survey stock + Bayer hachure",
+        "edge": "1px survey margin",
+        "offset": "0",
+        "stroke": "1px contour rule",
+        "tile": "bayer-8x8 2px pixel",
+        "radius": "0px",
+        "ring": "2px ink offset 3px",
+        "density": "cartographic",
+        "label": "mono-bearing 0.14em",
+        "field-recipe": "seven-band-relief",
+        "mark-form": "four-ridge hachure block"
+      },
+      "sections": [
+        "rule",
+        "foundation",
+        "material",
+        "mark",
+        "colour",
+        "type",
+        "parts",
+        "motion",
+        "specimen",
+        "tokens",
+        "audit"
+      ],
+      "primitives": [
+        {
+          "name": "stock",
+          "value": "#F2F4EE",
+          "role": "Cold survey paper, faintly green — the only ground"
+        },
+        {
+          "name": "stock-deep",
+          "value": "#E5E9DF",
+          "role": "The same stock, one band under"
+        },
+        {
+          "name": "ink",
+          "value": "#16211B",
+          "role": "Pine black, the printed line"
+        },
+        {
+          "name": "pine",
+          "value": "#1E3B2C",
+          "role": "Deep forest, the far ridge"
+        },
+        {
+          "name": "lichen",
+          "value": "#C9D94E",
+          "role": "Chartreuse lichen — the one loud field, fills only"
+        },
+        {
+          "name": "moss",
+          "value": "#4A6B33",
+          "role": "Lichen as type: a darker green that can carry a sentence"
+        },
+        {
+          "name": "mist",
+          "value": "#A9BBB0",
+          "role": "Valley fog, and the quiet accent under night"
+        },
+        {
+          "name": "night",
+          "value": "#0A110D",
+          "role": "A range at night, no moon"
+        },
+        {
+          "name": "alert",
+          "value": "#A82A1C",
+          "role": "Survey red — errors only, never identity"
+        }
+      ],
+      "tones": {
+        "light": [
+          "#F2F4EE",
+          "#DCE4D4",
+          "#B7C9AE",
+          "#8AA47F",
+          "#557347",
+          "#36543A",
+          "#1B2E22"
+        ],
+        "dark": [
+          "#0A110D",
+          "#13241A",
+          "#1C3626",
+          "#2A4B35",
+          "#5A8F67",
+          "#79AC87",
+          "#A6D2B0"
+        ]
+      },
+      "semantic": {
+        "light": [
+          {
+            "name": "surface",
+            "value": "#F2F4EE",
+            "role": "Page ground, band 0 m"
+          },
+          {
+            "name": "surface-alt",
+            "value": "#E5E9DF",
+            "role": "Bench panels and inset stages, 40 m"
+          },
+          {
+            "name": "sheet",
+            "value": "#C9D94E",
+            "role": "Lichen field: the one loud surface per view"
+          },
+          {
+            "name": "sheet-alt",
+            "value": "#1E3B2C",
+            "role": "Pine field, for a second quiet block"
+          },
+          {
+            "name": "on-sheet",
+            "value": "#16211B",
+            "role": "Type printed over the lichen field (10.6:1)"
+          },
+          {
+            "name": "ink",
+            "value": "#16211B",
+            "role": "Body copy, headings, structural rules"
+          },
+          {
+            "name": "ink-muted",
+            "value": "#586759",
+            "role": "Captions, bearings, spot heights"
+          },
+          {
+            "name": "rule",
+            "value": "#CBD3C6",
+            "role": "Hairline dividers and contour guides"
+          },
+          {
+            "name": "rule-strong",
+            "value": "#16211B",
+            "role": "Section rules and map margins"
+          },
+          {
+            "name": "accent",
+            "value": "#4A6B33",
+            "role": "Moss: the type-safe green for links and numerals"
+          },
+          {
+            "name": "accent-alt",
+            "value": "#3F5C4B",
+            "role": "A colder green, for secondary emphasis"
+          },
+          {
+            "name": "range-accent",
+            "value": "#557347",
+            "role": "Tone 5: the footer’s link, badge and focus colour"
+          },
+          {
+            "name": "display-a",
+            "value": "#C9D94E",
+            "role": "Lichen fill, never a paragraph"
+          },
+          {
+            "name": "display-b",
+            "value": "#1E3B2C",
+            "role": "Pine fill and the far ridge"
+          },
+          {
+            "name": "mist",
+            "value": "#A9BBB0",
+            "role": "Valley fog: disabled states and obscured ridges"
+          },
+          {
+            "name": "field",
+            "value": "#FBFCF8",
+            "role": "Input ground, a lighter sheet"
+          },
+          {
+            "name": "field-border",
+            "value": "#7E8C82",
+            "role": "Field perimeter (3.2:1)"
+          },
+          {
+            "name": "focus",
+            "value": "#16211B",
+            "role": "Keyboard focus, on paper and on the field"
+          },
+          {
+            "name": "button-bg",
+            "value": "#16211B",
+            "role": "Primary action fill"
+          },
+          {
+            "name": "button-fg",
+            "value": "#F2F4EE",
+            "role": "Primary action label"
+          },
+          {
+            "name": "button-quiet-bg",
+            "value": "#E5E9DF",
+            "role": "Secondary action fill"
+          },
+          {
+            "name": "button-quiet-fg",
+            "value": "#16211B",
+            "role": "Secondary action label"
+          },
+          {
+            "name": "alert",
+            "value": "#A82A1C",
+            "role": "Error text and the invalid field rule"
+          }
+        ],
+        "dark": [
+          {
+            "name": "surface",
+            "value": "#0A110D",
+            "role": "Night ground, band 0 m"
+          },
+          {
+            "name": "surface-alt",
+            "value": "#111B15",
+            "role": "Bench panels under night"
+          },
+          {
+            "name": "sheet",
+            "value": "#C9D94E",
+            "role": "Lichen field, unchanged at night"
+          },
+          {
+            "name": "sheet-alt",
+            "value": "#6B9A6B",
+            "role": "Pine field, read against dark stock"
+          },
+          {
+            "name": "on-sheet",
+            "value": "#16211B",
+            "role": "Type printed over the lichen field"
+          },
+          {
+            "name": "ink",
+            "value": "#E8EEE7",
+            "role": "Body copy and headings at night"
+          },
+          {
+            "name": "ink-muted",
+            "value": "#93A398",
+            "role": "Captions and bearings at night"
+          },
+          {
+            "name": "rule",
+            "value": "#1E2A22",
+            "role": "Hairlines under night"
+          },
+          {
+            "name": "rule-strong",
+            "value": "#E8EEE7",
+            "role": "Section rules and map margins"
+          },
+          {
+            "name": "accent",
+            "value": "#C9D94E",
+            "role": "Lichen is type-safe at night (12.3:1)"
+          },
+          {
+            "name": "accent-alt",
+            "value": "#A9BBB0",
+            "role": "Mist as secondary emphasis"
+          },
+          {
+            "name": "range-accent",
+            "value": "#5A8F67",
+            "role": "Tone 5 at night: the same job, moonlit"
+          },
+          {
+            "name": "display-a",
+            "value": "#C9D94E",
+            "role": "Lichen fill, never a paragraph"
+          },
+          {
+            "name": "display-b",
+            "value": "#6B9A6B",
+            "role": "The far ridge at night"
+          },
+          {
+            "name": "mist",
+            "value": "#3A4A40",
+            "role": "Valley fog under night"
+          },
+          {
+            "name": "field",
+            "value": "#111B15",
+            "role": "Input ground at night"
+          },
+          {
+            "name": "field-border",
+            "value": "#55645A",
+            "role": "Field perimeter (3.1:1)"
+          },
+          {
+            "name": "focus",
+            "value": "#E8EEE7",
+            "role": "Keyboard focus under night"
+          },
+          {
+            "name": "button-bg",
+            "value": "#E8EEE7",
+            "role": "Primary action fill"
+          },
+          {
+            "name": "button-fg",
+            "value": "#0A110D",
+            "role": "Primary action label"
+          },
+          {
+            "name": "button-quiet-bg",
+            "value": "#1B2720",
+            "role": "Secondary action fill"
+          },
+          {
+            "name": "button-quiet-fg",
+            "value": "#E8EEE7",
+            "role": "Secondary action label"
+          },
+          {
+            "name": "alert",
+            "value": "#F0917F",
+            "role": "Error text, read against dark stock"
+          }
+        ]
+      },
+      "pairs": [
+        {
+          "a": "ink",
+          "b": "surface",
+          "theme": "light",
+          "label": "Pine black on stock",
+          "use": "Body copy, headings, all reading text"
+        },
+        {
+          "a": "ink-muted",
+          "b": "surface",
+          "theme": "light",
+          "label": "Bearing on stock",
+          "use": "Captions, coordinates, spot heights"
+        },
+        {
+          "a": "on-sheet",
+          "b": "sheet",
+          "theme": "light",
+          "label": "Ink on the lichen field",
+          "use": "Every word printed on the loud field"
+        },
+        {
+          "a": "accent",
+          "b": "surface",
+          "theme": "light",
+          "label": "Moss as type",
+          "use": "Links, eyebrows, numerals"
+        },
+        {
+          "a": "display-a",
+          "b": "surface",
+          "theme": "light",
+          "label": "Lichen as type",
+          "use": "Fails 3:1. Fills only, never letters"
+        },
+        {
+          "a": "ink",
+          "b": "surface-alt",
+          "theme": "light",
+          "label": "Ink on the bench panel",
+          "use": "Panels, tables, stages"
+        },
+        {
+          "a": "button-fg",
+          "b": "button-bg",
+          "theme": "light",
+          "label": "Primary button label",
+          "use": "Actions"
+        },
+        {
+          "a": "ink",
+          "b": "field",
+          "theme": "light",
+          "label": "Text in a field",
+          "use": "Inputs and value text"
+        },
+        {
+          "a": "field-border",
+          "b": "field",
+          "theme": "light",
+          "label": "Field perimeter",
+          "use": "Non-text UI, 3:1 target"
+        },
+        {
+          "a": "alert",
+          "b": "surface",
+          "theme": "light",
+          "label": "Survey red on stock",
+          "use": "Error text, never identity"
+        },
+        {
+          "a": "ink",
+          "b": "surface",
+          "theme": "dark",
+          "label": "Stock on night",
+          "use": "Body copy and headings at night"
+        },
+        {
+          "a": "ink-muted",
+          "b": "surface",
+          "theme": "dark",
+          "label": "Bearing on night",
+          "use": "Captions and metadata"
+        },
+        {
+          "a": "accent",
+          "b": "surface",
+          "theme": "dark",
+          "label": "Lichen as type, night",
+          "use": "Links and numerals at night"
+        },
+        {
+          "a": "accent-alt",
+          "b": "surface",
+          "theme": "dark",
+          "label": "Mist as secondary type",
+          "use": "Secondary emphasis at night"
+        },
+        {
+          "a": "on-sheet",
+          "b": "sheet",
+          "theme": "dark",
+          "label": "Ink on the lichen field",
+          "use": "The field is unchanged at night"
+        },
+        {
+          "a": "button-fg",
+          "b": "button-bg",
+          "theme": "dark",
+          "label": "Primary button label",
+          "use": "Actions"
+        },
+        {
+          "a": "range-accent",
+          "b": "surface",
+          "theme": "light",
+          "label": "Range accent as type",
+          "use": "The footer’s links and badges; tone 5 of the ramp"
+        },
+        {
+          "a": "range-accent",
+          "b": "surface",
+          "theme": "dark",
+          "label": "Range accent as type, night",
+          "use": "The same role under night paper"
+        }
+      ],
+      "contrast": [
+        {
+          "label": "Pine black on stock",
+          "theme": "light",
+          "a": "#16211B",
+          "b": "#F2F4EE",
+          "ratio": 14.95,
+          "level": "AAA",
+          "use": "Body copy, headings, all reading text"
+        },
+        {
+          "label": "Bearing on stock",
+          "theme": "light",
+          "a": "#586759",
+          "b": "#F2F4EE",
+          "ratio": 5.42,
+          "level": "AA",
+          "use": "Captions, coordinates, spot heights"
+        },
+        {
+          "label": "Ink on the lichen field",
+          "theme": "light",
+          "a": "#16211B",
+          "b": "#C9D94E",
+          "ratio": 10.67,
+          "level": "AAA",
+          "use": "Every word printed on the loud field"
+        },
+        {
+          "label": "Moss as type",
+          "theme": "light",
+          "a": "#4A6B33",
+          "b": "#F2F4EE",
+          "ratio": 5.51,
+          "level": "AA",
+          "use": "Links, eyebrows, numerals"
+        },
+        {
+          "label": "Lichen as type",
+          "theme": "light",
+          "a": "#C9D94E",
+          "b": "#F2F4EE",
+          "ratio": 1.4,
+          "level": "Fail",
+          "use": "Fails 3:1. Fills only, never letters"
+        },
+        {
+          "label": "Ink on the bench panel",
+          "theme": "light",
+          "a": "#16211B",
+          "b": "#E5E9DF",
+          "ratio": 13.45,
+          "level": "AAA",
+          "use": "Panels, tables, stages"
+        },
+        {
+          "label": "Primary button label",
+          "theme": "light",
+          "a": "#F2F4EE",
+          "b": "#16211B",
+          "ratio": 14.95,
+          "level": "AAA",
+          "use": "Actions"
+        },
+        {
+          "label": "Text in a field",
+          "theme": "light",
+          "a": "#16211B",
+          "b": "#FBFCF8",
+          "ratio": 16.08,
+          "level": "AAA",
+          "use": "Inputs and value text"
+        },
+        {
+          "label": "Field perimeter",
+          "theme": "light",
+          "a": "#7E8C82",
+          "b": "#FBFCF8",
+          "ratio": 3.42,
+          "level": "AA large",
+          "use": "Non-text UI, 3:1 target"
+        },
+        {
+          "label": "Survey red on stock",
+          "theme": "light",
+          "a": "#A82A1C",
+          "b": "#F2F4EE",
+          "ratio": 6.29,
+          "level": "AA",
+          "use": "Error text, never identity"
+        },
+        {
+          "label": "Stock on night",
+          "theme": "dark",
+          "a": "#E8EEE7",
+          "b": "#0A110D",
+          "ratio": 16.21,
+          "level": "AAA",
+          "use": "Body copy and headings at night"
+        },
+        {
+          "label": "Bearing on night",
+          "theme": "dark",
+          "a": "#93A398",
+          "b": "#0A110D",
+          "ratio": 7.22,
+          "level": "AAA",
+          "use": "Captions and metadata"
+        },
+        {
+          "label": "Lichen as type, night",
+          "theme": "dark",
+          "a": "#C9D94E",
+          "b": "#0A110D",
+          "ratio": 12.3,
+          "level": "AAA",
+          "use": "Links and numerals at night"
+        },
+        {
+          "label": "Mist as secondary type",
+          "theme": "dark",
+          "a": "#A9BBB0",
+          "b": "#0A110D",
+          "ratio": 9.48,
+          "level": "AAA",
+          "use": "Secondary emphasis at night"
+        },
+        {
+          "label": "Ink on the lichen field",
+          "theme": "dark",
+          "a": "#16211B",
+          "b": "#C9D94E",
+          "ratio": 10.67,
+          "level": "AAA",
+          "use": "The field is unchanged at night"
+        },
+        {
+          "label": "Primary button label",
+          "theme": "dark",
+          "a": "#0A110D",
+          "b": "#E8EEE7",
+          "ratio": 16.21,
+          "level": "AAA",
+          "use": "Actions"
+        },
+        {
+          "label": "Range accent as type",
+          "theme": "light",
+          "a": "#557347",
+          "b": "#F2F4EE",
+          "ratio": 4.82,
+          "level": "AA",
+          "use": "The footer’s links and badges; tone 5 of the ramp"
+        },
+        {
+          "label": "Range accent as type, night",
+          "theme": "dark",
+          "a": "#5A8F67",
+          "b": "#0A110D",
+          "ratio": 5.06,
+          "level": "AA",
+          "use": "The same role under night paper"
+        }
+      ],
+      "type": [
+        {
+          "role": "display",
+          "face": "'Geist Mono', monospace",
+          "weight": "700",
+          "size": "clamp(2.5rem, 7.2vw, 6.25rem)",
+          "leading": "0.92",
+          "tracking": "-0.03em",
+          "use": "Case title. One statement, never a paragraph"
+        },
+        {
+          "role": "headline",
+          "face": "'Geist Mono', monospace",
+          "weight": "700",
+          "size": "clamp(1.6rem, 3.5vw, 2.75rem)",
+          "leading": "1.02",
+          "tracking": "-0.02em",
+          "use": "Section titles"
+        },
+        {
+          "role": "subhead",
+          "face": "'Geist Mono', monospace",
+          "weight": "500",
+          "size": "1.0625rem",
+          "leading": "1.3",
+          "tracking": "-0.01em",
+          "use": "Panel titles and figure captions"
+        },
+        {
+          "role": "body",
+          "face": "'Geist', sans-serif",
+          "weight": "400",
+          "size": "1.0625rem",
+          "leading": "1.6",
+          "tracking": "0em",
+          "use": "Reading copy, 60–72 characters"
+        },
+        {
+          "role": "caption",
+          "face": "sans",
+          "weight": "400",
+          "size": "0.8125rem",
+          "leading": "1.5",
+          "tracking": "0em",
+          "use": "Notes, roles, image captions"
+        },
+        {
+          "role": "label",
+          "face": "mono",
+          "weight": "500",
+          "size": "0.6875rem",
+          "leading": "1.2",
+          "tracking": "0.14em",
+          "use": "Eyebrows, coordinates, table headers"
+        }
+      ],
+      "space": [
+        {
+          "name": "1",
+          "value": "4px",
+          "use": "Icon gap, tick offset"
+        },
+        {
+          "name": "2",
+          "value": "8px",
+          "use": "Bayer cell, chip padding"
+        },
+        {
+          "name": "3",
+          "value": "12px",
+          "use": "Label to value"
+        },
+        {
+          "name": "4",
+          "value": "16px",
+          "use": "Control gap"
+        },
+        {
+          "name": "5",
+          "value": "24px",
+          "use": "Panel padding, stacks"
+        },
+        {
+          "name": "6",
+          "value": "32px",
+          "use": "Grid gap"
+        },
+        {
+          "name": "7",
+          "value": "48px",
+          "use": "Block rhythm"
+        },
+        {
+          "name": "8",
+          "value": "72px",
+          "use": "Section padding, narrow"
+        },
+        {
+          "name": "9",
+          "value": "104px",
+          "use": "Section padding, wide"
+        }
+      ],
+      "motion": [
+        {
+          "name": "fast",
+          "value": "180ms",
+          "use": "Hover, focus, press"
+        },
+        {
+          "name": "base",
+          "value": "320ms",
+          "use": "Control and panel changes"
+        },
+        {
+          "name": "slow",
+          "value": "700ms",
+          "use": "Entrances and the pointer clearing"
+        },
+        {
+          "name": "reveal",
+          "value": "1400ms",
+          "use": "The range developing back to front"
+        }
+      ],
+      "component": [
+        {
+          "name": "radius",
+          "value": "0px",
+          "use": "There are no rounded corners in the system"
+        },
+        {
+          "name": "hairline",
+          "value": "1px",
+          "use": "Every rule, border and guide"
+        },
+        {
+          "name": "field-height",
+          "value": "46px",
+          "use": "Input and select height"
+        },
+        {
+          "name": "focus-width",
+          "value": "2px",
+          "use": "Keyboard focus ring"
+        },
+        {
+          "name": "focus-offset",
+          "value": "3px",
+          "use": "Keyboard focus ring offset"
+        },
+        {
+          "name": "pixel",
+          "value": "2px",
+          "use": "One dither cell on screen"
+        }
+      ]
+    },
+    "tokensCss": "/**\n * Hachure — generated by scripts/build-hachure-brand.mjs\n * Edit features/hachure/tokens.json, then re-run. Never hand-edit this file.\n *\n * Tones 1–7 are the dither ramp, darkest last. Tone 1 is the paper itself,\n * which is why the range can dissolve into the page instead of fading out of it.\n */\n\n:root,\n.hx-scope,\n[data-hachure-root][data-theme=\"light\"] {\n  --hx-stock: #F2F4EE;\n  --hx-stock-deep: #E5E9DF;\n  --hx-ink: #16211B;\n  --hx-pine: #1E3B2C;\n  --hx-lichen: #C9D94E;\n  --hx-moss: #4A6B33;\n  --hx-mist: #A9BBB0;\n  --hx-night: #0A110D;\n  --hx-alert: #A82A1C;\n\n  --hx-surface: #F2F4EE;\n  --hx-surface-alt: #E5E9DF;\n  --hx-sheet: #C9D94E;\n  --hx-sheet-alt: #1E3B2C;\n  --hx-on-sheet: #16211B;\n  --hx-ink: #16211B;\n  --hx-ink-muted: #586759;\n  --hx-rule: #CBD3C6;\n  --hx-rule-strong: #16211B;\n  --hx-accent: #4A6B33;\n  --hx-accent-alt: #3F5C4B;\n  --hx-range-accent: #557347;\n  --hx-display-a: #C9D94E;\n  --hx-display-b: #1E3B2C;\n  --hx-mist: #A9BBB0;\n  --hx-field: #FBFCF8;\n  --hx-field-border: #7E8C82;\n  --hx-focus: #16211B;\n  --hx-button-bg: #16211B;\n  --hx-button-fg: #F2F4EE;\n  --hx-button-quiet-bg: #E5E9DF;\n  --hx-button-quiet-fg: #16211B;\n  --hx-alert: #A82A1C;\n\n  --hx-tone-1: #F2F4EE;\n  --hx-tone-2: #DCE4D4;\n  --hx-tone-3: #B7C9AE;\n  --hx-tone-4: #8AA47F;\n  --hx-tone-5: #557347;\n  --hx-tone-6: #36543A;\n  --hx-tone-7: #1B2E22;\n\n  --hx-display-size: clamp(2.5rem, 7.2vw, 6.25rem);\n  --hx-display-leading: 0.92;\n  --hx-display-track: -0.03em;\n  --hx-display-weight: 700;\n  --hx-display-face: var(--font-geist-mono, ui-monospace), ui-monospace, Menlo, Consolas, monospace;\n  --hx-headline-size: clamp(1.6rem, 3.5vw, 2.75rem);\n  --hx-headline-leading: 1.02;\n  --hx-headline-track: -0.02em;\n  --hx-headline-weight: 700;\n  --hx-headline-face: var(--font-geist-mono, ui-monospace), ui-monospace, Menlo, Consolas, monospace;\n  --hx-subhead-size: 1.0625rem;\n  --hx-subhead-leading: 1.3;\n  --hx-subhead-track: -0.01em;\n  --hx-subhead-weight: 500;\n  --hx-subhead-face: var(--font-geist-mono, ui-monospace), ui-monospace, Menlo, Consolas, monospace;\n  --hx-body-size: 1.0625rem;\n  --hx-body-leading: 1.6;\n  --hx-body-track: 0em;\n  --hx-body-weight: 400;\n  --hx-body-face: var(--font-geist, system-ui), system-ui, \"Helvetica Neue\", Arial, sans-serif;\n  --hx-caption-size: 0.8125rem;\n  --hx-caption-leading: 1.5;\n  --hx-caption-track: 0em;\n  --hx-caption-weight: 400;\n  --hx-caption-face: var(--font-geist, system-ui), system-ui, \"Helvetica Neue\", Arial, sans-serif;\n  --hx-label-size: 0.6875rem;\n  --hx-label-leading: 1.2;\n  --hx-label-track: 0.14em;\n  --hx-label-weight: 500;\n  --hx-label-face: var(--font-geist-mono, ui-monospace), ui-monospace, Menlo, Consolas, monospace;\n\n  --hx-space-1: 4px;\n  --hx-space-2: 8px;\n  --hx-space-3: 12px;\n  --hx-space-4: 16px;\n  --hx-space-5: 24px;\n  --hx-space-6: 32px;\n  --hx-space-7: 48px;\n  --hx-space-8: 72px;\n  --hx-space-9: 104px;\n\n  --hx-dur-fast: 180ms;\n  --hx-dur-base: 320ms;\n  --hx-dur-slow: 700ms;\n  --hx-dur-reveal: 1400ms;\n\n  --hx-radius: 0px;\n  --hx-hairline: 1px;\n  --hx-field-height: 46px;\n  --hx-focus-width: 2px;\n  --hx-focus-offset: 3px;\n  --hx-pixel: 2px;\n\n  --hx-ease: cubic-bezier(0.22, 1, 0.36, 1);\n}\n\n[data-hachure-root][data-theme=\"dark\"] {\n  --hx-surface: #0A110D;\n  --hx-surface-alt: #111B15;\n  --hx-sheet: #C9D94E;\n  --hx-sheet-alt: #6B9A6B;\n  --hx-on-sheet: #16211B;\n  --hx-ink: #E8EEE7;\n  --hx-ink-muted: #93A398;\n  --hx-rule: #1E2A22;\n  --hx-rule-strong: #E8EEE7;\n  --hx-accent: #C9D94E;\n  --hx-accent-alt: #A9BBB0;\n  --hx-range-accent: #5A8F67;\n  --hx-display-a: #C9D94E;\n  --hx-display-b: #6B9A6B;\n  --hx-mist: #3A4A40;\n  --hx-field: #111B15;\n  --hx-field-border: #55645A;\n  --hx-focus: #E8EEE7;\n  --hx-button-bg: #E8EEE7;\n  --hx-button-fg: #0A110D;\n  --hx-button-quiet-bg: #1B2720;\n  --hx-button-quiet-fg: #E8EEE7;\n  --hx-alert: #F0917F;\n\n  --hx-tone-1: #0A110D;\n  --hx-tone-2: #13241A;\n  --hx-tone-3: #1C3626;\n  --hx-tone-4: #2A4B35;\n  --hx-tone-5: #5A8F67;\n  --hx-tone-6: #79AC87;\n  --hx-tone-7: #A6D2B0;\n}\n",
+    "designMd": "---\nversion: alpha\nname: \"Hachure\"\ndescription: \"Relief drawn by density, never by shadow: seven elevation bands on cold survey stock, one chartreuse lichen field, and monospace bearings.\"\ncolors:\n  stock: \"#F2F4EE\"\n  stock-deep: \"#E5E9DF\"\n  ink: \"#16211B\"\n  pine: \"#1E3B2C\"\n  lichen: \"#C9D94E\"\n  moss: \"#4A6B33\"\n  mist: \"#A9BBB0\"\n  night: \"#0A110D\"\n  alert: \"#A82A1C\"\n  primary: \"#0A110D\"\n  neutral: \"#F2F4EE\"\n  tertiary: \"#C9D94E\"\n  secondary: \"#A9BBB0\"\ntypography:\n  display:\n    fontFamily: \"Geist Mono\"\n    fontWeight: 700\n  headline:\n    fontFamily: \"Geist Mono\"\n    fontWeight: 700\n  subhead:\n    fontFamily: \"Geist Mono\"\n    fontSize: \"1.0625rem\"\n    fontWeight: 500\n  body:\n    fontFamily: \"Geist\"\n    fontSize: \"1.0625rem\"\n    fontWeight: 400\nspacing:\n  1: \"4px\"\n  2: \"8px\"\n  3: \"12px\"\n  4: \"16px\"\n  5: \"24px\"\n  6: \"32px\"\n  7: \"48px\"\n  8: \"72px\"\n  9: \"104px\"\n---\n\n# Hachure\n\n## Overview\n\nRelief drawn by density, never by shadow: seven elevation bands on cold survey stock, one chartreuse lichen field, and monospace bearings.\n\nGenerated from `src/features/hachure/tokens.json` (or `features/hachure/tokens.json`); edit the spec or tokens, not this file.\n\n## Colors\n\n- **stock (#F2F4EE):** Cold survey paper, faintly green — the only ground\n- **stock-deep (#E5E9DF):** The same stock, one band under\n- **ink (#16211B):** Pine black, the printed line\n- **pine (#1E3B2C):** Deep forest, the far ridge\n- **lichen (#C9D94E):** Chartreuse lichen — the one loud field, fills only\n- **moss (#4A6B33):** Lichen as type: a darker green that can carry a sentence\n- **mist (#A9BBB0):** Valley fog, and the quiet accent under night\n- **night (#0A110D):** A range at night, no moon\n- **alert (#A82A1C):** Survey red — errors only, never identity\n\n## Typography\n\n- **display:** Geist Mono\n- **headline:** Geist Mono\n- **subhead:** Geist Mono at 1.0625rem\n- **body:** Geist at 1.0625rem\n\n## Honest Contrast Ledger\n\n18 pairs computed from hex (2 published FAIL pair(s) < 4.5:1):\n\n| Pair | Ratio | Verdict | Permitted Job |\n|---|---:|---|---|\n| Pine black on stock (`#16211B` on `#F2F4EE`) | 14.95:1 | PASS | Text at any size |\n| Bearing on stock (`#586759` on `#F2F4EE`) | 5.42:1 | PASS | Text at any size |\n| Ink on the lichen field (`#16211B` on `#C9D94E`) | 10.67:1 | PASS | Text at any size |\n| Moss as type (`#4A6B33` on `#F2F4EE`) | 5.51:1 | PASS | Text at any size |\n| Lichen as type (`#C9D94E` on `#F2F4EE`) | 1.40:1 | FAIL | Wash / fill / graphic only — never body type |\n| Ink on the bench panel (`#16211B` on `#E5E9DF`) | 13.45:1 | PASS | Text at any size |\n| Primary button label (`#F2F4EE` on `#16211B`) | 14.95:1 | PASS | Text at any size |\n| Text in a field (`#16211B` on `#FBFCF8`) | 16.08:1 | PASS | Text at any size |\n| Field perimeter (`#7E8C82` on `#FBFCF8`) | 3.42:1 | FAIL | Wash / fill / graphic only — never body type |\n| Survey red on stock (`#A82A1C` on `#F2F4EE`) | 6.29:1 | PASS | Text at any size |\n| Stock on night (`#E8EEE7` on `#0A110D`) | 16.21:1 | PASS | Text at any size |\n| Bearing on night (`#93A398` on `#0A110D`) | 7.22:1 | PASS | Text at any size |\n| Lichen as type, night (`#C9D94E` on `#0A110D`) | 12.30:1 | PASS | Text at any size |\n| Mist as secondary type (`#A9BBB0` on `#0A110D`) | 9.48:1 | PASS | Text at any size |\n| Ink on the lichen field (`#16211B` on `#C9D94E`) | 10.67:1 | PASS | Text at any size |\n| Primary button label (`#0A110D` on `#E8EEE7`) | 16.21:1 | PASS | Text at any size |\n| Range accent as type (`#557347` on `#F2F4EE`) | 4.82:1 | PASS | Text at any size |\n| Range accent as type, night (`#5A8F67` on `#0A110D`) | 5.06:1 | PASS | Text at any size |\n\n## CVD Safety Gate\n\nDeuteranopia, Protanopia, and Tritanopia simulated in OKLab across 2 pair(s) (threshold: ΔE_OK ≥ 0.045). Minimum ΔE_OK = **0.243** — **PASS**.\n\n| Pair | Deuteranopia ΔE_OK | Protanopia ΔE_OK | Tritanopia ΔE_OK | Min ΔE_OK | Status |\n|---|---:|---:|---:|---:|---|\n| Accent vs Ink | 0.261 | 0.243 | 0.297 | 0.243 | PASS |\n| Accent vs Ground | 0.486 | 0.503 | 0.501 | 0.486 | PASS |\n\n",
+    "svgs": {
+      "glyph.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Hachure\"><path d=\"M3 36L61 12V57H3Z\" fill=\"var(--hx-mark-ink, #16211B)\"/><path d=\"M3 29L61 5V12L3 36Z\" fill=\"var(--hx-sheet, #C9D94E)\"/></svg>\n",
+      "icon.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Hachure\"><path d=\"M3 36L61 12V57H3Z\" fill=\"var(--hx-mark-ink, #16211B)\"/><path d=\"M3 29L61 5V12L3 36Z\" fill=\"var(--hx-sheet, #C9D94E)\"/></svg>\n",
+      "lockup-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 244 64\" width=\"244\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Hachure lockup\">\n  <svg x=\"0\" y=\"0\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\" color=\"#F2F4EE\"><path d=\"M3 36L61 12V57H3Z\" fill=\"var(--hx-mark-ink, #F2F4EE)\"/><path d=\"M3 29L61 5V12L3 36Z\" fill=\"var(--hx-sheet, #C9D94E)\"/></svg>\n  <svg x=\"74\" y=\"18\" width=\"160\" height=\"28\" viewBox=\"0 0 1145.04 200\" color=\"#F2F4EE\"><!-- Geist Mono 700, outlined by scripts/hachure-wordmark.py. Never set as live text. -->\n  <g transform=\"scale(0.28) translate(-78.4 710)\">\n    <path d=\"M78.4 0.0V-710.0H214.0V-421.4L202.8 -431.2Q215.2 -472.2 238.3 -497.8Q261.4 -523.4 294.0 -535.7Q326.6 -548.0 366.4 -548.0Q421.6 -548.0 457.8 -523.1Q494.0 -498.2 511.8 -452.7Q529.6 -407.2 529.6 -345.8V0.0H394.0V-317.6Q394.0 -380.2 373.1 -406.7Q352.2 -433.2 314.2 -433.2Q270.6 -433.2 242.3 -402.0Q214.0 -370.8 214.0 -308.8V0.0ZM834.0 12.0Q784.6 12.0 744.0 -6.0Q703.4 -24.0 679.5 -58.0Q655.6 -92.0 655.6 -139.2Q655.6 -207.2 699.1 -245.0Q742.6 -282.8 818.8 -299.2L980.0 -334.0Q980.0 -384.6 959.7 -411.9Q939.4 -439.2 893.2 -439.2Q852.6 -439.2 830.6 -418.9Q808.6 -398.6 802.0 -366.4L662.0 -374.0Q677.0 -452.6 737.7 -500.3Q798.4 -548.0 890.8 -548.0Q1006.6 -548.0 1061.1 -489.6Q1115.6 -431.2 1115.6 -326.0V-137.2Q1115.6 -116.8 1123.0 -109.2Q1130.4 -101.6 1144.0 -101.6H1166.0V0.0Q1160.0 1.0 1146.1 2.7Q1132.2 4.4 1117.2 4.4Q1077.2 4.4 1049.2 -9.6Q1021.2 -23.6 1006.5 -50.8Q991.8 -78.0 990.2 -116.4H1005.0Q1000.4 -80.0 978.1 -50.7Q955.8 -21.4 919.1 -4.7Q882.4 12.0 834.0 12.0ZM861.8 -89.6Q899.6 -89.6 926.0 -103.3Q952.4 -117.0 966.2 -143.3Q980.0 -169.6 980.0 -206.4V-238.0L861.2 -212.0Q824.6 -204.4 809.9 -189.0Q795.2 -173.6 795.2 -146.0Q795.2 -119.8 812.3 -104.7Q829.4 -89.6 861.8 -89.6ZM1529.2 12.0Q1452.8 12.0 1394.5 -23.2Q1336.2 -58.4 1303.5 -121.5Q1270.8 -184.6 1270.8 -268.0Q1270.8 -351.4 1303.5 -414.3Q1336.2 -477.2 1394.5 -512.6Q1452.8 -548.0 1529.2 -548.0Q1592.4 -548.0 1644.1 -522.9Q1695.8 -497.8 1729.4 -451.7Q1763.0 -405.6 1771.6 -342.4L1636.8 -335.2Q1626.6 -380.4 1598.9 -404.4Q1571.2 -428.4 1530.4 -428.4Q1474.8 -428.4 1443.2 -385.5Q1411.6 -342.6 1411.6 -268.0Q1411.6 -193.4 1443.2 -150.5Q1474.8 -107.6 1530.4 -107.6Q1571.8 -107.6 1600.3 -132.8Q1628.8 -158.0 1638.4 -206.0L1773.2 -198.8Q1764.6 -135.6 1730.9 -88.2Q1697.2 -40.8 1645.1 -14.4Q1593.0 12.0 1529.2 12.0ZM1908.4 0.0V-710.0H2044.0V-421.4L2032.8 -431.2Q2045.2 -472.2 2068.3 -497.8Q2091.4 -523.4 2124.0 -535.7Q2156.6 -548.0 2196.4 -548.0Q2251.6 -548.0 2287.8 -523.1Q2324.0 -498.2 2341.8 -452.7Q2359.6 -407.2 2359.6 -345.8V0.0H2224.0V-317.6Q2224.0 -380.2 2203.1 -406.7Q2182.2 -433.2 2144.2 -433.2Q2100.6 -433.2 2072.3 -402.0Q2044.0 -370.8 2044.0 -308.8V0.0ZM2677.2 12.0Q2601.8 12.0 2558.1 -38.5Q2514.4 -89.0 2514.4 -184.8V-536.0H2650.0V-219.2Q2650.0 -157.2 2670.3 -130.0Q2690.6 -102.8 2730.2 -102.8Q2771.2 -102.8 2799.4 -134.0Q2827.6 -165.2 2827.6 -224.8V-536.0H2963.2V0.0H2838.2L2835.2 -154.4L2851.2 -150.4Q2840.0 -72.8 2794.7 -30.4Q2749.4 12.0 2677.2 12.0ZM3122.0 0.0V-107.6H3308.2L3250.4 -50.2V-486.2L3308.2 -428.4H3122.0V-536.0H3350.4L3362.6 -374.8L3351.0 -384.4Q3357.2 -458.8 3389.7 -497.4Q3422.2 -536.0 3487.6 -536.0H3608.0V-425.2H3497.6Q3459.8 -425.2 3435.1 -412.1Q3410.4 -399.0 3398.2 -373.1Q3386.0 -347.2 3386.0 -308.0V-50.2L3328.6 -107.6H3549.2V0.0ZM3962.4 12.0Q3887.4 12.0 3829.9 -22.3Q3772.4 -56.6 3740.2 -119.7Q3708.0 -182.8 3708.0 -268.0Q3708.0 -351.4 3739.9 -414.3Q3771.8 -477.2 3828.6 -512.6Q3885.4 -548.0 3960.8 -548.0Q4034.6 -548.0 4091.2 -513.1Q4147.8 -478.2 4179.9 -414.7Q4212.0 -351.2 4212.0 -265.2V-231.2H3847.6Q3852.6 -171.4 3884.1 -139.5Q3915.6 -107.6 3965.4 -107.6Q4003.0 -107.6 4029.0 -125.5Q4055.0 -143.4 4065.0 -173.2L4201.2 -163.8Q4174.2 -79.6 4113.6 -33.8Q4053.0 12.0 3962.4 12.0ZM3849.4 -323.8H4066.6Q4061.8 -376.2 4033.0 -402.3Q4004.2 -428.4 3959.6 -428.4Q3914.2 -428.4 3885.5 -401.7Q3856.8 -375.0 3849.4 -323.8Z\" fill=\"var(--hx-ink, #F2F4EE)\"/>\n  </g></svg>\n</svg>\n",
+      "lockup-stacked.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 184 112\" width=\"184\" height=\"112\" fill=\"none\" role=\"img\" aria-label=\"Hachure stacked lockup\">\n  <svg x=\"60\" y=\"4\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\" color=\"#16211B\"><path d=\"M3 36L61 12V57H3Z\" fill=\"var(--hx-mark-ink, #16211B)\"/><path d=\"M3 29L61 5V12L3 36Z\" fill=\"var(--hx-sheet, #C9D94E)\"/></svg>\n  <svg x=\"12\" y=\"76\" width=\"160\" height=\"28\" viewBox=\"0 0 1145.04 200\" color=\"#16211B\"><!-- Geist Mono 700, outlined by scripts/hachure-wordmark.py. Never set as live text. -->\n  <g transform=\"scale(0.28) translate(-78.4 710)\">\n    <path d=\"M78.4 0.0V-710.0H214.0V-421.4L202.8 -431.2Q215.2 -472.2 238.3 -497.8Q261.4 -523.4 294.0 -535.7Q326.6 -548.0 366.4 -548.0Q421.6 -548.0 457.8 -523.1Q494.0 -498.2 511.8 -452.7Q529.6 -407.2 529.6 -345.8V0.0H394.0V-317.6Q394.0 -380.2 373.1 -406.7Q352.2 -433.2 314.2 -433.2Q270.6 -433.2 242.3 -402.0Q214.0 -370.8 214.0 -308.8V0.0ZM834.0 12.0Q784.6 12.0 744.0 -6.0Q703.4 -24.0 679.5 -58.0Q655.6 -92.0 655.6 -139.2Q655.6 -207.2 699.1 -245.0Q742.6 -282.8 818.8 -299.2L980.0 -334.0Q980.0 -384.6 959.7 -411.9Q939.4 -439.2 893.2 -439.2Q852.6 -439.2 830.6 -418.9Q808.6 -398.6 802.0 -366.4L662.0 -374.0Q677.0 -452.6 737.7 -500.3Q798.4 -548.0 890.8 -548.0Q1006.6 -548.0 1061.1 -489.6Q1115.6 -431.2 1115.6 -326.0V-137.2Q1115.6 -116.8 1123.0 -109.2Q1130.4 -101.6 1144.0 -101.6H1166.0V0.0Q1160.0 1.0 1146.1 2.7Q1132.2 4.4 1117.2 4.4Q1077.2 4.4 1049.2 -9.6Q1021.2 -23.6 1006.5 -50.8Q991.8 -78.0 990.2 -116.4H1005.0Q1000.4 -80.0 978.1 -50.7Q955.8 -21.4 919.1 -4.7Q882.4 12.0 834.0 12.0ZM861.8 -89.6Q899.6 -89.6 926.0 -103.3Q952.4 -117.0 966.2 -143.3Q980.0 -169.6 980.0 -206.4V-238.0L861.2 -212.0Q824.6 -204.4 809.9 -189.0Q795.2 -173.6 795.2 -146.0Q795.2 -119.8 812.3 -104.7Q829.4 -89.6 861.8 -89.6ZM1529.2 12.0Q1452.8 12.0 1394.5 -23.2Q1336.2 -58.4 1303.5 -121.5Q1270.8 -184.6 1270.8 -268.0Q1270.8 -351.4 1303.5 -414.3Q1336.2 -477.2 1394.5 -512.6Q1452.8 -548.0 1529.2 -548.0Q1592.4 -548.0 1644.1 -522.9Q1695.8 -497.8 1729.4 -451.7Q1763.0 -405.6 1771.6 -342.4L1636.8 -335.2Q1626.6 -380.4 1598.9 -404.4Q1571.2 -428.4 1530.4 -428.4Q1474.8 -428.4 1443.2 -385.5Q1411.6 -342.6 1411.6 -268.0Q1411.6 -193.4 1443.2 -150.5Q1474.8 -107.6 1530.4 -107.6Q1571.8 -107.6 1600.3 -132.8Q1628.8 -158.0 1638.4 -206.0L1773.2 -198.8Q1764.6 -135.6 1730.9 -88.2Q1697.2 -40.8 1645.1 -14.4Q1593.0 12.0 1529.2 12.0ZM1908.4 0.0V-710.0H2044.0V-421.4L2032.8 -431.2Q2045.2 -472.2 2068.3 -497.8Q2091.4 -523.4 2124.0 -535.7Q2156.6 -548.0 2196.4 -548.0Q2251.6 -548.0 2287.8 -523.1Q2324.0 -498.2 2341.8 -452.7Q2359.6 -407.2 2359.6 -345.8V0.0H2224.0V-317.6Q2224.0 -380.2 2203.1 -406.7Q2182.2 -433.2 2144.2 -433.2Q2100.6 -433.2 2072.3 -402.0Q2044.0 -370.8 2044.0 -308.8V0.0ZM2677.2 12.0Q2601.8 12.0 2558.1 -38.5Q2514.4 -89.0 2514.4 -184.8V-536.0H2650.0V-219.2Q2650.0 -157.2 2670.3 -130.0Q2690.6 -102.8 2730.2 -102.8Q2771.2 -102.8 2799.4 -134.0Q2827.6 -165.2 2827.6 -224.8V-536.0H2963.2V0.0H2838.2L2835.2 -154.4L2851.2 -150.4Q2840.0 -72.8 2794.7 -30.4Q2749.4 12.0 2677.2 12.0ZM3122.0 0.0V-107.6H3308.2L3250.4 -50.2V-486.2L3308.2 -428.4H3122.0V-536.0H3350.4L3362.6 -374.8L3351.0 -384.4Q3357.2 -458.8 3389.7 -497.4Q3422.2 -536.0 3487.6 -536.0H3608.0V-425.2H3497.6Q3459.8 -425.2 3435.1 -412.1Q3410.4 -399.0 3398.2 -373.1Q3386.0 -347.2 3386.0 -308.0V-50.2L3328.6 -107.6H3549.2V0.0ZM3962.4 12.0Q3887.4 12.0 3829.9 -22.3Q3772.4 -56.6 3740.2 -119.7Q3708.0 -182.8 3708.0 -268.0Q3708.0 -351.4 3739.9 -414.3Q3771.8 -477.2 3828.6 -512.6Q3885.4 -548.0 3960.8 -548.0Q4034.6 -548.0 4091.2 -513.1Q4147.8 -478.2 4179.9 -414.7Q4212.0 -351.2 4212.0 -265.2V-231.2H3847.6Q3852.6 -171.4 3884.1 -139.5Q3915.6 -107.6 3965.4 -107.6Q4003.0 -107.6 4029.0 -125.5Q4055.0 -143.4 4065.0 -173.2L4201.2 -163.8Q4174.2 -79.6 4113.6 -33.8Q4053.0 12.0 3962.4 12.0ZM3849.4 -323.8H4066.6Q4061.8 -376.2 4033.0 -402.3Q4004.2 -428.4 3959.6 -428.4Q3914.2 -428.4 3885.5 -401.7Q3856.8 -375.0 3849.4 -323.8Z\" fill=\"var(--hx-ink, #16211B)\"/>\n  </g></svg>\n</svg>\n",
+      "lockup.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 268.66 56\" width=\"268.66\" height=\"56\" role=\"img\" aria-label=\"Hachure\">\n  <g transform=\"translate(0 0) scale(0.88)\" color=\"var(--hx-ink, #16211B)\"><path d=\"M3 36L61 12V57H3Z\" fill=\"var(--hx-mark-ink, #16211B)\"/><path d=\"M3 29L61 5V12L3 36Z\" fill=\"var(--hx-sheet, #C9D94E)\"/></g>\n  <g transform=\"translate(72 11) scale(0.05) translate(-78.4 710)\">\n    <path d=\"M78.4 0.0V-710.0H214.0V-421.4L202.8 -431.2Q215.2 -472.2 238.3 -497.8Q261.4 -523.4 294.0 -535.7Q326.6 -548.0 366.4 -548.0Q421.6 -548.0 457.8 -523.1Q494.0 -498.2 511.8 -452.7Q529.6 -407.2 529.6 -345.8V0.0H394.0V-317.6Q394.0 -380.2 373.1 -406.7Q352.2 -433.2 314.2 -433.2Q270.6 -433.2 242.3 -402.0Q214.0 -370.8 214.0 -308.8V0.0ZM834.0 12.0Q784.6 12.0 744.0 -6.0Q703.4 -24.0 679.5 -58.0Q655.6 -92.0 655.6 -139.2Q655.6 -207.2 699.1 -245.0Q742.6 -282.8 818.8 -299.2L980.0 -334.0Q980.0 -384.6 959.7 -411.9Q939.4 -439.2 893.2 -439.2Q852.6 -439.2 830.6 -418.9Q808.6 -398.6 802.0 -366.4L662.0 -374.0Q677.0 -452.6 737.7 -500.3Q798.4 -548.0 890.8 -548.0Q1006.6 -548.0 1061.1 -489.6Q1115.6 -431.2 1115.6 -326.0V-137.2Q1115.6 -116.8 1123.0 -109.2Q1130.4 -101.6 1144.0 -101.6H1166.0V0.0Q1160.0 1.0 1146.1 2.7Q1132.2 4.4 1117.2 4.4Q1077.2 4.4 1049.2 -9.6Q1021.2 -23.6 1006.5 -50.8Q991.8 -78.0 990.2 -116.4H1005.0Q1000.4 -80.0 978.1 -50.7Q955.8 -21.4 919.1 -4.7Q882.4 12.0 834.0 12.0ZM861.8 -89.6Q899.6 -89.6 926.0 -103.3Q952.4 -117.0 966.2 -143.3Q980.0 -169.6 980.0 -206.4V-238.0L861.2 -212.0Q824.6 -204.4 809.9 -189.0Q795.2 -173.6 795.2 -146.0Q795.2 -119.8 812.3 -104.7Q829.4 -89.6 861.8 -89.6ZM1529.2 12.0Q1452.8 12.0 1394.5 -23.2Q1336.2 -58.4 1303.5 -121.5Q1270.8 -184.6 1270.8 -268.0Q1270.8 -351.4 1303.5 -414.3Q1336.2 -477.2 1394.5 -512.6Q1452.8 -548.0 1529.2 -548.0Q1592.4 -548.0 1644.1 -522.9Q1695.8 -497.8 1729.4 -451.7Q1763.0 -405.6 1771.6 -342.4L1636.8 -335.2Q1626.6 -380.4 1598.9 -404.4Q1571.2 -428.4 1530.4 -428.4Q1474.8 -428.4 1443.2 -385.5Q1411.6 -342.6 1411.6 -268.0Q1411.6 -193.4 1443.2 -150.5Q1474.8 -107.6 1530.4 -107.6Q1571.8 -107.6 1600.3 -132.8Q1628.8 -158.0 1638.4 -206.0L1773.2 -198.8Q1764.6 -135.6 1730.9 -88.2Q1697.2 -40.8 1645.1 -14.4Q1593.0 12.0 1529.2 12.0ZM1908.4 0.0V-710.0H2044.0V-421.4L2032.8 -431.2Q2045.2 -472.2 2068.3 -497.8Q2091.4 -523.4 2124.0 -535.7Q2156.6 -548.0 2196.4 -548.0Q2251.6 -548.0 2287.8 -523.1Q2324.0 -498.2 2341.8 -452.7Q2359.6 -407.2 2359.6 -345.8V0.0H2224.0V-317.6Q2224.0 -380.2 2203.1 -406.7Q2182.2 -433.2 2144.2 -433.2Q2100.6 -433.2 2072.3 -402.0Q2044.0 -370.8 2044.0 -308.8V0.0ZM2677.2 12.0Q2601.8 12.0 2558.1 -38.5Q2514.4 -89.0 2514.4 -184.8V-536.0H2650.0V-219.2Q2650.0 -157.2 2670.3 -130.0Q2690.6 -102.8 2730.2 -102.8Q2771.2 -102.8 2799.4 -134.0Q2827.6 -165.2 2827.6 -224.8V-536.0H2963.2V0.0H2838.2L2835.2 -154.4L2851.2 -150.4Q2840.0 -72.8 2794.7 -30.4Q2749.4 12.0 2677.2 12.0ZM3122.0 0.0V-107.6H3308.2L3250.4 -50.2V-486.2L3308.2 -428.4H3122.0V-536.0H3350.4L3362.6 -374.8L3351.0 -384.4Q3357.2 -458.8 3389.7 -497.4Q3422.2 -536.0 3487.6 -536.0H3608.0V-425.2H3497.6Q3459.8 -425.2 3435.1 -412.1Q3410.4 -399.0 3398.2 -373.1Q3386.0 -347.2 3386.0 -308.0V-50.2L3328.6 -107.6H3549.2V0.0ZM3962.4 12.0Q3887.4 12.0 3829.9 -22.3Q3772.4 -56.6 3740.2 -119.7Q3708.0 -182.8 3708.0 -268.0Q3708.0 -351.4 3739.9 -414.3Q3771.8 -477.2 3828.6 -512.6Q3885.4 -548.0 3960.8 -548.0Q4034.6 -548.0 4091.2 -513.1Q4147.8 -478.2 4179.9 -414.7Q4212.0 -351.2 4212.0 -265.2V-231.2H3847.6Q3852.6 -171.4 3884.1 -139.5Q3915.6 -107.6 3965.4 -107.6Q4003.0 -107.6 4029.0 -125.5Q4055.0 -143.4 4065.0 -173.2L4201.2 -163.8Q4174.2 -79.6 4113.6 -33.8Q4053.0 12.0 3962.4 12.0ZM3849.4 -323.8H4066.6Q4061.8 -376.2 4033.0 -402.3Q4004.2 -428.4 3959.6 -428.4Q3914.2 -428.4 3885.5 -401.7Q3856.8 -375.0 3849.4 -323.8Z\" fill=\"var(--hx-ink, #16211B)\"/>\n  </g>\n</svg>\n",
+      "mark-compact-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"16\" height=\"16\" role=\"img\" aria-label=\"Hachure\"><path d=\"M3 36L61 12V57H3Z\" fill=\"var(--hx-mark-ink, #F2F4EE)\"/><path d=\"M3 29L61 5V12L3 36Z\" fill=\"var(--hx-sheet, #C9D94E)\"/></svg>\n",
+      "mark-compact.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"16\" height=\"16\" role=\"img\" aria-label=\"Hachure\"><path d=\"M3 36L61 12V57H3Z\" fill=\"var(--hx-mark-ink, #16211B)\"/><path d=\"M3 29L61 5V12L3 36Z\" fill=\"var(--hx-sheet, #C9D94E)\"/></svg>\n",
+      "mark-mono.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Hachure mono\"><path d=\"M3 36L61 12V57H3Z\" fill=\"var(--hx-mark-ink, #16211B)\"/><path d=\"M3 29L61 5V12L3 36Z\" fill=\"currentColor\"/></svg>\n",
+      "mark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Hachure\"><path d=\"M3 36L61 12V57H3Z\" fill=\"var(--hx-mark-ink, #F2F4EE)\"/><path d=\"M3 29L61 5V12L3 36Z\" fill=\"var(--hx-sheet, #C9D94E)\"/></svg>\n",
+      "mark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Hachure\"><path d=\"M3 36L61 12V57H3Z\" fill=\"var(--hx-mark-ink, #16211B)\"/><path d=\"M3 29L61 5V12L3 36Z\" fill=\"var(--hx-sheet, #C9D94E)\"/></svg>\n",
+      "wordmark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1145.04 200\" width=\"1145.04\" height=\"200\" role=\"img\" aria-label=\"hachure\">\n  <!-- Geist Mono 700, outlined by scripts/hachure-wordmark.py. Never set as live text. -->\n  <g transform=\"scale(0.28) translate(-78.4 710)\">\n    <path d=\"M78.4 0.0V-710.0H214.0V-421.4L202.8 -431.2Q215.2 -472.2 238.3 -497.8Q261.4 -523.4 294.0 -535.7Q326.6 -548.0 366.4 -548.0Q421.6 -548.0 457.8 -523.1Q494.0 -498.2 511.8 -452.7Q529.6 -407.2 529.6 -345.8V0.0H394.0V-317.6Q394.0 -380.2 373.1 -406.7Q352.2 -433.2 314.2 -433.2Q270.6 -433.2 242.3 -402.0Q214.0 -370.8 214.0 -308.8V0.0ZM834.0 12.0Q784.6 12.0 744.0 -6.0Q703.4 -24.0 679.5 -58.0Q655.6 -92.0 655.6 -139.2Q655.6 -207.2 699.1 -245.0Q742.6 -282.8 818.8 -299.2L980.0 -334.0Q980.0 -384.6 959.7 -411.9Q939.4 -439.2 893.2 -439.2Q852.6 -439.2 830.6 -418.9Q808.6 -398.6 802.0 -366.4L662.0 -374.0Q677.0 -452.6 737.7 -500.3Q798.4 -548.0 890.8 -548.0Q1006.6 -548.0 1061.1 -489.6Q1115.6 -431.2 1115.6 -326.0V-137.2Q1115.6 -116.8 1123.0 -109.2Q1130.4 -101.6 1144.0 -101.6H1166.0V0.0Q1160.0 1.0 1146.1 2.7Q1132.2 4.4 1117.2 4.4Q1077.2 4.4 1049.2 -9.6Q1021.2 -23.6 1006.5 -50.8Q991.8 -78.0 990.2 -116.4H1005.0Q1000.4 -80.0 978.1 -50.7Q955.8 -21.4 919.1 -4.7Q882.4 12.0 834.0 12.0ZM861.8 -89.6Q899.6 -89.6 926.0 -103.3Q952.4 -117.0 966.2 -143.3Q980.0 -169.6 980.0 -206.4V-238.0L861.2 -212.0Q824.6 -204.4 809.9 -189.0Q795.2 -173.6 795.2 -146.0Q795.2 -119.8 812.3 -104.7Q829.4 -89.6 861.8 -89.6ZM1529.2 12.0Q1452.8 12.0 1394.5 -23.2Q1336.2 -58.4 1303.5 -121.5Q1270.8 -184.6 1270.8 -268.0Q1270.8 -351.4 1303.5 -414.3Q1336.2 -477.2 1394.5 -512.6Q1452.8 -548.0 1529.2 -548.0Q1592.4 -548.0 1644.1 -522.9Q1695.8 -497.8 1729.4 -451.7Q1763.0 -405.6 1771.6 -342.4L1636.8 -335.2Q1626.6 -380.4 1598.9 -404.4Q1571.2 -428.4 1530.4 -428.4Q1474.8 -428.4 1443.2 -385.5Q1411.6 -342.6 1411.6 -268.0Q1411.6 -193.4 1443.2 -150.5Q1474.8 -107.6 1530.4 -107.6Q1571.8 -107.6 1600.3 -132.8Q1628.8 -158.0 1638.4 -206.0L1773.2 -198.8Q1764.6 -135.6 1730.9 -88.2Q1697.2 -40.8 1645.1 -14.4Q1593.0 12.0 1529.2 12.0ZM1908.4 0.0V-710.0H2044.0V-421.4L2032.8 -431.2Q2045.2 -472.2 2068.3 -497.8Q2091.4 -523.4 2124.0 -535.7Q2156.6 -548.0 2196.4 -548.0Q2251.6 -548.0 2287.8 -523.1Q2324.0 -498.2 2341.8 -452.7Q2359.6 -407.2 2359.6 -345.8V0.0H2224.0V-317.6Q2224.0 -380.2 2203.1 -406.7Q2182.2 -433.2 2144.2 -433.2Q2100.6 -433.2 2072.3 -402.0Q2044.0 -370.8 2044.0 -308.8V0.0ZM2677.2 12.0Q2601.8 12.0 2558.1 -38.5Q2514.4 -89.0 2514.4 -184.8V-536.0H2650.0V-219.2Q2650.0 -157.2 2670.3 -130.0Q2690.6 -102.8 2730.2 -102.8Q2771.2 -102.8 2799.4 -134.0Q2827.6 -165.2 2827.6 -224.8V-536.0H2963.2V0.0H2838.2L2835.2 -154.4L2851.2 -150.4Q2840.0 -72.8 2794.7 -30.4Q2749.4 12.0 2677.2 12.0ZM3122.0 0.0V-107.6H3308.2L3250.4 -50.2V-486.2L3308.2 -428.4H3122.0V-536.0H3350.4L3362.6 -374.8L3351.0 -384.4Q3357.2 -458.8 3389.7 -497.4Q3422.2 -536.0 3487.6 -536.0H3608.0V-425.2H3497.6Q3459.8 -425.2 3435.1 -412.1Q3410.4 -399.0 3398.2 -373.1Q3386.0 -347.2 3386.0 -308.0V-50.2L3328.6 -107.6H3549.2V0.0ZM3962.4 12.0Q3887.4 12.0 3829.9 -22.3Q3772.4 -56.6 3740.2 -119.7Q3708.0 -182.8 3708.0 -268.0Q3708.0 -351.4 3739.9 -414.3Q3771.8 -477.2 3828.6 -512.6Q3885.4 -548.0 3960.8 -548.0Q4034.6 -548.0 4091.2 -513.1Q4147.8 -478.2 4179.9 -414.7Q4212.0 -351.2 4212.0 -265.2V-231.2H3847.6Q3852.6 -171.4 3884.1 -139.5Q3915.6 -107.6 3965.4 -107.6Q4003.0 -107.6 4029.0 -125.5Q4055.0 -143.4 4065.0 -173.2L4201.2 -163.8Q4174.2 -79.6 4113.6 -33.8Q4053.0 12.0 3962.4 12.0ZM3849.4 -323.8H4066.6Q4061.8 -376.2 4033.0 -402.3Q4004.2 -428.4 3959.6 -428.4Q3914.2 -428.4 3885.5 -401.7Q3856.8 -375.0 3849.4 -323.8Z\" fill=\"var(--hx-ink, #F2F4EE)\"/>\n  </g>\n</svg>\n",
+      "wordmark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1145.04 200\" width=\"1145.04\" height=\"200\" role=\"img\" aria-label=\"hachure\">\n  <!-- Geist Mono 700, outlined by scripts/hachure-wordmark.py. Never set as live text. -->\n  <g transform=\"scale(0.28) translate(-78.4 710)\">\n    <path d=\"M78.4 0.0V-710.0H214.0V-421.4L202.8 -431.2Q215.2 -472.2 238.3 -497.8Q261.4 -523.4 294.0 -535.7Q326.6 -548.0 366.4 -548.0Q421.6 -548.0 457.8 -523.1Q494.0 -498.2 511.8 -452.7Q529.6 -407.2 529.6 -345.8V0.0H394.0V-317.6Q394.0 -380.2 373.1 -406.7Q352.2 -433.2 314.2 -433.2Q270.6 -433.2 242.3 -402.0Q214.0 -370.8 214.0 -308.8V0.0ZM834.0 12.0Q784.6 12.0 744.0 -6.0Q703.4 -24.0 679.5 -58.0Q655.6 -92.0 655.6 -139.2Q655.6 -207.2 699.1 -245.0Q742.6 -282.8 818.8 -299.2L980.0 -334.0Q980.0 -384.6 959.7 -411.9Q939.4 -439.2 893.2 -439.2Q852.6 -439.2 830.6 -418.9Q808.6 -398.6 802.0 -366.4L662.0 -374.0Q677.0 -452.6 737.7 -500.3Q798.4 -548.0 890.8 -548.0Q1006.6 -548.0 1061.1 -489.6Q1115.6 -431.2 1115.6 -326.0V-137.2Q1115.6 -116.8 1123.0 -109.2Q1130.4 -101.6 1144.0 -101.6H1166.0V0.0Q1160.0 1.0 1146.1 2.7Q1132.2 4.4 1117.2 4.4Q1077.2 4.4 1049.2 -9.6Q1021.2 -23.6 1006.5 -50.8Q991.8 -78.0 990.2 -116.4H1005.0Q1000.4 -80.0 978.1 -50.7Q955.8 -21.4 919.1 -4.7Q882.4 12.0 834.0 12.0ZM861.8 -89.6Q899.6 -89.6 926.0 -103.3Q952.4 -117.0 966.2 -143.3Q980.0 -169.6 980.0 -206.4V-238.0L861.2 -212.0Q824.6 -204.4 809.9 -189.0Q795.2 -173.6 795.2 -146.0Q795.2 -119.8 812.3 -104.7Q829.4 -89.6 861.8 -89.6ZM1529.2 12.0Q1452.8 12.0 1394.5 -23.2Q1336.2 -58.4 1303.5 -121.5Q1270.8 -184.6 1270.8 -268.0Q1270.8 -351.4 1303.5 -414.3Q1336.2 -477.2 1394.5 -512.6Q1452.8 -548.0 1529.2 -548.0Q1592.4 -548.0 1644.1 -522.9Q1695.8 -497.8 1729.4 -451.7Q1763.0 -405.6 1771.6 -342.4L1636.8 -335.2Q1626.6 -380.4 1598.9 -404.4Q1571.2 -428.4 1530.4 -428.4Q1474.8 -428.4 1443.2 -385.5Q1411.6 -342.6 1411.6 -268.0Q1411.6 -193.4 1443.2 -150.5Q1474.8 -107.6 1530.4 -107.6Q1571.8 -107.6 1600.3 -132.8Q1628.8 -158.0 1638.4 -206.0L1773.2 -198.8Q1764.6 -135.6 1730.9 -88.2Q1697.2 -40.8 1645.1 -14.4Q1593.0 12.0 1529.2 12.0ZM1908.4 0.0V-710.0H2044.0V-421.4L2032.8 -431.2Q2045.2 -472.2 2068.3 -497.8Q2091.4 -523.4 2124.0 -535.7Q2156.6 -548.0 2196.4 -548.0Q2251.6 -548.0 2287.8 -523.1Q2324.0 -498.2 2341.8 -452.7Q2359.6 -407.2 2359.6 -345.8V0.0H2224.0V-317.6Q2224.0 -380.2 2203.1 -406.7Q2182.2 -433.2 2144.2 -433.2Q2100.6 -433.2 2072.3 -402.0Q2044.0 -370.8 2044.0 -308.8V0.0ZM2677.2 12.0Q2601.8 12.0 2558.1 -38.5Q2514.4 -89.0 2514.4 -184.8V-536.0H2650.0V-219.2Q2650.0 -157.2 2670.3 -130.0Q2690.6 -102.8 2730.2 -102.8Q2771.2 -102.8 2799.4 -134.0Q2827.6 -165.2 2827.6 -224.8V-536.0H2963.2V0.0H2838.2L2835.2 -154.4L2851.2 -150.4Q2840.0 -72.8 2794.7 -30.4Q2749.4 12.0 2677.2 12.0ZM3122.0 0.0V-107.6H3308.2L3250.4 -50.2V-486.2L3308.2 -428.4H3122.0V-536.0H3350.4L3362.6 -374.8L3351.0 -384.4Q3357.2 -458.8 3389.7 -497.4Q3422.2 -536.0 3487.6 -536.0H3608.0V-425.2H3497.6Q3459.8 -425.2 3435.1 -412.1Q3410.4 -399.0 3398.2 -373.1Q3386.0 -347.2 3386.0 -308.0V-50.2L3328.6 -107.6H3549.2V0.0ZM3962.4 12.0Q3887.4 12.0 3829.9 -22.3Q3772.4 -56.6 3740.2 -119.7Q3708.0 -182.8 3708.0 -268.0Q3708.0 -351.4 3739.9 -414.3Q3771.8 -477.2 3828.6 -512.6Q3885.4 -548.0 3960.8 -548.0Q4034.6 -548.0 4091.2 -513.1Q4147.8 -478.2 4179.9 -414.7Q4212.0 -351.2 4212.0 -265.2V-231.2H3847.6Q3852.6 -171.4 3884.1 -139.5Q3915.6 -107.6 3965.4 -107.6Q4003.0 -107.6 4029.0 -125.5Q4055.0 -143.4 4065.0 -173.2L4201.2 -163.8Q4174.2 -79.6 4113.6 -33.8Q4053.0 12.0 3962.4 12.0ZM3849.4 -323.8H4066.6Q4061.8 -376.2 4033.0 -402.3Q4004.2 -428.4 3959.6 -428.4Q3914.2 -428.4 3885.5 -401.7Q3856.8 -375.0 3849.4 -323.8Z\" fill=\"var(--hx-ink, #16211B)\"/>\n  </g>\n</svg>\n"
+    },
+    "castSvgs": {
+      "beacon.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Beacon companion mark\">\n  <path d=\"M32 8L46 22L32 36L18 22Z M10 46H54V54H10Z\" fill=\"#16211B\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "grid.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Grid companion mark\">\n  <path d=\"M10 10H28V28H10Z M36 10H54V28H36Z M10 36H28V54H10Z M36 36H54V54H36Z\" fill=\"#16211B\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "notch.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Notch companion mark\">\n  <path d=\"M10 10H54V54H10V36H26V28H10Z\" fill=\"#16211B\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "ridge.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Ridge companion mark\">\n  <path d=\"M6 46H58V52H6Z M8 44L22 22L34 36L46 18L56 44Z\" fill=\"#16211B\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "slab.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Slab companion mark\">\n  <path d=\"M10 40h44v8H10z\" fill=\"#16211B\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "step.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Step companion mark\">\n  <path d=\"M8 44H56V54H8Z M18 30H56V40H18Z M32 16H56V26H32Z\" fill=\"#16211B\" fill-rule=\"evenodd\"/>\n</svg>\n"
+    },
+    "boardNote": "Board verified at 3000x2250 WebP <= 750KB; historical Playwright/photographic boards retain their custom visual composition."
+  }
+}

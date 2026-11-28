@@ -1,0 +1,781 @@
+{
+  "name": "Halation",
+  "slug": "halation",
+  "namespace": "--ha-",
+  "case": "15",
+  "polarity": "dual",
+  "collection": "press",
+  "fonts": {
+    "display": "Syne",
+    "reading": "Schibsted Grotesk",
+    "mono": "Geist Mono"
+  },
+  "primitives": [
+    {
+      "name": "porcelain",
+      "value": "#fdf1ec",
+      "role": "Core · page ground, the warm light surface"
+    },
+    {
+      "name": "shell",
+      "value": "#fffaf7",
+      "role": "Core · solid plate under small type"
+    },
+    {
+      "name": "wash",
+      "value": "#f8dcd8",
+      "role": "Core · raised pane, one tint step over the ground"
+    },
+    {
+      "name": "ink",
+      "value": "#1c0b10",
+      "role": "Core · body ink and the pane body"
+    },
+    {
+      "name": "mute",
+      "value": "#74545f",
+      "role": "Core · secondary text, metadata, labels"
+    },
+    {
+      "name": "coral",
+      "value": "#ff4a34",
+      "role": "Signal · the escaping light — graphic only, never type on porcelain"
+    },
+    {
+      "name": "coral-deep",
+      "value": "#b01f2d",
+      "role": "Signal · the same light at text weight"
+    },
+    {
+      "name": "ember",
+      "value": "#f2892f",
+      "role": "Material · second stop of the spectrum"
+    },
+    {
+      "name": "lilac",
+      "value": "#cbb0d8",
+      "role": "Material · third, cool stop of the spectrum"
+    },
+    {
+      "name": "obsidian",
+      "value": "#0b0409",
+      "role": "Night · page ground, the blue-black the ember falls into"
+    },
+    {
+      "name": "wine",
+      "value": "#240309",
+      "role": "Night · solid plate and pane body"
+    },
+    {
+      "name": "chalk",
+      "value": "#fbeae6",
+      "role": "Night · body ink"
+    },
+    {
+      "name": "mute-night",
+      "value": "#a98e97",
+      "role": "Night · secondary text"
+    },
+    {
+      "name": "coral-light",
+      "value": "#ff8f7d",
+      "role": "Night · the signal, lifted so it reads on wine"
+    },
+    {
+      "name": "crimson",
+      "value": "#8f1026",
+      "role": "State · error, cooler than the signal so it is not mistaken for brand"
+    },
+    {
+      "name": "moss",
+      "value": "#24604b",
+      "role": "State · success, the palette's only cool note"
+    },
+    {
+      "name": "danger-night",
+      "value": "#ff9aa6",
+      "role": "State · error on wine"
+    },
+    {
+      "name": "success-night",
+      "value": "#86d3ae",
+      "role": "State · success on wine"
+    }
+  ],
+  "synthesis": {
+    "essence": "Light does not stop at the edge of what it lights.",
+    "oneSentence": "An interface identity of reeded prismatic glass over warm porcelain: a pane of smoked ribs with a single reed of coral light that runs past its top and bottom edge, proven on a coral field by day and an ember field by night.",
+    "surface": "reeded glass, 4 mm ribs at 9 mm pitch, over porcelain by day and ember by night",
+    "material": "reeded glass, 4 mm ribs at 9 mm pitch, over porcelain by day and ember by night",
+    "edge": "1px specular hairline — white at 55% on the top and left edge only, ink at 10% on the bottom",
+    "track": "constructed"
+  },
+  "mark": {
+    "geometry": "a ribbed pane with one reed of light that runs past its edge to the edge of the canvas",
+    "wordmark": "HALATION"
+  },
+  "overrides": {
+    "reason": "Retrofitted v7.0 case (halation) — preserves exact shipped marks, CSS scopes, token schema, and editorial DESIGN.md without redesign.",
+    "deviations": [
+      "hand-tuned brand SVGs & wordmarks preserved from shipped case",
+      "6-mark companion cast SVGs preserved",
+      "shipped DESIGN.md narrative & contrast/CVD tables preserved",
+      "legacy token schema & multi-layer CSS preserved without redesign",
+      "canonical tokens.json lives in src/features/<slug>/ only (no public copy)"
+    ],
+    "skipGeneratedFields": true,
+    "skipBrandkitHtml": false,
+    "publicTokensCopy": false,
+    "tokensJson": {
+      "meta": {
+        "name": "Halation",
+        "version": "1.0.0",
+        "year": 2026,
+        "author": "Aditya Himawan",
+        "case": "Case 15",
+        "namespace": "--ha-",
+        "archetype": "minimal",
+        "primaryAccent": "coral",
+        "family": "pane-spill",
+        "track": "constructed",
+        "essence": "Light does not stop at the edge of what it lights.",
+        "promise": "Every pane earns its blur: one refraction, one specular edge, one colour that escapes.",
+        "oneSentence": "An interface identity of reeded prismatic glass over warm porcelain: a pane of smoked ribs with a single reed of coral light that runs past its top and bottom edge, proven on a coral field by day and an ember field by night.",
+        "fieldImage": "/brand/halation/field-coral.jpg",
+        "nightFieldImage": "/brand/halation/field-ember.jpg",
+        "gate": "v3.7",
+        "slug": "halation",
+        "polarity": "dual",
+        "legacy": true
+      },
+      "theme": {
+        "family": "pane-spill",
+        "material": "reeded glass, 4 mm ribs at 9 mm pitch, over porcelain by day and ember by night",
+        "edge": "1px specular hairline — white at 55% on the top and left edge only, ink at 10% on the bottom",
+        "offset": "panes lift by the specular edge, never by a shadow; shadow is reserved for the one floating layer",
+        "refraction": "the pane tints what it covers toward coral at 8% and offsets its backdrop by 0.6px",
+        "stroke": "none anywhere in the mark",
+        "tile": "64 grid, 4 unit rib, 36 × 44 pane, 6 gap, 5 × 64 spill to the canvas edge",
+        "radius": "3 on a rib · 8 on a field crop · 14 on a pane · 22 on a sheet · 999 on a pill",
+        "ring": "2px coral-deep, 2px offset, 1px porcelain gap",
+        "density": "4 / 8 / 12 / 16 / 24 / 32 / 48 / 72 / 112",
+        "label": "mono 10.5px, 0.16em, uppercase",
+        "field-recipe": "bands",
+        "mark-form": "a ribbed pane with one reed of light that runs past its edge to the edge of the canvas"
+      },
+      "sections": [
+        "refraction",
+        "thesis",
+        "pane",
+        "spectrum",
+        "measure",
+        "instrument",
+        "nightfall",
+        "spec"
+      ],
+      "primitives": [
+        {
+          "name": "porcelain",
+          "value": "#fdf1ec",
+          "role": "Core · page ground, the warm light surface"
+        },
+        {
+          "name": "shell",
+          "value": "#fffaf7",
+          "role": "Core · solid plate under small type"
+        },
+        {
+          "name": "wash",
+          "value": "#f8dcd8",
+          "role": "Core · raised pane, one tint step over the ground"
+        },
+        {
+          "name": "ink",
+          "value": "#1c0b10",
+          "role": "Core · body ink and the pane body"
+        },
+        {
+          "name": "mute",
+          "value": "#74545f",
+          "role": "Core · secondary text, metadata, labels"
+        },
+        {
+          "name": "coral",
+          "value": "#ff4a34",
+          "role": "Signal · the escaping light — graphic only, never type on porcelain"
+        },
+        {
+          "name": "coral-deep",
+          "value": "#b01f2d",
+          "role": "Signal · the same light at text weight"
+        },
+        {
+          "name": "ember",
+          "value": "#f2892f",
+          "role": "Material · second stop of the spectrum"
+        },
+        {
+          "name": "lilac",
+          "value": "#cbb0d8",
+          "role": "Material · third, cool stop of the spectrum"
+        },
+        {
+          "name": "obsidian",
+          "value": "#0b0409",
+          "role": "Night · page ground, the blue-black the ember falls into"
+        },
+        {
+          "name": "wine",
+          "value": "#240309",
+          "role": "Night · solid plate and pane body"
+        },
+        {
+          "name": "chalk",
+          "value": "#fbeae6",
+          "role": "Night · body ink"
+        },
+        {
+          "name": "mute-night",
+          "value": "#a98e97",
+          "role": "Night · secondary text"
+        },
+        {
+          "name": "coral-light",
+          "value": "#ff8f7d",
+          "role": "Night · the signal, lifted so it reads on wine"
+        },
+        {
+          "name": "crimson",
+          "value": "#8f1026",
+          "role": "State · error, cooler than the signal so it is not mistaken for brand"
+        },
+        {
+          "name": "moss",
+          "value": "#24604b",
+          "role": "State · success, the palette's only cool note"
+        },
+        {
+          "name": "danger-night",
+          "value": "#ff9aa6",
+          "role": "State · error on wine"
+        },
+        {
+          "name": "success-night",
+          "value": "#86d3ae",
+          "role": "State · success on wine"
+        }
+      ],
+      "semantic": {
+        "light": [
+          {
+            "name": "surface-page",
+            "value": "var(--ha-porcelain)",
+            "role": "Day scope — the page"
+          },
+          {
+            "name": "surface-plate",
+            "value": "var(--ha-shell)",
+            "role": "Day scope — solid plate under type"
+          },
+          {
+            "name": "surface-raised",
+            "value": "var(--ha-wash)",
+            "role": "Day scope — a raised pane"
+          },
+          {
+            "name": "text-primary",
+            "value": "var(--ha-ink)",
+            "role": "Day scope — body ink"
+          },
+          {
+            "name": "text-secondary",
+            "value": "var(--ha-mute)",
+            "role": "Day scope — metadata"
+          },
+          {
+            "name": "text-accent",
+            "value": "var(--ha-coral-deep)",
+            "role": "Day scope — accent at text weight"
+          },
+          {
+            "name": "accent",
+            "value": "var(--ha-coral)",
+            "role": "Day scope — the signal, graphic"
+          },
+          {
+            "name": "accent-ink",
+            "value": "var(--ha-ink)",
+            "role": "Type that sits on the signal"
+          },
+          {
+            "name": "glass-tint",
+            "value": "color-mix(in oklab, var(--ha-shell) 56%, transparent)",
+            "role": "A pane's tint — the glass is never untinted"
+          },
+          {
+            "name": "glass-refraction",
+            "value": "color-mix(in oklab, var(--ha-coral) 9%, transparent)",
+            "role": "The colour a pane adds to what it covers"
+          },
+          {
+            "name": "edge-specular",
+            "value": "rgb(255 255 255 / 0.62)",
+            "role": "The 1px top edge that makes a pane lift"
+          },
+          {
+            "name": "rule",
+            "value": "color-mix(in oklab, var(--ha-ink) 12%, transparent)",
+            "role": "Hairline"
+          },
+          {
+            "name": "rule-strong",
+            "value": "color-mix(in oklab, var(--ha-ink) 26%, transparent)",
+            "role": "Pane edge, table rule"
+          },
+          {
+            "name": "focus",
+            "value": "var(--ha-coral-deep)",
+            "role": "Focus ring"
+          },
+          {
+            "name": "danger",
+            "value": "var(--ha-crimson)",
+            "role": "Error text and border"
+          },
+          {
+            "name": "success",
+            "value": "var(--ha-moss)",
+            "role": "Success text and border"
+          }
+        ],
+        "dark": [
+          {
+            "name": "surface-page",
+            "value": "var(--ha-obsidian)",
+            "role": "Night scope — the page"
+          },
+          {
+            "name": "surface-plate",
+            "value": "var(--ha-wine)",
+            "role": "Night scope — solid plate under type"
+          },
+          {
+            "name": "surface-raised",
+            "value": "color-mix(in oklab, var(--ha-wine) 82%, var(--ha-coral))",
+            "role": "Night scope — a raised pane"
+          },
+          {
+            "name": "text-primary",
+            "value": "var(--ha-chalk)",
+            "role": "Night scope — body ink"
+          },
+          {
+            "name": "text-secondary",
+            "value": "var(--ha-mute-night)",
+            "role": "Night scope — metadata"
+          },
+          {
+            "name": "text-accent",
+            "value": "var(--ha-coral-light)",
+            "role": "Night scope — accent at text weight"
+          },
+          {
+            "name": "accent",
+            "value": "var(--ha-coral-light)",
+            "role": "Night scope — the signal, graphic"
+          },
+          {
+            "name": "accent-ink",
+            "value": "var(--ha-ink)",
+            "role": "Type that sits on the signal"
+          },
+          {
+            "name": "glass-tint",
+            "value": "color-mix(in oklab, var(--ha-wine) 52%, transparent)",
+            "role": "A night pane's tint"
+          },
+          {
+            "name": "glass-refraction",
+            "value": "color-mix(in oklab, var(--ha-coral-light) 10%, transparent)",
+            "role": "The colour a night pane adds"
+          },
+          {
+            "name": "edge-specular",
+            "value": "rgb(255 255 255 / 0.28)",
+            "role": "Night specular edge — lower, because the ground is already dark"
+          },
+          {
+            "name": "rule",
+            "value": "color-mix(in oklab, var(--ha-chalk) 14%, transparent)",
+            "role": "Hairline"
+          },
+          {
+            "name": "rule-strong",
+            "value": "color-mix(in oklab, var(--ha-chalk) 28%, transparent)",
+            "role": "Pane edge, table rule"
+          },
+          {
+            "name": "focus",
+            "value": "var(--ha-coral-light)",
+            "role": "Focus ring"
+          },
+          {
+            "name": "danger",
+            "value": "var(--ha-danger-night)",
+            "role": "Error text and border"
+          },
+          {
+            "name": "success",
+            "value": "var(--ha-success-night)",
+            "role": "Success text and border"
+          }
+        ]
+      },
+      "contrast": [
+        {
+          "label": "ink on shell",
+          "fg": "#1c0b10",
+          "bg": "#fffaf7",
+          "ratio": 18.35,
+          "job": "Body and display type on a solid plate",
+          "pass": true
+        },
+        {
+          "label": "ink on porcelain",
+          "fg": "#1c0b10",
+          "bg": "#fdf1ec",
+          "ratio": 17.17,
+          "job": "Body type on the page ground",
+          "pass": true
+        },
+        {
+          "label": "ink on wash",
+          "fg": "#1c0b10",
+          "bg": "#f8dcd8",
+          "ratio": 14.68,
+          "job": "Type on a raised pane",
+          "pass": true
+        },
+        {
+          "label": "mute on shell",
+          "fg": "#74545f",
+          "bg": "#fffaf7",
+          "ratio": 6.38,
+          "job": "Metadata and labels on a plate",
+          "pass": true
+        },
+        {
+          "label": "mute on porcelain",
+          "fg": "#74545f",
+          "bg": "#fdf1ec",
+          "ratio": 5.97,
+          "job": "Metadata on the ground",
+          "pass": true
+        },
+        {
+          "label": "coral-deep on shell",
+          "fg": "#b01f2d",
+          "bg": "#fffaf7",
+          "ratio": 6.58,
+          "job": "Links and accent text on a plate",
+          "pass": true
+        },
+        {
+          "label": "coral-deep on porcelain",
+          "fg": "#b01f2d",
+          "bg": "#fdf1ec",
+          "ratio": 6.16,
+          "job": "Accent text on the ground",
+          "pass": true
+        },
+        {
+          "label": "ink on coral",
+          "fg": "#1c0b10",
+          "bg": "#ff4a34",
+          "ratio": 5.69,
+          "job": "The primary button: ink on the signal",
+          "pass": true
+        },
+        {
+          "label": "crimson on shell",
+          "fg": "#8f1026",
+          "bg": "#fffaf7",
+          "ratio": 8.93,
+          "job": "Error text and border",
+          "pass": true
+        },
+        {
+          "label": "moss on shell",
+          "fg": "#24604b",
+          "bg": "#fffaf7",
+          "ratio": 7.11,
+          "job": "Success text and border",
+          "pass": true
+        },
+        {
+          "label": "chalk on obsidian",
+          "fg": "#fbeae6",
+          "bg": "#0b0409",
+          "ratio": 17.4,
+          "job": "Night body type on the page",
+          "pass": true
+        },
+        {
+          "label": "chalk on wine",
+          "fg": "#fbeae6",
+          "bg": "#240309",
+          "ratio": 16.5,
+          "job": "Night type on a plate",
+          "pass": true
+        },
+        {
+          "label": "mute-night on wine",
+          "fg": "#a98e97",
+          "bg": "#240309",
+          "ratio": 6.41,
+          "job": "Night metadata",
+          "pass": true
+        },
+        {
+          "label": "coral-light on wine",
+          "fg": "#ff8f7d",
+          "bg": "#240309",
+          "ratio": 8.68,
+          "job": "Night accent text and links",
+          "pass": true
+        },
+        {
+          "label": "lilac on wine",
+          "fg": "#cbb0d8",
+          "bg": "#240309",
+          "ratio": 9.84,
+          "job": "Night material note",
+          "pass": true
+        },
+        {
+          "label": "ember on obsidian",
+          "fg": "#f2892f",
+          "bg": "#0b0409",
+          "ratio": 8.11,
+          "job": "Night material note",
+          "pass": true
+        },
+        {
+          "label": "coral on shell",
+          "fg": "#ff4a34",
+          "bg": "#fffaf7",
+          "ratio": 3.23,
+          "job": "FORBIDDEN as type. Graphic only: the spill, a 3px rule, a mark fill, a chart series",
+          "pass": false
+        },
+        {
+          "label": "coral on porcelain",
+          "fg": "#ff4a34",
+          "bg": "#fdf1ec",
+          "ratio": 3.02,
+          "job": "FORBIDDEN as type. Graphic only — this is the published failure of the system",
+          "pass": false
+        },
+        {
+          "label": "ember on shell",
+          "fg": "#f2892f",
+          "bg": "#fffaf7",
+          "ratio": 2.41,
+          "job": "FORBIDDEN as type on a light plate. Ember is a field colour and a night note only",
+          "pass": false
+        },
+        {
+          "label": "lilac on shell",
+          "fg": "#cbb0d8",
+          "bg": "#fffaf7",
+          "ratio": 1.89,
+          "job": "FORBIDDEN as type on a light plate. Lilac is a field note only",
+          "pass": false
+        }
+      ],
+      "type": {
+        "family": {
+          "display": "Syne",
+          "reading": "Schibsted Grotesk",
+          "mono": "Geist Mono"
+        },
+        "scale": [
+          {
+            "name": "display",
+            "value": "Syne",
+            "size": 92,
+            "leading": 0.92,
+            "tracking": -0.035,
+            "weight": 600,
+            "use": "The hero line only, once per page"
+          },
+          {
+            "name": "h1",
+            "value": "Syne",
+            "size": 54,
+            "leading": 1.02,
+            "tracking": -0.03,
+            "weight": 700,
+            "use": "Section openers"
+          },
+          {
+            "name": "h2",
+            "value": "Syne",
+            "size": 32,
+            "leading": 1.12,
+            "tracking": -0.02,
+            "weight": 700,
+            "use": "Sub-sections, card titles"
+          },
+          {
+            "name": "h3",
+            "value": "Syne",
+            "size": 21,
+            "leading": 1.25,
+            "tracking": -0.012,
+            "weight": 700,
+            "use": "List heads, pane titles"
+          },
+          {
+            "name": "lead",
+            "value": "Schibsted Grotesk",
+            "size": 20,
+            "leading": 1.55,
+            "tracking": -0.005,
+            "weight": 400,
+            "use": "One per section, at most 62ch"
+          },
+          {
+            "name": "body",
+            "value": "Schibsted Grotesk",
+            "size": 16.5,
+            "leading": 1.66,
+            "tracking": 0,
+            "weight": 400,
+            "use": "Reading copy, 60–68ch"
+          },
+          {
+            "name": "small",
+            "value": "Schibsted Grotesk",
+            "size": 13.5,
+            "leading": 1.55,
+            "tracking": 0.002,
+            "weight": 400,
+            "use": "Captions, table cells"
+          },
+          {
+            "name": "label",
+            "value": "Geist Mono",
+            "size": 10.5,
+            "leading": 1.4,
+            "tracking": 0.16,
+            "weight": 500,
+            "use": "Eyebrows, token names, section numerals"
+          },
+          {
+            "name": "figure",
+            "value": "Syne",
+            "size": 44,
+            "leading": 1,
+            "tracking": -0.02,
+            "weight": 600,
+            "use": "Measured numbers, tabular"
+          }
+        ]
+      },
+      "space": [
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        48,
+        72,
+        112
+      ],
+      "radius": [
+        {
+          "name": "rib",
+          "value": "3px"
+        },
+        {
+          "name": "crop",
+          "value": "8px"
+        },
+        {
+          "name": "pane",
+          "value": "14px"
+        },
+        {
+          "name": "sheet",
+          "value": "22px"
+        },
+        {
+          "name": "pill",
+          "value": "999px"
+        }
+      ],
+      "elevation": [
+        {
+          "name": "pane",
+          "value": "inset 0 1px 0 rgb(255 255 255 / 0.62), 0 1px 2px rgb(28 11 16 / 0.06)",
+          "role": "The default lift — the specular edge does the work"
+        },
+        {
+          "name": "float",
+          "value": "0 24px 60px -28px rgb(28 11 16 / 0.34), inset 0 1px 0 rgb(255 255 255 / 0.72)",
+          "role": "The one floating layer: a menu, a sheet"
+        },
+        {
+          "name": "spill",
+          "value": "0 0 0 1px rgb(255 74 52 / 0.28), 0 10px 40px -12px rgb(255 74 52 / 0.42)",
+          "role": "Focus and the escaping light — never a drop shadow on text"
+        }
+      ],
+      "motion": [
+        {
+          "name": "fast",
+          "value": "160ms cubic-bezier(0.2, 0.8, 0.2, 1)",
+          "role": "Hover, focus"
+        },
+        {
+          "name": "base",
+          "value": "260ms cubic-bezier(0.2, 0.8, 0.2, 1)",
+          "role": "Panes, menus, theme flip"
+        },
+        {
+          "name": "slow",
+          "value": "520ms cubic-bezier(0.16, 1, 0.3, 1)",
+          "role": "The refraction settle, the hero reveal"
+        }
+      ]
+    },
+    "tokensCss": "/* ============================================================================\n   Halation — tokens. Case 15.\n   Three layers, one source: src/features/halation/tokens.json.\n   1 · primitive   the material, named once. Nothing here knows a job.\n   2 · semantic    the job. Day is the default; night is a scope, never a second palette.\n   3 · component   the only place a control knows its colour.\n   ========================================================================== */\n\n/* ── 1 · primitive ─────────────────────────────────────────────────────────── */\n:root {\n  /* core — 5 + 1 */\n  --ha-porcelain: #fdf1ec;\n  --ha-shell: #fffaf7;\n  --ha-wash: #f8dcd8;\n  --ha-ink: #1c0b10;\n  --ha-mute: #74545f;\n  --ha-coral: #ff4a34;\n\n  /* signal */\n  --ha-coral-deep: #b01f2d;\n\n  /* material — field notes, never a job */\n  --ha-ember: #f2892f;\n  --ha-lilac: #cbb0d8;\n\n  /* night */\n  --ha-obsidian: #0b0409;\n  --ha-wine: #240309;\n  --ha-chalk: #fbeae6;\n  --ha-mute-night: #a98e97;\n  --ha-coral-light: #ff8f7d;\n\n  /* state */\n  --ha-crimson: #8f1026;\n  --ha-moss: #24604b;\n  --ha-danger-night: #ff9aa6;\n  --ha-success-night: #86d3ae;\n\n  /* type — the faces */\n  --ha-font-display: var(--font-syne, 'Syne'), 'Archivo', sans-serif;\n  --ha-font-reading: var(--font-schibsted, 'Schibsted Grotesk'), ui-sans-serif, system-ui, sans-serif;\n  --ha-font-mono: var(--font-geist-mono, 'Geist Mono'), ui-monospace, 'SF Mono', monospace;\n\n  /* geometry — one grid, stated once */\n  --ha-rib: 4px; /* the rib unit */\n  --ha-pitch: 8px; /* rib + gap */\n  --ha-gap: 6px; /* pane edge → spill */\n  --ha-spill: 5px;\n\n  /* space */\n  --ha-s1: 4px;\n  --ha-s2: 8px;\n  --ha-s3: 12px;\n  --ha-s4: 16px;\n  --ha-s5: 24px;\n  --ha-s6: 32px;\n  --ha-s7: 48px;\n  --ha-s8: 72px;\n  --ha-s9: 112px;\n\n  /* radius */\n  --ha-r-rib: 3px;\n  --ha-r-crop: 8px;\n  --ha-r-pane: 14px;\n  --ha-r-sheet: 22px;\n  --ha-r-pill: 999px;\n\n  /* motion */\n  --ha-e-fast: 160ms cubic-bezier(0.2, 0.8, 0.2, 1);\n  --ha-e-base: 260ms cubic-bezier(0.2, 0.8, 0.2, 1);\n  --ha-e-slow: 520ms cubic-bezier(0.16, 1, 0.3, 1);\n\n  /* the reed overlay — the material, as a repeating gradient, not an image */\n  --ha-reeds: repeating-linear-gradient(\n    90deg,\n    rgb(255 255 255 / 0) 0 calc(var(--ha-pitch) - 1.25px),\n    rgb(255 255 255 / 0.16) calc(var(--ha-pitch) - 1.25px) var(--ha-pitch)\n  );\n}\n\n/* ── 2 · semantic · day (default) ──────────────────────────────────────────── */\n:root,\n[data-ha='day'] {\n  color-scheme: light;\n\n  --ha-surface-page: var(--ha-porcelain);\n  --ha-surface-plate: var(--ha-shell);\n  --ha-surface-raised: var(--ha-wash);\n\n  --ha-text: var(--ha-ink);\n  --ha-text-mute: var(--ha-mute);\n  --ha-text-accent: var(--ha-coral-deep);\n  --ha-accent: var(--ha-coral);\n  --ha-accent-ink: var(--ha-ink);\n\n  --ha-glass-tint: color-mix(in oklab, var(--ha-shell) 56%, transparent);\n  --ha-glass-refraction: color-mix(in oklab, var(--ha-coral) 9%, transparent);\n  --ha-edge-specular: rgb(255 255 255 / 0.62);\n  --ha-edge-shade: color-mix(in oklab, var(--ha-ink) 10%, transparent);\n\n  --ha-rule: color-mix(in oklab, var(--ha-ink) 12%, transparent);\n  --ha-rule-strong: color-mix(in oklab, var(--ha-ink) 26%, transparent);\n\n  --ha-focus: var(--ha-coral-deep);\n  --ha-danger: var(--ha-crimson);\n  --ha-success: var(--ha-moss);\n\n  --ha-elev-pane: inset 0 1px 0 rgb(255 255 255 / 0.62), 0 1px 2px rgb(28 11 16 / 0.06);\n  --ha-elev-float: 0 24px 60px -28px rgb(28 11 16 / 0.34), inset 0 1px 0 rgb(255 255 255 / 0.72);\n  --ha-elev-spill: 0 0 0 1px rgb(255 74 52 / 0.28), 0 10px 40px -12px rgb(255 74 52 / 0.42);\n\n  --ha-field-image: url('/brand/halation/field-coral.jpg');\n  --ha-field-vector: url('/brand/halation/field-prism.svg');\n}\n\n/* ── 2 · semantic · night (a scope) ────────────────────────────────────────── */\n[data-ha='night'] {\n  color-scheme: dark;\n\n  --ha-surface-page: var(--ha-obsidian);\n  --ha-surface-plate: var(--ha-wine);\n  --ha-surface-raised: color-mix(in oklab, var(--ha-wine) 82%, var(--ha-coral));\n\n  --ha-text: var(--ha-chalk);\n  --ha-text-mute: var(--ha-mute-night);\n  --ha-text-accent: var(--ha-coral-light);\n  --ha-accent: var(--ha-coral-light);\n  --ha-accent-ink: var(--ha-ink);\n\n  --ha-glass-tint: color-mix(in oklab, var(--ha-wine) 52%, transparent);\n  --ha-glass-refraction: color-mix(in oklab, var(--ha-coral-light) 10%, transparent);\n  --ha-edge-specular: rgb(255 255 255 / 0.28);\n  --ha-edge-shade: color-mix(in oklab, var(--ha-obsidian) 60%, transparent);\n\n  --ha-rule: color-mix(in oklab, var(--ha-chalk) 14%, transparent);\n  --ha-rule-strong: color-mix(in oklab, var(--ha-chalk) 28%, transparent);\n\n  --ha-focus: var(--ha-coral-light);\n  --ha-danger: var(--ha-danger-night);\n  --ha-success: var(--ha-success-night);\n\n  --ha-elev-pane: inset 0 1px 0 rgb(255 255 255 / 0.28), 0 1px 2px rgb(0 0 0 / 0.4);\n  --ha-elev-float: 0 24px 60px -28px rgb(0 0 0 / 0.7), inset 0 1px 0 rgb(255 255 255 / 0.34);\n  --ha-elev-spill: 0 0 0 1px rgb(255 143 125 / 0.3), 0 10px 40px -12px rgb(255 143 125 / 0.4);\n\n  --ha-field-image: url('/brand/halation/field-ember.jpg');\n  --ha-field-vector: url('/brand/halation/field-prism-night.svg');\n}\n\n/* ── type scale ────────────────────────────────────────────────────────────── */\n:root {\n  --ha-t-display: 92px;\n  --ha-t-display-lh: 0.92;\n  --ha-t-display-ls: -0.035em;\n  --ha-t-display-w: 600;\n\n  --ha-t-h1: 54px;\n  --ha-t-h1-lh: 1.02;\n  --ha-t-h1-ls: -0.03em;\n  --ha-t-h1-w: 700;\n\n  --ha-t-h2: 32px;\n  --ha-t-h2-lh: 1.12;\n  --ha-t-h2-ls: -0.02em;\n  --ha-t-h2-w: 700;\n\n  --ha-t-h3: 21px;\n  --ha-t-h3-lh: 1.25;\n  --ha-t-h3-ls: -0.012em;\n  --ha-t-h3-w: 700;\n\n  --ha-t-lead: 20px;\n  --ha-t-lead-lh: 1.55;\n  --ha-t-lead-ls: -0.005em;\n  --ha-t-lead-w: 400;\n\n  --ha-t-body: 16.5px;\n  --ha-t-body-lh: 1.66;\n  --ha-t-body-ls: 0;\n  --ha-t-body-w: 400;\n\n  --ha-t-small: 13.5px;\n  --ha-t-small-lh: 1.55;\n  --ha-t-small-ls: 0.002em;\n  --ha-t-small-w: 400;\n\n  --ha-t-label: 10.5px;\n  --ha-t-label-lh: 1.4;\n  --ha-t-label-ls: 0.16em;\n  --ha-t-label-w: 500;\n\n  --ha-t-figure: 44px;\n  --ha-t-figure-lh: 1;\n  --ha-t-figure-ls: -0.02em;\n  --ha-t-figure-w: 600;\n}\n\n/* ── 3 · component ─────────────────────────────────────────────────────────── */\n/* Declared in BOTH scopes on purpose: a custom property resolves on the element that declares it,\n   so `--ha-pane-bg: var(--ha-glass-tint)` written only on :root would freeze the day tint and a\n   night pane would inherit porcelain glass. Re-declaring the mapping in each scope is what makes\n   the component layer follow the semantic layer. */\n:root,\n[data-ha='day'],\n[data-ha='night'] {\n  --ha-btn-bg: var(--ha-accent);\n  --ha-btn-ink: var(--ha-accent-ink);\n  --ha-btn-bg-hover: color-mix(in oklab, var(--ha-accent) 88%, var(--ha-ink));\n  --ha-btn-ghost-ink: var(--ha-text);\n  --ha-btn-ghost-edge: var(--ha-rule-strong);\n\n  /* liquid glass at control scale: a tint the field can still be read through,\n     a lit rim, and the shade that keeps the bottom edge from floating */\n  --ha-glass-ctl: var(--ha-pane-bg);\n  --ha-glass-ctl-lit: rgb(255 255 255 / 0.44);\n  --ha-glass-ctl-edge: color-mix(in oklab, var(--ha-chalk) 46%, transparent);\n  /* the silhouette: a shade on a bright field, a light on a dark one */\n  --ha-glass-ctl-ring: color-mix(in oklab, var(--ha-ink) 15%, transparent);\n  --ha-glass-ctl-shade: color-mix(in oklab, var(--ha-ink) 12%, transparent);\n  --ha-glass-ctl-shadow: 0 18px 44px -26px color-mix(in oklab, var(--ha-ink) 54%, transparent);\n  --ha-glass-accent: color-mix(in oklab, var(--ha-accent) 64%, transparent);\n\n  --ha-field-bg: var(--ha-surface-plate);\n  --ha-field-edge: var(--ha-rule-strong);\n  --ha-field-ink: var(--ha-text);\n  --ha-field-ph: var(--ha-text-mute);\n\n  --ha-pane-bg: var(--ha-glass-tint);\n  --ha-pane-edge: var(--ha-edge-specular);\n  --ha-pane-blur: 22px;\n  --ha-pane-refract: 0.6px;\n\n  --ha-tab-ink: var(--ha-text-mute);\n  --ha-tab-ink-on: var(--ha-text);\n  --ha-tab-bg-on: var(--ha-surface-plate);\n\n  --ha-badge-bg: color-mix(in oklab, var(--ha-accent) 14%, transparent);\n  --ha-badge-ink: var(--ha-text-accent);\n\n  --ha-table-rule: var(--ha-rule);\n  --ha-code-bg: color-mix(in oklab, var(--ha-ink) 6%, var(--ha-surface-plate));\n  --ha-code-ink: var(--ha-text);\n}\n\n/* the glass rim is a light source, so it dims with the room instead of carrying over */\n[data-ha='night'] {\n  --ha-glass-ctl-lit: rgb(255 255 255 / 0.2);\n  --ha-glass-ctl-edge: color-mix(in oklab, var(--ha-chalk) 22%, transparent);\n  --ha-glass-ctl-ring: color-mix(in oklab, var(--ha-chalk) 20%, transparent);\n  --ha-glass-ctl-shade: color-mix(in oklab, var(--ha-obsidian) 46%, transparent);\n  --ha-glass-ctl-shadow: 0 18px 44px -26px rgb(0 0 0 / 0.72);\n  /* the accent itself is light in night, so the tint has to stay close to it or\n     the ink label lands on a dark rose and the button stops being readable */\n  --ha-glass-accent: color-mix(in oklab, var(--ha-accent) 72%, transparent);\n}\n",
+    "designMd": "---\nversion: alpha\nname: \"Halation\"\ndescription: \"Light does not stop at the edge of what it lights.\"\ncolors:\n  porcelain: \"#FDF1EC\"\n  shell: \"#FFFAF7\"\n  wash: \"#F8DCD8\"\n  ink: \"#1C0B10\"\n  mute: \"#74545F\"\n  coral: \"#FF4A34\"\n  coral-deep: \"#B01F2D\"\n  ember: \"#F2892F\"\n  lilac: \"#CBB0D8\"\n  obsidian: \"#0B0409\"\n  wine: \"#240309\"\n  chalk: \"#FBEAE6\"\n  mute-night: \"#A98E97\"\n  coral-light: \"#FF8F7D\"\n  crimson: \"#8F1026\"\n  moss: \"#24604B\"\n  danger-night: \"#FF9AA6\"\n  success-night: \"#86D3AE\"\n  primary: \"#0B0409\"\n  neutral: \"#FFFAF7\"\n  tertiary: \"#FF4A34\"\n  secondary: \"#74545F\"\ntypography:\n  display:\n    fontFamily: \"Syne\"\n  reading:\n    fontFamily: \"Schibsted Grotesk\"\n  mono:\n    fontFamily: \"Geist Mono\"\nrounded:\n  rib: \"3px\"\n  crop: \"8px\"\n  pane: \"14px\"\n  sheet: \"22px\"\n  pill: \"999px\"\nspacing:\n  1: \"4px\"\n  2: \"8px\"\n  3: \"12px\"\n  4: \"16px\"\n  5: \"24px\"\n  6: \"32px\"\n  7: \"48px\"\n  8: \"72px\"\n  9: \"112px\"\nomitted:\n  - section: components\n    reason: \"component tokens live in the case CSS module, not tokens.json\"\n---\n\n# Halation\n\n## Overview\n\nLight does not stop at the edge of what it lights.\n\nGenerated from `features/halation/tokens.json`; edit the tokens, not this file.\n\n## Colors\n\n- **porcelain (#FDF1EC):** Core · page ground, the warm light surface\n- **shell (#FFFAF7):** Core · solid plate under small type\n- **wash (#F8DCD8):** Core · raised pane, one tint step over the ground\n- **ink (#1C0B10):** Core · body ink and the pane body\n- **mute (#74545F):** Core · secondary text, metadata, labels\n- **coral (#FF4A34):** Signal · the escaping light — graphic only, never type on porcelain\n- **coral-deep (#B01F2D):** Signal · the same light at text weight\n- **ember (#F2892F):** Material · second stop of the spectrum\n- **lilac (#CBB0D8):** Material · third, cool stop of the spectrum\n- **obsidian (#0B0409):** Night · page ground, the blue-black the ember falls into\n- **wine (#240309):** Night · solid plate and pane body\n- **chalk (#FBEAE6):** Night · body ink\n- **mute-night (#A98E97):** Night · secondary text\n- **coral-light (#FF8F7D):** Night · the signal, lifted so it reads on wine\n- **crimson (#8F1026):** State · error, cooler than the signal so it is not mistaken for brand\n- **moss (#24604B):** State · success, the palette's only cool note\n- **danger-night (#FF9AA6):** State · error on wine\n- **success-night (#86D3AE):** State · success on wine\n\nRole aliases added for tooling: `primary` = obsidian, `neutral` = shell, `tertiary` = coral, `secondary` = mute.\n\n## Typography\n\n- **display:** Syne.\n- **reading:** Schibsted Grotesk.\n- **mono:** Geist Mono.\n\n## Honest Contrast Ledger\n\n20 pairs computed from hex (4 published FAIL pair(s) < 4.5:1):\n\n| Pair | Ratio | Verdict | Permitted Job |\n|---|---:|---|---|\n| ink on shell (`#1C0B10` on `#FFFAF7`) | 18.35:1 | PASS | Body and display type on a solid plate |\n| ink on porcelain (`#1C0B10` on `#FDF1EC`) | 17.17:1 | PASS | Body type on the page ground |\n| ink on wash (`#1C0B10` on `#F8DCD8`) | 14.68:1 | PASS | Type on a raised pane |\n| mute on shell (`#74545F` on `#FFFAF7`) | 6.38:1 | PASS | Metadata and labels on a plate |\n| mute on porcelain (`#74545F` on `#FDF1EC`) | 5.97:1 | PASS | Metadata on the ground |\n| coral-deep on shell (`#B01F2D` on `#FFFAF7`) | 6.58:1 | PASS | Links and accent text on a plate |\n| coral-deep on porcelain (`#B01F2D` on `#FDF1EC`) | 6.16:1 | PASS | Accent text on the ground |\n| ink on coral (`#1C0B10` on `#FF4A34`) | 5.69:1 | PASS | The primary button: ink on the signal |\n| crimson on shell (`#8F1026` on `#FFFAF7`) | 8.93:1 | PASS | Error text and border |\n| moss on shell (`#24604B` on `#FFFAF7`) | 7.11:1 | PASS | Success text and border |\n| chalk on obsidian (`#FBEAE6` on `#0B0409`) | 17.40:1 | PASS | Night body type on the page |\n| chalk on wine (`#FBEAE6` on `#240309`) | 16.50:1 | PASS | Night type on a plate |\n| mute-night on wine (`#A98E97` on `#240309`) | 6.41:1 | PASS | Night metadata |\n| coral-light on wine (`#FF8F7D` on `#240309`) | 8.68:1 | PASS | Night accent text and links |\n| lilac on wine (`#CBB0D8` on `#240309`) | 9.84:1 | PASS | Night material note |\n| ember on obsidian (`#F2892F` on `#0B0409`) | 8.11:1 | PASS | Night material note |\n| coral on shell (`#FF4A34` on `#FFFAF7`) | 3.23:1 | FAIL | FORBIDDEN as type. Graphic only: the spill, a 3px rule, a mark fill, a chart series |\n| coral on porcelain (`#FF4A34` on `#FDF1EC`) | 3.02:1 | FAIL | FORBIDDEN as type. Graphic only — this is the published failure of the system |\n| ember on shell (`#F2892F` on `#FFFAF7`) | 2.41:1 | FAIL | FORBIDDEN as type on a light plate. Ember is a field colour and a night note only |\n| lilac on shell (`#CBB0D8` on `#FFFAF7`) | 1.89:1 | FAIL | FORBIDDEN as type on a light plate. Lilac is a field note only |\n\n## CVD Safety Gate\n\nDeuteranopia, Protanopia, and Tritanopia simulated in OKLab across 2 pair(s) (threshold: ΔE_OK ≥ 0.045). Minimum ΔE_OK = **0.316** — **PASS**.\n\n| Pair | Deuteranopia ΔE_OK | Protanopia ΔE_OK | Tritanopia ΔE_OK | Min ΔE_OK | Status |\n|---|---:|---:|---:|---:|---|\n| Accent vs Ink | 0.502 | 0.483 | 0.515 | 0.483 | PASS |\n| Accent vs Ground | 0.316 | 0.336 | 0.349 | 0.316 | PASS |\n",
+    "svgs": {
+      "glyph.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Halation\"><path d=\"M6 8H40V56H6Z\" fill=\"#1c0b10\"/><path d=\"M46 0H51V64H46Z\" fill=\"#ff4a34\"/></svg>\n",
+      "icon.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Halation\"><rect width=\"64\" height=\"64\" fill=\"#ff4a34\"/><path d=\"M8 10H44V54H8ZM12 16H16V48H12ZM20 16H24V48H20ZM28 16H32V48H28ZM36 16H40V48H36Z\" fill=\"#1c0b10\" fill-rule=\"evenodd\"/><path d=\"M50 0H55V64H50Z\" fill=\"#fbeae6\"/></svg>\n",
+      "lockup-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 255.09646153846157 64\" width=\"255.09646153846157\" height=\"64\" role=\"img\" aria-label=\"Halation\"><g transform=\"translate(-8 0)\"><path d=\"M8 10H44V54H8ZM12 16H16V48H12ZM20 16H24V48H20ZM28 16H32V48H28ZM36 16H40V48H36Z\" fill=\"#fbeae6\" fill-rule=\"evenodd\"/><path d=\"M50 0H55V64H50Z\" fill=\"#ff8f7d\"/></g><g transform=\"translate(63 13.563384615384614) scale(0.046154)\" fill=\"#fbeae6\"><path transform=\"translate(15.00 724.46) scale(1 -1)\" d=\"M178.85985928883818 373.3531089560753H654.5634150979274V275.6468910439247H178.85985928883818ZM638.8410344171896 648.1078151739874H752.269633010078V0H638.8410344171896ZM78.10781517398745 648.1078151739874H191.53641376687582V0H78.10781517398745Z\"/><path transform=\"translate(820.00 724.46) scale(1 -1)\" d=\"M284.2749572162008 -10.630728275337516Q215.81403308613804 -10.630728275337516 159.37602205742536 22.238543449324965Q102.93801102871268 55.10781517398745 69.65364137668757 113.60781517398746Q36.36927172466248 172.10781517398746 36.36927172466248 248.3692717246625Q36.36927172466248 325.89218482601257 70.15364137668757 384.261456550675Q103.93801102871268 442.6307282753375 161.74529378208786 475.6846358623312Q219.552576535463 508.738543449325 292.3827723901882 508.738543449325Q372.4744247955885 508.738543449325 419.0660772009888 473.8692717246625Q465.65772960638907 439 485.78037649743294 380.0Q505.90302338847687 321 505.90302338847687 248.3692717246625Q505.90302338847687 206.5849020726374 494.1186537364518 161.45417379729986Q482.3342840844267 116.32344552196236 456.8423654687203 77.08490207263739Q431.35044685301386 37.84635862331242 388.7817075489637 13.60781517398745Q346.2129682449135 -10.630728275337516 284.2749572162008 -10.630728275337516ZM318.15097927362615 80.50675033276288Q374.1968054763263 80.50675033276288 413.6887240920327 102.35310895607529Q453.18064270773914 124.19946757938771 473.5957406351017 162.23046206503136Q494.01083856246436 200.26145655067504 494.01083856246436 248.3692717246625Q494.01083856246436 300.8463586233124 473.0957406351017 338.5619889712873Q452.18064270773914 376.2776193192622 413.00408822970144 396.62397794257464Q373.8275337516638 416.97033656588707 318.15097927362615 416.97033656588707Q238.10515307092604 416.97033656588707 193.95151169423843 370.1468910439247Q149.79787031755086 323.32344552196236 149.79787031755086 248.3692717246625Q149.79787031755086 198.52291310135007 171.24396273055714 160.80728275337518Q192.69005514356343 123.09165240540027 230.7129682449135 101.79920136908157Q268.73588134626357 80.50675033276288 318.15097927362615 80.50675033276288ZM494.01083856246436 498.10781517398743H605.5472523293402V0H502.27229511313936Q502.27229511313936 0 500.14156683780186 18.946092413006276Q498.01083856246436 37.89218482601255 496.01083856246436 65.67655447803764Q494.01083856246436 93.46092413006275 494.01083856246436 117.66039170945047Z\"/><path transform=\"translate(1461.00 724.46) scale(1 -1)\" d=\"M71.84635862331241 698.1078151739874H183.38277239018825V0H71.84635862331241Z\"/><path transform=\"translate(1692.00 724.46) scale(1 -1)\" d=\"M284.2749572162008 -10.630728275337516Q215.81403308613804 -10.630728275337516 159.37602205742536 22.238543449324965Q102.93801102871268 55.10781517398745 69.65364137668757 113.60781517398746Q36.36927172466248 172.10781517398746 36.36927172466248 248.3692717246625Q36.36927172466248 325.89218482601257 70.15364137668757 384.261456550675Q103.93801102871268 442.6307282753375 161.74529378208786 475.6846358623312Q219.552576535463 508.738543449325 292.3827723901882 508.738543449325Q372.4744247955885 508.738543449325 419.0660772009888 473.8692717246625Q465.65772960638907 439 485.78037649743294 380.0Q505.90302338847687 321 505.90302338847687 248.3692717246625Q505.90302338847687 206.5849020726374 494.1186537364518 161.45417379729986Q482.3342840844267 116.32344552196236 456.8423654687203 77.08490207263739Q431.35044685301386 37.84635862331242 388.7817075489637 13.60781517398745Q346.2129682449135 -10.630728275337516 284.2749572162008 -10.630728275337516ZM318.15097927362615 80.50675033276288Q374.1968054763263 80.50675033276288 413.6887240920327 102.35310895607529Q453.18064270773914 124.19946757938771 473.5957406351017 162.23046206503136Q494.01083856246436 200.26145655067504 494.01083856246436 248.3692717246625Q494.01083856246436 300.8463586233124 473.0957406351017 338.5619889712873Q452.18064270773914 376.2776193192622 413.00408822970144 396.62397794257464Q373.8275337516638 416.97033656588707 318.15097927362615 416.97033656588707Q238.10515307092604 416.97033656588707 193.95151169423843 370.1468910439247Q149.79787031755086 323.32344552196236 149.79787031755086 248.3692717246625Q149.79787031755086 198.52291310135007 171.24396273055714 160.80728275337518Q192.69005514356343 123.09165240540027 230.7129682449135 101.79920136908157Q268.73588134626357 80.50675033276288 318.15097927362615 80.50675033276288ZM494.01083856246436 498.10781517398743H605.5472523293402V0H502.27229511313936Q502.27229511313936 0 500.14156683780186 18.946092413006276Q498.01083856246436 37.89218482601255 496.01083856246436 65.67655447803764Q494.01083856246436 93.46092413006275 494.01083856246436 117.66039170945047Z\"/><path transform=\"translate(2333.00 724.46) scale(1 -1)\" d=\"M26.846358623312415 498.10781517398743H378.87335995436393V406.708880015212H26.846358623312415ZM147.09165240540025 631.8921848260126H258.6280661722761V0H147.09165240540025Z\"/><path transform=\"translate(2712.00 724.46) scale(1 -1)\" d=\"M192.38277239018825 709.4609241300627V601.738543449325H58.738543449324965V709.4609241300627ZM69.47708689864993 498.10781517398743H181.01350066552575V0H69.47708689864993Z\"/><path transform=\"translate(2939.00 724.46) scale(1 -1)\" d=\"M326.7817075489637 -11.261456550675033Q243.85985928883818 -11.261456550675033 178.08357102110668 19.10781517398745Q112.30728275337516 49.47708689864994 74.33827723901882 107.34635862331241Q36.36927172466248 165.2156303479749 36.36927172466248 247.73854344932496Q36.36927172466248 330.261456550675 74.33827723901882 388.761456550675Q112.30728275337516 447.261456550675 178.08357102110668 478.0Q243.85985928883818 508.738543449325 326.7817075489637 508.738543449325Q409.70355580908915 508.738543449325 474.66447993915193 478.0Q539.6254040692147 447.261456550675 577.4097737212398 388.761456550675Q615.1941433732649 330.261456550675 615.1941433732649 247.73854344932496Q615.1941433732649 165.2156303479749 577.4097737212398 107.34635862331241Q539.6254040692147 49.47708689864994 474.66447993915193 19.10781517398745Q409.70355580908915 -11.261456550675033 326.7817075489637 -11.261456550675033ZM326.7817075489637 79.50675033276288Q375.08899030233886 79.50675033276288 414.92726754135765 98.92992964441909Q454.7655447803765 118.3531089560753 478.5809089180452 156.0687393040502Q502.396273055714 193.7843696520251 502.396273055714 247.73854344932496Q502.396273055714 301.69271724662485 478.5809089180452 340.0390758699373Q454.7655447803765 378.38543449324965 415.24263167902643 398.49324966723714Q375.71971857767636 418.60106484122457 326.7817075489637 418.60106484122457Q278.4744247955885 418.60106484122457 238.13614755656968 398.67788552956836Q197.79787031755086 378.75470621791214 173.4825061798821 340.7237117322685Q149.16714204221336 302.69271724662485 149.16714204221336 247.73854344932496Q149.16714204221336 193.7843696520251 172.9825061798821 156.0687393040502Q196.79787031755086 118.3531089560753 237.32078341890093 98.92992964441909Q277.843696520251 79.50675033276288 326.7817075489637 79.50675033276288Z\"/><path transform=\"translate(3566.00 724.46) scale(1 -1)\" d=\"M61.84635862331242 498.10781517398743H173.38277239018825V0H61.84635862331242ZM382.5957406351017 508.738543449325Q426.38011028712685 508.738543449325 462.79520821448943 496.738543449325Q499.2103061418521 484.738543449325 525.6254040692147 460.47708689865Q552.0405019965773 436.2156303479749 566.5634150979274 399.93126069594985Q581.0863281992774 363.6468910439247 581.0863281992774 315.0781517398745V0H469.5499144324016V293.18596691386193Q469.5499144324016 354.33960829054956 440.3423654687203 383.65497242821834Q411.134816505039 412.97033656588707 347.6738923749762 412.97033656588707Q299.73588134626357 412.97033656588707 260.32078341890093 392.60106484122457Q220.90568549153832 372.2317931165621 196.198136527857 339.51616276858715Q171.4905875641757 306.8005324206123 167.12131583951322 268.261456550675L166.12131583951322 321.8463586233124Q171.12131583951322 359.4312606959498 188.198136527857 392.8005324206123Q205.2749572162008 426.1698041452748 233.1900551435634 452.5619889712873Q261.105153070926 478.95417379729986 298.8585282373075 493.8463586233124Q336.6119034036889 508.738543449325 382.5957406351017 508.738543449325Z\"/></g></svg>\n",
+      "lockup-stacked-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 192.09646153846157 114.6486153846154\" width=\"192.09646153846157\" height=\"114.6486153846154\" role=\"img\" aria-label=\"Halation\"><g transform=\"translate(64.55 0)\"><path d=\"M8 10H44V54H8ZM12 16H16V48H12ZM20 16H24V48H20ZM28 16H32V48H28ZM36 16H40V48H36Z\" fill=\"#fbeae6\" fill-rule=\"evenodd\"/><path d=\"M50 0H55V64H50Z\" fill=\"#ff8f7d\"/></g><g transform=\"translate(0 80) scale(0.046154)\" fill=\"#fbeae6\"><path transform=\"translate(15.00 724.46) scale(1 -1)\" d=\"M178.85985928883818 373.3531089560753H654.5634150979274V275.6468910439247H178.85985928883818ZM638.8410344171896 648.1078151739874H752.269633010078V0H638.8410344171896ZM78.10781517398745 648.1078151739874H191.53641376687582V0H78.10781517398745Z\"/><path transform=\"translate(820.00 724.46) scale(1 -1)\" d=\"M284.2749572162008 -10.630728275337516Q215.81403308613804 -10.630728275337516 159.37602205742536 22.238543449324965Q102.93801102871268 55.10781517398745 69.65364137668757 113.60781517398746Q36.36927172466248 172.10781517398746 36.36927172466248 248.3692717246625Q36.36927172466248 325.89218482601257 70.15364137668757 384.261456550675Q103.93801102871268 442.6307282753375 161.74529378208786 475.6846358623312Q219.552576535463 508.738543449325 292.3827723901882 508.738543449325Q372.4744247955885 508.738543449325 419.0660772009888 473.8692717246625Q465.65772960638907 439 485.78037649743294 380.0Q505.90302338847687 321 505.90302338847687 248.3692717246625Q505.90302338847687 206.5849020726374 494.1186537364518 161.45417379729986Q482.3342840844267 116.32344552196236 456.8423654687203 77.08490207263739Q431.35044685301386 37.84635862331242 388.7817075489637 13.60781517398745Q346.2129682449135 -10.630728275337516 284.2749572162008 -10.630728275337516ZM318.15097927362615 80.50675033276288Q374.1968054763263 80.50675033276288 413.6887240920327 102.35310895607529Q453.18064270773914 124.19946757938771 473.5957406351017 162.23046206503136Q494.01083856246436 200.26145655067504 494.01083856246436 248.3692717246625Q494.01083856246436 300.8463586233124 473.0957406351017 338.5619889712873Q452.18064270773914 376.2776193192622 413.00408822970144 396.62397794257464Q373.8275337516638 416.97033656588707 318.15097927362615 416.97033656588707Q238.10515307092604 416.97033656588707 193.95151169423843 370.1468910439247Q149.79787031755086 323.32344552196236 149.79787031755086 248.3692717246625Q149.79787031755086 198.52291310135007 171.24396273055714 160.80728275337518Q192.69005514356343 123.09165240540027 230.7129682449135 101.79920136908157Q268.73588134626357 80.50675033276288 318.15097927362615 80.50675033276288ZM494.01083856246436 498.10781517398743H605.5472523293402V0H502.27229511313936Q502.27229511313936 0 500.14156683780186 18.946092413006276Q498.01083856246436 37.89218482601255 496.01083856246436 65.67655447803764Q494.01083856246436 93.46092413006275 494.01083856246436 117.66039170945047Z\"/><path transform=\"translate(1461.00 724.46) scale(1 -1)\" d=\"M71.84635862331241 698.1078151739874H183.38277239018825V0H71.84635862331241Z\"/><path transform=\"translate(1692.00 724.46) scale(1 -1)\" d=\"M284.2749572162008 -10.630728275337516Q215.81403308613804 -10.630728275337516 159.37602205742536 22.238543449324965Q102.93801102871268 55.10781517398745 69.65364137668757 113.60781517398746Q36.36927172466248 172.10781517398746 36.36927172466248 248.3692717246625Q36.36927172466248 325.89218482601257 70.15364137668757 384.261456550675Q103.93801102871268 442.6307282753375 161.74529378208786 475.6846358623312Q219.552576535463 508.738543449325 292.3827723901882 508.738543449325Q372.4744247955885 508.738543449325 419.0660772009888 473.8692717246625Q465.65772960638907 439 485.78037649743294 380.0Q505.90302338847687 321 505.90302338847687 248.3692717246625Q505.90302338847687 206.5849020726374 494.1186537364518 161.45417379729986Q482.3342840844267 116.32344552196236 456.8423654687203 77.08490207263739Q431.35044685301386 37.84635862331242 388.7817075489637 13.60781517398745Q346.2129682449135 -10.630728275337516 284.2749572162008 -10.630728275337516ZM318.15097927362615 80.50675033276288Q374.1968054763263 80.50675033276288 413.6887240920327 102.35310895607529Q453.18064270773914 124.19946757938771 473.5957406351017 162.23046206503136Q494.01083856246436 200.26145655067504 494.01083856246436 248.3692717246625Q494.01083856246436 300.8463586233124 473.0957406351017 338.5619889712873Q452.18064270773914 376.2776193192622 413.00408822970144 396.62397794257464Q373.8275337516638 416.97033656588707 318.15097927362615 416.97033656588707Q238.10515307092604 416.97033656588707 193.95151169423843 370.1468910439247Q149.79787031755086 323.32344552196236 149.79787031755086 248.3692717246625Q149.79787031755086 198.52291310135007 171.24396273055714 160.80728275337518Q192.69005514356343 123.09165240540027 230.7129682449135 101.79920136908157Q268.73588134626357 80.50675033276288 318.15097927362615 80.50675033276288ZM494.01083856246436 498.10781517398743H605.5472523293402V0H502.27229511313936Q502.27229511313936 0 500.14156683780186 18.946092413006276Q498.01083856246436 37.89218482601255 496.01083856246436 65.67655447803764Q494.01083856246436 93.46092413006275 494.01083856246436 117.66039170945047Z\"/><path transform=\"translate(2333.00 724.46) scale(1 -1)\" d=\"M26.846358623312415 498.10781517398743H378.87335995436393V406.708880015212H26.846358623312415ZM147.09165240540025 631.8921848260126H258.6280661722761V0H147.09165240540025Z\"/><path transform=\"translate(2712.00 724.46) scale(1 -1)\" d=\"M192.38277239018825 709.4609241300627V601.738543449325H58.738543449324965V709.4609241300627ZM69.47708689864993 498.10781517398743H181.01350066552575V0H69.47708689864993Z\"/><path transform=\"translate(2939.00 724.46) scale(1 -1)\" d=\"M326.7817075489637 -11.261456550675033Q243.85985928883818 -11.261456550675033 178.08357102110668 19.10781517398745Q112.30728275337516 49.47708689864994 74.33827723901882 107.34635862331241Q36.36927172466248 165.2156303479749 36.36927172466248 247.73854344932496Q36.36927172466248 330.261456550675 74.33827723901882 388.761456550675Q112.30728275337516 447.261456550675 178.08357102110668 478.0Q243.85985928883818 508.738543449325 326.7817075489637 508.738543449325Q409.70355580908915 508.738543449325 474.66447993915193 478.0Q539.6254040692147 447.261456550675 577.4097737212398 388.761456550675Q615.1941433732649 330.261456550675 615.1941433732649 247.73854344932496Q615.1941433732649 165.2156303479749 577.4097737212398 107.34635862331241Q539.6254040692147 49.47708689864994 474.66447993915193 19.10781517398745Q409.70355580908915 -11.261456550675033 326.7817075489637 -11.261456550675033ZM326.7817075489637 79.50675033276288Q375.08899030233886 79.50675033276288 414.92726754135765 98.92992964441909Q454.7655447803765 118.3531089560753 478.5809089180452 156.0687393040502Q502.396273055714 193.7843696520251 502.396273055714 247.73854344932496Q502.396273055714 301.69271724662485 478.5809089180452 340.0390758699373Q454.7655447803765 378.38543449324965 415.24263167902643 398.49324966723714Q375.71971857767636 418.60106484122457 326.7817075489637 418.60106484122457Q278.4744247955885 418.60106484122457 238.13614755656968 398.67788552956836Q197.79787031755086 378.75470621791214 173.4825061798821 340.7237117322685Q149.16714204221336 302.69271724662485 149.16714204221336 247.73854344932496Q149.16714204221336 193.7843696520251 172.9825061798821 156.0687393040502Q196.79787031755086 118.3531089560753 237.32078341890093 98.92992964441909Q277.843696520251 79.50675033276288 326.7817075489637 79.50675033276288Z\"/><path transform=\"translate(3566.00 724.46) scale(1 -1)\" d=\"M61.84635862331242 498.10781517398743H173.38277239018825V0H61.84635862331242ZM382.5957406351017 508.738543449325Q426.38011028712685 508.738543449325 462.79520821448943 496.738543449325Q499.2103061418521 484.738543449325 525.6254040692147 460.47708689865Q552.0405019965773 436.2156303479749 566.5634150979274 399.93126069594985Q581.0863281992774 363.6468910439247 581.0863281992774 315.0781517398745V0H469.5499144324016V293.18596691386193Q469.5499144324016 354.33960829054956 440.3423654687203 383.65497242821834Q411.134816505039 412.97033656588707 347.6738923749762 412.97033656588707Q299.73588134626357 412.97033656588707 260.32078341890093 392.60106484122457Q220.90568549153832 372.2317931165621 196.198136527857 339.51616276858715Q171.4905875641757 306.8005324206123 167.12131583951322 268.261456550675L166.12131583951322 321.8463586233124Q171.12131583951322 359.4312606959498 188.198136527857 392.8005324206123Q205.2749572162008 426.1698041452748 233.1900551435634 452.5619889712873Q261.105153070926 478.95417379729986 298.8585282373075 493.8463586233124Q336.6119034036889 508.738543449325 382.5957406351017 508.738543449325Z\"/></g></svg>\n",
+      "lockup-stacked.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 192.09646153846157 114.6486153846154\" width=\"192.09646153846157\" height=\"114.6486153846154\" role=\"img\" aria-label=\"Halation\"><g transform=\"translate(64.55 0)\"><path d=\"M8 10H44V54H8ZM12 16H16V48H12ZM20 16H24V48H20ZM28 16H32V48H28ZM36 16H40V48H36Z\" fill=\"#1c0b10\" fill-rule=\"evenodd\"/><path d=\"M50 0H55V64H50Z\" fill=\"#ff4a34\"/></g><g transform=\"translate(0 80) scale(0.046154)\" fill=\"#1c0b10\"><path transform=\"translate(15.00 724.46) scale(1 -1)\" d=\"M178.85985928883818 373.3531089560753H654.5634150979274V275.6468910439247H178.85985928883818ZM638.8410344171896 648.1078151739874H752.269633010078V0H638.8410344171896ZM78.10781517398745 648.1078151739874H191.53641376687582V0H78.10781517398745Z\"/><path transform=\"translate(820.00 724.46) scale(1 -1)\" d=\"M284.2749572162008 -10.630728275337516Q215.81403308613804 -10.630728275337516 159.37602205742536 22.238543449324965Q102.93801102871268 55.10781517398745 69.65364137668757 113.60781517398746Q36.36927172466248 172.10781517398746 36.36927172466248 248.3692717246625Q36.36927172466248 325.89218482601257 70.15364137668757 384.261456550675Q103.93801102871268 442.6307282753375 161.74529378208786 475.6846358623312Q219.552576535463 508.738543449325 292.3827723901882 508.738543449325Q372.4744247955885 508.738543449325 419.0660772009888 473.8692717246625Q465.65772960638907 439 485.78037649743294 380.0Q505.90302338847687 321 505.90302338847687 248.3692717246625Q505.90302338847687 206.5849020726374 494.1186537364518 161.45417379729986Q482.3342840844267 116.32344552196236 456.8423654687203 77.08490207263739Q431.35044685301386 37.84635862331242 388.7817075489637 13.60781517398745Q346.2129682449135 -10.630728275337516 284.2749572162008 -10.630728275337516ZM318.15097927362615 80.50675033276288Q374.1968054763263 80.50675033276288 413.6887240920327 102.35310895607529Q453.18064270773914 124.19946757938771 473.5957406351017 162.23046206503136Q494.01083856246436 200.26145655067504 494.01083856246436 248.3692717246625Q494.01083856246436 300.8463586233124 473.0957406351017 338.5619889712873Q452.18064270773914 376.2776193192622 413.00408822970144 396.62397794257464Q373.8275337516638 416.97033656588707 318.15097927362615 416.97033656588707Q238.10515307092604 416.97033656588707 193.95151169423843 370.1468910439247Q149.79787031755086 323.32344552196236 149.79787031755086 248.3692717246625Q149.79787031755086 198.52291310135007 171.24396273055714 160.80728275337518Q192.69005514356343 123.09165240540027 230.7129682449135 101.79920136908157Q268.73588134626357 80.50675033276288 318.15097927362615 80.50675033276288ZM494.01083856246436 498.10781517398743H605.5472523293402V0H502.27229511313936Q502.27229511313936 0 500.14156683780186 18.946092413006276Q498.01083856246436 37.89218482601255 496.01083856246436 65.67655447803764Q494.01083856246436 93.46092413006275 494.01083856246436 117.66039170945047Z\"/><path transform=\"translate(1461.00 724.46) scale(1 -1)\" d=\"M71.84635862331241 698.1078151739874H183.38277239018825V0H71.84635862331241Z\"/><path transform=\"translate(1692.00 724.46) scale(1 -1)\" d=\"M284.2749572162008 -10.630728275337516Q215.81403308613804 -10.630728275337516 159.37602205742536 22.238543449324965Q102.93801102871268 55.10781517398745 69.65364137668757 113.60781517398746Q36.36927172466248 172.10781517398746 36.36927172466248 248.3692717246625Q36.36927172466248 325.89218482601257 70.15364137668757 384.261456550675Q103.93801102871268 442.6307282753375 161.74529378208786 475.6846358623312Q219.552576535463 508.738543449325 292.3827723901882 508.738543449325Q372.4744247955885 508.738543449325 419.0660772009888 473.8692717246625Q465.65772960638907 439 485.78037649743294 380.0Q505.90302338847687 321 505.90302338847687 248.3692717246625Q505.90302338847687 206.5849020726374 494.1186537364518 161.45417379729986Q482.3342840844267 116.32344552196236 456.8423654687203 77.08490207263739Q431.35044685301386 37.84635862331242 388.7817075489637 13.60781517398745Q346.2129682449135 -10.630728275337516 284.2749572162008 -10.630728275337516ZM318.15097927362615 80.50675033276288Q374.1968054763263 80.50675033276288 413.6887240920327 102.35310895607529Q453.18064270773914 124.19946757938771 473.5957406351017 162.23046206503136Q494.01083856246436 200.26145655067504 494.01083856246436 248.3692717246625Q494.01083856246436 300.8463586233124 473.0957406351017 338.5619889712873Q452.18064270773914 376.2776193192622 413.00408822970144 396.62397794257464Q373.8275337516638 416.97033656588707 318.15097927362615 416.97033656588707Q238.10515307092604 416.97033656588707 193.95151169423843 370.1468910439247Q149.79787031755086 323.32344552196236 149.79787031755086 248.3692717246625Q149.79787031755086 198.52291310135007 171.24396273055714 160.80728275337518Q192.69005514356343 123.09165240540027 230.7129682449135 101.79920136908157Q268.73588134626357 80.50675033276288 318.15097927362615 80.50675033276288ZM494.01083856246436 498.10781517398743H605.5472523293402V0H502.27229511313936Q502.27229511313936 0 500.14156683780186 18.946092413006276Q498.01083856246436 37.89218482601255 496.01083856246436 65.67655447803764Q494.01083856246436 93.46092413006275 494.01083856246436 117.66039170945047Z\"/><path transform=\"translate(2333.00 724.46) scale(1 -1)\" d=\"M26.846358623312415 498.10781517398743H378.87335995436393V406.708880015212H26.846358623312415ZM147.09165240540025 631.8921848260126H258.6280661722761V0H147.09165240540025Z\"/><path transform=\"translate(2712.00 724.46) scale(1 -1)\" d=\"M192.38277239018825 709.4609241300627V601.738543449325H58.738543449324965V709.4609241300627ZM69.47708689864993 498.10781517398743H181.01350066552575V0H69.47708689864993Z\"/><path transform=\"translate(2939.00 724.46) scale(1 -1)\" d=\"M326.7817075489637 -11.261456550675033Q243.85985928883818 -11.261456550675033 178.08357102110668 19.10781517398745Q112.30728275337516 49.47708689864994 74.33827723901882 107.34635862331241Q36.36927172466248 165.2156303479749 36.36927172466248 247.73854344932496Q36.36927172466248 330.261456550675 74.33827723901882 388.761456550675Q112.30728275337516 447.261456550675 178.08357102110668 478.0Q243.85985928883818 508.738543449325 326.7817075489637 508.738543449325Q409.70355580908915 508.738543449325 474.66447993915193 478.0Q539.6254040692147 447.261456550675 577.4097737212398 388.761456550675Q615.1941433732649 330.261456550675 615.1941433732649 247.73854344932496Q615.1941433732649 165.2156303479749 577.4097737212398 107.34635862331241Q539.6254040692147 49.47708689864994 474.66447993915193 19.10781517398745Q409.70355580908915 -11.261456550675033 326.7817075489637 -11.261456550675033ZM326.7817075489637 79.50675033276288Q375.08899030233886 79.50675033276288 414.92726754135765 98.92992964441909Q454.7655447803765 118.3531089560753 478.5809089180452 156.0687393040502Q502.396273055714 193.7843696520251 502.396273055714 247.73854344932496Q502.396273055714 301.69271724662485 478.5809089180452 340.0390758699373Q454.7655447803765 378.38543449324965 415.24263167902643 398.49324966723714Q375.71971857767636 418.60106484122457 326.7817075489637 418.60106484122457Q278.4744247955885 418.60106484122457 238.13614755656968 398.67788552956836Q197.79787031755086 378.75470621791214 173.4825061798821 340.7237117322685Q149.16714204221336 302.69271724662485 149.16714204221336 247.73854344932496Q149.16714204221336 193.7843696520251 172.9825061798821 156.0687393040502Q196.79787031755086 118.3531089560753 237.32078341890093 98.92992964441909Q277.843696520251 79.50675033276288 326.7817075489637 79.50675033276288Z\"/><path transform=\"translate(3566.00 724.46) scale(1 -1)\" d=\"M61.84635862331242 498.10781517398743H173.38277239018825V0H61.84635862331242ZM382.5957406351017 508.738543449325Q426.38011028712685 508.738543449325 462.79520821448943 496.738543449325Q499.2103061418521 484.738543449325 525.6254040692147 460.47708689865Q552.0405019965773 436.2156303479749 566.5634150979274 399.93126069594985Q581.0863281992774 363.6468910439247 581.0863281992774 315.0781517398745V0H469.5499144324016V293.18596691386193Q469.5499144324016 354.33960829054956 440.3423654687203 383.65497242821834Q411.134816505039 412.97033656588707 347.6738923749762 412.97033656588707Q299.73588134626357 412.97033656588707 260.32078341890093 392.60106484122457Q220.90568549153832 372.2317931165621 196.198136527857 339.51616276858715Q171.4905875641757 306.8005324206123 167.12131583951322 268.261456550675L166.12131583951322 321.8463586233124Q171.12131583951322 359.4312606959498 188.198136527857 392.8005324206123Q205.2749572162008 426.1698041452748 233.1900551435634 452.5619889712873Q261.105153070926 478.95417379729986 298.8585282373075 493.8463586233124Q336.6119034036889 508.738543449325 382.5957406351017 508.738543449325Z\"/></g></svg>\n",
+      "lockup.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 255.09646153846157 64\" width=\"255.09646153846157\" height=\"64\" role=\"img\" aria-label=\"Halation\"><g transform=\"translate(-8 0)\"><path d=\"M8 10H44V54H8ZM12 16H16V48H12ZM20 16H24V48H20ZM28 16H32V48H28ZM36 16H40V48H36Z\" fill=\"#1c0b10\" fill-rule=\"evenodd\"/><path d=\"M50 0H55V64H50Z\" fill=\"#ff4a34\"/></g><g transform=\"translate(63 13.563384615384614) scale(0.046154)\" fill=\"#1c0b10\"><path transform=\"translate(15.00 724.46) scale(1 -1)\" d=\"M178.85985928883818 373.3531089560753H654.5634150979274V275.6468910439247H178.85985928883818ZM638.8410344171896 648.1078151739874H752.269633010078V0H638.8410344171896ZM78.10781517398745 648.1078151739874H191.53641376687582V0H78.10781517398745Z\"/><path transform=\"translate(820.00 724.46) scale(1 -1)\" d=\"M284.2749572162008 -10.630728275337516Q215.81403308613804 -10.630728275337516 159.37602205742536 22.238543449324965Q102.93801102871268 55.10781517398745 69.65364137668757 113.60781517398746Q36.36927172466248 172.10781517398746 36.36927172466248 248.3692717246625Q36.36927172466248 325.89218482601257 70.15364137668757 384.261456550675Q103.93801102871268 442.6307282753375 161.74529378208786 475.6846358623312Q219.552576535463 508.738543449325 292.3827723901882 508.738543449325Q372.4744247955885 508.738543449325 419.0660772009888 473.8692717246625Q465.65772960638907 439 485.78037649743294 380.0Q505.90302338847687 321 505.90302338847687 248.3692717246625Q505.90302338847687 206.5849020726374 494.1186537364518 161.45417379729986Q482.3342840844267 116.32344552196236 456.8423654687203 77.08490207263739Q431.35044685301386 37.84635862331242 388.7817075489637 13.60781517398745Q346.2129682449135 -10.630728275337516 284.2749572162008 -10.630728275337516ZM318.15097927362615 80.50675033276288Q374.1968054763263 80.50675033276288 413.6887240920327 102.35310895607529Q453.18064270773914 124.19946757938771 473.5957406351017 162.23046206503136Q494.01083856246436 200.26145655067504 494.01083856246436 248.3692717246625Q494.01083856246436 300.8463586233124 473.0957406351017 338.5619889712873Q452.18064270773914 376.2776193192622 413.00408822970144 396.62397794257464Q373.8275337516638 416.97033656588707 318.15097927362615 416.97033656588707Q238.10515307092604 416.97033656588707 193.95151169423843 370.1468910439247Q149.79787031755086 323.32344552196236 149.79787031755086 248.3692717246625Q149.79787031755086 198.52291310135007 171.24396273055714 160.80728275337518Q192.69005514356343 123.09165240540027 230.7129682449135 101.79920136908157Q268.73588134626357 80.50675033276288 318.15097927362615 80.50675033276288ZM494.01083856246436 498.10781517398743H605.5472523293402V0H502.27229511313936Q502.27229511313936 0 500.14156683780186 18.946092413006276Q498.01083856246436 37.89218482601255 496.01083856246436 65.67655447803764Q494.01083856246436 93.46092413006275 494.01083856246436 117.66039170945047Z\"/><path transform=\"translate(1461.00 724.46) scale(1 -1)\" d=\"M71.84635862331241 698.1078151739874H183.38277239018825V0H71.84635862331241Z\"/><path transform=\"translate(1692.00 724.46) scale(1 -1)\" d=\"M284.2749572162008 -10.630728275337516Q215.81403308613804 -10.630728275337516 159.37602205742536 22.238543449324965Q102.93801102871268 55.10781517398745 69.65364137668757 113.60781517398746Q36.36927172466248 172.10781517398746 36.36927172466248 248.3692717246625Q36.36927172466248 325.89218482601257 70.15364137668757 384.261456550675Q103.93801102871268 442.6307282753375 161.74529378208786 475.6846358623312Q219.552576535463 508.738543449325 292.3827723901882 508.738543449325Q372.4744247955885 508.738543449325 419.0660772009888 473.8692717246625Q465.65772960638907 439 485.78037649743294 380.0Q505.90302338847687 321 505.90302338847687 248.3692717246625Q505.90302338847687 206.5849020726374 494.1186537364518 161.45417379729986Q482.3342840844267 116.32344552196236 456.8423654687203 77.08490207263739Q431.35044685301386 37.84635862331242 388.7817075489637 13.60781517398745Q346.2129682449135 -10.630728275337516 284.2749572162008 -10.630728275337516ZM318.15097927362615 80.50675033276288Q374.1968054763263 80.50675033276288 413.6887240920327 102.35310895607529Q453.18064270773914 124.19946757938771 473.5957406351017 162.23046206503136Q494.01083856246436 200.26145655067504 494.01083856246436 248.3692717246625Q494.01083856246436 300.8463586233124 473.0957406351017 338.5619889712873Q452.18064270773914 376.2776193192622 413.00408822970144 396.62397794257464Q373.8275337516638 416.97033656588707 318.15097927362615 416.97033656588707Q238.10515307092604 416.97033656588707 193.95151169423843 370.1468910439247Q149.79787031755086 323.32344552196236 149.79787031755086 248.3692717246625Q149.79787031755086 198.52291310135007 171.24396273055714 160.80728275337518Q192.69005514356343 123.09165240540027 230.7129682449135 101.79920136908157Q268.73588134626357 80.50675033276288 318.15097927362615 80.50675033276288ZM494.01083856246436 498.10781517398743H605.5472523293402V0H502.27229511313936Q502.27229511313936 0 500.14156683780186 18.946092413006276Q498.01083856246436 37.89218482601255 496.01083856246436 65.67655447803764Q494.01083856246436 93.46092413006275 494.01083856246436 117.66039170945047Z\"/><path transform=\"translate(2333.00 724.46) scale(1 -1)\" d=\"M26.846358623312415 498.10781517398743H378.87335995436393V406.708880015212H26.846358623312415ZM147.09165240540025 631.8921848260126H258.6280661722761V0H147.09165240540025Z\"/><path transform=\"translate(2712.00 724.46) scale(1 -1)\" d=\"M192.38277239018825 709.4609241300627V601.738543449325H58.738543449324965V709.4609241300627ZM69.47708689864993 498.10781517398743H181.01350066552575V0H69.47708689864993Z\"/><path transform=\"translate(2939.00 724.46) scale(1 -1)\" d=\"M326.7817075489637 -11.261456550675033Q243.85985928883818 -11.261456550675033 178.08357102110668 19.10781517398745Q112.30728275337516 49.47708689864994 74.33827723901882 107.34635862331241Q36.36927172466248 165.2156303479749 36.36927172466248 247.73854344932496Q36.36927172466248 330.261456550675 74.33827723901882 388.761456550675Q112.30728275337516 447.261456550675 178.08357102110668 478.0Q243.85985928883818 508.738543449325 326.7817075489637 508.738543449325Q409.70355580908915 508.738543449325 474.66447993915193 478.0Q539.6254040692147 447.261456550675 577.4097737212398 388.761456550675Q615.1941433732649 330.261456550675 615.1941433732649 247.73854344932496Q615.1941433732649 165.2156303479749 577.4097737212398 107.34635862331241Q539.6254040692147 49.47708689864994 474.66447993915193 19.10781517398745Q409.70355580908915 -11.261456550675033 326.7817075489637 -11.261456550675033ZM326.7817075489637 79.50675033276288Q375.08899030233886 79.50675033276288 414.92726754135765 98.92992964441909Q454.7655447803765 118.3531089560753 478.5809089180452 156.0687393040502Q502.396273055714 193.7843696520251 502.396273055714 247.73854344932496Q502.396273055714 301.69271724662485 478.5809089180452 340.0390758699373Q454.7655447803765 378.38543449324965 415.24263167902643 398.49324966723714Q375.71971857767636 418.60106484122457 326.7817075489637 418.60106484122457Q278.4744247955885 418.60106484122457 238.13614755656968 398.67788552956836Q197.79787031755086 378.75470621791214 173.4825061798821 340.7237117322685Q149.16714204221336 302.69271724662485 149.16714204221336 247.73854344932496Q149.16714204221336 193.7843696520251 172.9825061798821 156.0687393040502Q196.79787031755086 118.3531089560753 237.32078341890093 98.92992964441909Q277.843696520251 79.50675033276288 326.7817075489637 79.50675033276288Z\"/><path transform=\"translate(3566.00 724.46) scale(1 -1)\" d=\"M61.84635862331242 498.10781517398743H173.38277239018825V0H61.84635862331242ZM382.5957406351017 508.738543449325Q426.38011028712685 508.738543449325 462.79520821448943 496.738543449325Q499.2103061418521 484.738543449325 525.6254040692147 460.47708689865Q552.0405019965773 436.2156303479749 566.5634150979274 399.93126069594985Q581.0863281992774 363.6468910439247 581.0863281992774 315.0781517398745V0H469.5499144324016V293.18596691386193Q469.5499144324016 354.33960829054956 440.3423654687203 383.65497242821834Q411.134816505039 412.97033656588707 347.6738923749762 412.97033656588707Q299.73588134626357 412.97033656588707 260.32078341890093 392.60106484122457Q220.90568549153832 372.2317931165621 196.198136527857 339.51616276858715Q171.4905875641757 306.8005324206123 167.12131583951322 268.261456550675L166.12131583951322 321.8463586233124Q171.12131583951322 359.4312606959498 188.198136527857 392.8005324206123Q205.2749572162008 426.1698041452748 233.1900551435634 452.5619889712873Q261.105153070926 478.95417379729986 298.8585282373075 493.8463586233124Q336.6119034036889 508.738543449325 382.5957406351017 508.738543449325Z\"/></g></svg>\n",
+      "mark-compact-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Halation\"><path d=\"M10 10H42V54H10Z\" fill=\"#fbeae6\"/><path d=\"M48 0H56V64H48Z\" fill=\"#ff8f7d\"/></svg>\n",
+      "mark-compact.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Halation\"><path d=\"M10 10H42V54H10Z\" fill=\"#1c0b10\"/><path d=\"M48 0H56V64H48Z\" fill=\"#ff4a34\"/></svg>\n",
+      "mark-mono.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Halation\"><path d=\"M8 10H44V54H8ZM12 16H16V48H12ZM20 16H24V48H20ZM28 16H32V48H28ZM36 16H40V48H36Z\" fill=\"#1c0b10\" fill-rule=\"evenodd\"/><path d=\"M50 0H55V64H50Z\" fill=\"#1c0b10\"/></svg>\n",
+      "mark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Halation\"><path d=\"M8 10H44V54H8ZM12 16H16V48H12ZM20 16H24V48H20ZM28 16H32V48H28ZM36 16H40V48H36Z\" fill=\"#fbeae6\" fill-rule=\"evenodd\"/><path d=\"M50 0H55V64H50Z\" fill=\"#ff8f7d\"/></svg>\n",
+      "mark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Halation\"><path d=\"M8 10H44V54H8ZM12 16H16V48H12ZM20 16H24V48H20ZM28 16H32V48H28ZM36 16H40V48H36Z\" fill=\"#1c0b10\" fill-rule=\"evenodd\"/><path d=\"M50 0H55V64H50Z\" fill=\"#ff4a34\"/></svg>\n",
+      "wordmark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 4162.09 750.72\" width=\"4162.09\" height=\"750.72\" role=\"img\" aria-label=\"Halation\"><g fill=\"#fbeae6\"><path transform=\"translate(15.00 724.46) scale(1 -1)\" d=\"M178.85985928883818 373.3531089560753H654.5634150979274V275.6468910439247H178.85985928883818ZM638.8410344171896 648.1078151739874H752.269633010078V0H638.8410344171896ZM78.10781517398745 648.1078151739874H191.53641376687582V0H78.10781517398745Z\"/><path transform=\"translate(820.00 724.46) scale(1 -1)\" d=\"M284.2749572162008 -10.630728275337516Q215.81403308613804 -10.630728275337516 159.37602205742536 22.238543449324965Q102.93801102871268 55.10781517398745 69.65364137668757 113.60781517398746Q36.36927172466248 172.10781517398746 36.36927172466248 248.3692717246625Q36.36927172466248 325.89218482601257 70.15364137668757 384.261456550675Q103.93801102871268 442.6307282753375 161.74529378208786 475.6846358623312Q219.552576535463 508.738543449325 292.3827723901882 508.738543449325Q372.4744247955885 508.738543449325 419.0660772009888 473.8692717246625Q465.65772960638907 439 485.78037649743294 380.0Q505.90302338847687 321 505.90302338847687 248.3692717246625Q505.90302338847687 206.5849020726374 494.1186537364518 161.45417379729986Q482.3342840844267 116.32344552196236 456.8423654687203 77.08490207263739Q431.35044685301386 37.84635862331242 388.7817075489637 13.60781517398745Q346.2129682449135 -10.630728275337516 284.2749572162008 -10.630728275337516ZM318.15097927362615 80.50675033276288Q374.1968054763263 80.50675033276288 413.6887240920327 102.35310895607529Q453.18064270773914 124.19946757938771 473.5957406351017 162.23046206503136Q494.01083856246436 200.26145655067504 494.01083856246436 248.3692717246625Q494.01083856246436 300.8463586233124 473.0957406351017 338.5619889712873Q452.18064270773914 376.2776193192622 413.00408822970144 396.62397794257464Q373.8275337516638 416.97033656588707 318.15097927362615 416.97033656588707Q238.10515307092604 416.97033656588707 193.95151169423843 370.1468910439247Q149.79787031755086 323.32344552196236 149.79787031755086 248.3692717246625Q149.79787031755086 198.52291310135007 171.24396273055714 160.80728275337518Q192.69005514356343 123.09165240540027 230.7129682449135 101.79920136908157Q268.73588134626357 80.50675033276288 318.15097927362615 80.50675033276288ZM494.01083856246436 498.10781517398743H605.5472523293402V0H502.27229511313936Q502.27229511313936 0 500.14156683780186 18.946092413006276Q498.01083856246436 37.89218482601255 496.01083856246436 65.67655447803764Q494.01083856246436 93.46092413006275 494.01083856246436 117.66039170945047Z\"/><path transform=\"translate(1461.00 724.46) scale(1 -1)\" d=\"M71.84635862331241 698.1078151739874H183.38277239018825V0H71.84635862331241Z\"/><path transform=\"translate(1692.00 724.46) scale(1 -1)\" d=\"M284.2749572162008 -10.630728275337516Q215.81403308613804 -10.630728275337516 159.37602205742536 22.238543449324965Q102.93801102871268 55.10781517398745 69.65364137668757 113.60781517398746Q36.36927172466248 172.10781517398746 36.36927172466248 248.3692717246625Q36.36927172466248 325.89218482601257 70.15364137668757 384.261456550675Q103.93801102871268 442.6307282753375 161.74529378208786 475.6846358623312Q219.552576535463 508.738543449325 292.3827723901882 508.738543449325Q372.4744247955885 508.738543449325 419.0660772009888 473.8692717246625Q465.65772960638907 439 485.78037649743294 380.0Q505.90302338847687 321 505.90302338847687 248.3692717246625Q505.90302338847687 206.5849020726374 494.1186537364518 161.45417379729986Q482.3342840844267 116.32344552196236 456.8423654687203 77.08490207263739Q431.35044685301386 37.84635862331242 388.7817075489637 13.60781517398745Q346.2129682449135 -10.630728275337516 284.2749572162008 -10.630728275337516ZM318.15097927362615 80.50675033276288Q374.1968054763263 80.50675033276288 413.6887240920327 102.35310895607529Q453.18064270773914 124.19946757938771 473.5957406351017 162.23046206503136Q494.01083856246436 200.26145655067504 494.01083856246436 248.3692717246625Q494.01083856246436 300.8463586233124 473.0957406351017 338.5619889712873Q452.18064270773914 376.2776193192622 413.00408822970144 396.62397794257464Q373.8275337516638 416.97033656588707 318.15097927362615 416.97033656588707Q238.10515307092604 416.97033656588707 193.95151169423843 370.1468910439247Q149.79787031755086 323.32344552196236 149.79787031755086 248.3692717246625Q149.79787031755086 198.52291310135007 171.24396273055714 160.80728275337518Q192.69005514356343 123.09165240540027 230.7129682449135 101.79920136908157Q268.73588134626357 80.50675033276288 318.15097927362615 80.50675033276288ZM494.01083856246436 498.10781517398743H605.5472523293402V0H502.27229511313936Q502.27229511313936 0 500.14156683780186 18.946092413006276Q498.01083856246436 37.89218482601255 496.01083856246436 65.67655447803764Q494.01083856246436 93.46092413006275 494.01083856246436 117.66039170945047Z\"/><path transform=\"translate(2333.00 724.46) scale(1 -1)\" d=\"M26.846358623312415 498.10781517398743H378.87335995436393V406.708880015212H26.846358623312415ZM147.09165240540025 631.8921848260126H258.6280661722761V0H147.09165240540025Z\"/><path transform=\"translate(2712.00 724.46) scale(1 -1)\" d=\"M192.38277239018825 709.4609241300627V601.738543449325H58.738543449324965V709.4609241300627ZM69.47708689864993 498.10781517398743H181.01350066552575V0H69.47708689864993Z\"/><path transform=\"translate(2939.00 724.46) scale(1 -1)\" d=\"M326.7817075489637 -11.261456550675033Q243.85985928883818 -11.261456550675033 178.08357102110668 19.10781517398745Q112.30728275337516 49.47708689864994 74.33827723901882 107.34635862331241Q36.36927172466248 165.2156303479749 36.36927172466248 247.73854344932496Q36.36927172466248 330.261456550675 74.33827723901882 388.761456550675Q112.30728275337516 447.261456550675 178.08357102110668 478.0Q243.85985928883818 508.738543449325 326.7817075489637 508.738543449325Q409.70355580908915 508.738543449325 474.66447993915193 478.0Q539.6254040692147 447.261456550675 577.4097737212398 388.761456550675Q615.1941433732649 330.261456550675 615.1941433732649 247.73854344932496Q615.1941433732649 165.2156303479749 577.4097737212398 107.34635862331241Q539.6254040692147 49.47708689864994 474.66447993915193 19.10781517398745Q409.70355580908915 -11.261456550675033 326.7817075489637 -11.261456550675033ZM326.7817075489637 79.50675033276288Q375.08899030233886 79.50675033276288 414.92726754135765 98.92992964441909Q454.7655447803765 118.3531089560753 478.5809089180452 156.0687393040502Q502.396273055714 193.7843696520251 502.396273055714 247.73854344932496Q502.396273055714 301.69271724662485 478.5809089180452 340.0390758699373Q454.7655447803765 378.38543449324965 415.24263167902643 398.49324966723714Q375.71971857767636 418.60106484122457 326.7817075489637 418.60106484122457Q278.4744247955885 418.60106484122457 238.13614755656968 398.67788552956836Q197.79787031755086 378.75470621791214 173.4825061798821 340.7237117322685Q149.16714204221336 302.69271724662485 149.16714204221336 247.73854344932496Q149.16714204221336 193.7843696520251 172.9825061798821 156.0687393040502Q196.79787031755086 118.3531089560753 237.32078341890093 98.92992964441909Q277.843696520251 79.50675033276288 326.7817075489637 79.50675033276288Z\"/><path transform=\"translate(3566.00 724.46) scale(1 -1)\" d=\"M61.84635862331242 498.10781517398743H173.38277239018825V0H61.84635862331242ZM382.5957406351017 508.738543449325Q426.38011028712685 508.738543449325 462.79520821448943 496.738543449325Q499.2103061418521 484.738543449325 525.6254040692147 460.47708689865Q552.0405019965773 436.2156303479749 566.5634150979274 399.93126069594985Q581.0863281992774 363.6468910439247 581.0863281992774 315.0781517398745V0H469.5499144324016V293.18596691386193Q469.5499144324016 354.33960829054956 440.3423654687203 383.65497242821834Q411.134816505039 412.97033656588707 347.6738923749762 412.97033656588707Q299.73588134626357 412.97033656588707 260.32078341890093 392.60106484122457Q220.90568549153832 372.2317931165621 196.198136527857 339.51616276858715Q171.4905875641757 306.8005324206123 167.12131583951322 268.261456550675L166.12131583951322 321.8463586233124Q171.12131583951322 359.4312606959498 188.198136527857 392.8005324206123Q205.2749572162008 426.1698041452748 233.1900551435634 452.5619889712873Q261.105153070926 478.95417379729986 298.8585282373075 493.8463586233124Q336.6119034036889 508.738543449325 382.5957406351017 508.738543449325Z\"/></g></svg>\n",
+      "wordmark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 4162.09 750.72\" width=\"4162.09\" height=\"750.72\" role=\"img\" aria-label=\"Halation\"><g fill=\"#1c0b10\"><path transform=\"translate(15.00 724.46) scale(1 -1)\" d=\"M178.85985928883818 373.3531089560753H654.5634150979274V275.6468910439247H178.85985928883818ZM638.8410344171896 648.1078151739874H752.269633010078V0H638.8410344171896ZM78.10781517398745 648.1078151739874H191.53641376687582V0H78.10781517398745Z\"/><path transform=\"translate(820.00 724.46) scale(1 -1)\" d=\"M284.2749572162008 -10.630728275337516Q215.81403308613804 -10.630728275337516 159.37602205742536 22.238543449324965Q102.93801102871268 55.10781517398745 69.65364137668757 113.60781517398746Q36.36927172466248 172.10781517398746 36.36927172466248 248.3692717246625Q36.36927172466248 325.89218482601257 70.15364137668757 384.261456550675Q103.93801102871268 442.6307282753375 161.74529378208786 475.6846358623312Q219.552576535463 508.738543449325 292.3827723901882 508.738543449325Q372.4744247955885 508.738543449325 419.0660772009888 473.8692717246625Q465.65772960638907 439 485.78037649743294 380.0Q505.90302338847687 321 505.90302338847687 248.3692717246625Q505.90302338847687 206.5849020726374 494.1186537364518 161.45417379729986Q482.3342840844267 116.32344552196236 456.8423654687203 77.08490207263739Q431.35044685301386 37.84635862331242 388.7817075489637 13.60781517398745Q346.2129682449135 -10.630728275337516 284.2749572162008 -10.630728275337516ZM318.15097927362615 80.50675033276288Q374.1968054763263 80.50675033276288 413.6887240920327 102.35310895607529Q453.18064270773914 124.19946757938771 473.5957406351017 162.23046206503136Q494.01083856246436 200.26145655067504 494.01083856246436 248.3692717246625Q494.01083856246436 300.8463586233124 473.0957406351017 338.5619889712873Q452.18064270773914 376.2776193192622 413.00408822970144 396.62397794257464Q373.8275337516638 416.97033656588707 318.15097927362615 416.97033656588707Q238.10515307092604 416.97033656588707 193.95151169423843 370.1468910439247Q149.79787031755086 323.32344552196236 149.79787031755086 248.3692717246625Q149.79787031755086 198.52291310135007 171.24396273055714 160.80728275337518Q192.69005514356343 123.09165240540027 230.7129682449135 101.79920136908157Q268.73588134626357 80.50675033276288 318.15097927362615 80.50675033276288ZM494.01083856246436 498.10781517398743H605.5472523293402V0H502.27229511313936Q502.27229511313936 0 500.14156683780186 18.946092413006276Q498.01083856246436 37.89218482601255 496.01083856246436 65.67655447803764Q494.01083856246436 93.46092413006275 494.01083856246436 117.66039170945047Z\"/><path transform=\"translate(1461.00 724.46) scale(1 -1)\" d=\"M71.84635862331241 698.1078151739874H183.38277239018825V0H71.84635862331241Z\"/><path transform=\"translate(1692.00 724.46) scale(1 -1)\" d=\"M284.2749572162008 -10.630728275337516Q215.81403308613804 -10.630728275337516 159.37602205742536 22.238543449324965Q102.93801102871268 55.10781517398745 69.65364137668757 113.60781517398746Q36.36927172466248 172.10781517398746 36.36927172466248 248.3692717246625Q36.36927172466248 325.89218482601257 70.15364137668757 384.261456550675Q103.93801102871268 442.6307282753375 161.74529378208786 475.6846358623312Q219.552576535463 508.738543449325 292.3827723901882 508.738543449325Q372.4744247955885 508.738543449325 419.0660772009888 473.8692717246625Q465.65772960638907 439 485.78037649743294 380.0Q505.90302338847687 321 505.90302338847687 248.3692717246625Q505.90302338847687 206.5849020726374 494.1186537364518 161.45417379729986Q482.3342840844267 116.32344552196236 456.8423654687203 77.08490207263739Q431.35044685301386 37.84635862331242 388.7817075489637 13.60781517398745Q346.2129682449135 -10.630728275337516 284.2749572162008 -10.630728275337516ZM318.15097927362615 80.50675033276288Q374.1968054763263 80.50675033276288 413.6887240920327 102.35310895607529Q453.18064270773914 124.19946757938771 473.5957406351017 162.23046206503136Q494.01083856246436 200.26145655067504 494.01083856246436 248.3692717246625Q494.01083856246436 300.8463586233124 473.0957406351017 338.5619889712873Q452.18064270773914 376.2776193192622 413.00408822970144 396.62397794257464Q373.8275337516638 416.97033656588707 318.15097927362615 416.97033656588707Q238.10515307092604 416.97033656588707 193.95151169423843 370.1468910439247Q149.79787031755086 323.32344552196236 149.79787031755086 248.3692717246625Q149.79787031755086 198.52291310135007 171.24396273055714 160.80728275337518Q192.69005514356343 123.09165240540027 230.7129682449135 101.79920136908157Q268.73588134626357 80.50675033276288 318.15097927362615 80.50675033276288ZM494.01083856246436 498.10781517398743H605.5472523293402V0H502.27229511313936Q502.27229511313936 0 500.14156683780186 18.946092413006276Q498.01083856246436 37.89218482601255 496.01083856246436 65.67655447803764Q494.01083856246436 93.46092413006275 494.01083856246436 117.66039170945047Z\"/><path transform=\"translate(2333.00 724.46) scale(1 -1)\" d=\"M26.846358623312415 498.10781517398743H378.87335995436393V406.708880015212H26.846358623312415ZM147.09165240540025 631.8921848260126H258.6280661722761V0H147.09165240540025Z\"/><path transform=\"translate(2712.00 724.46) scale(1 -1)\" d=\"M192.38277239018825 709.4609241300627V601.738543449325H58.738543449324965V709.4609241300627ZM69.47708689864993 498.10781517398743H181.01350066552575V0H69.47708689864993Z\"/><path transform=\"translate(2939.00 724.46) scale(1 -1)\" d=\"M326.7817075489637 -11.261456550675033Q243.85985928883818 -11.261456550675033 178.08357102110668 19.10781517398745Q112.30728275337516 49.47708689864994 74.33827723901882 107.34635862331241Q36.36927172466248 165.2156303479749 36.36927172466248 247.73854344932496Q36.36927172466248 330.261456550675 74.33827723901882 388.761456550675Q112.30728275337516 447.261456550675 178.08357102110668 478.0Q243.85985928883818 508.738543449325 326.7817075489637 508.738543449325Q409.70355580908915 508.738543449325 474.66447993915193 478.0Q539.6254040692147 447.261456550675 577.4097737212398 388.761456550675Q615.1941433732649 330.261456550675 615.1941433732649 247.73854344932496Q615.1941433732649 165.2156303479749 577.4097737212398 107.34635862331241Q539.6254040692147 49.47708689864994 474.66447993915193 19.10781517398745Q409.70355580908915 -11.261456550675033 326.7817075489637 -11.261456550675033ZM326.7817075489637 79.50675033276288Q375.08899030233886 79.50675033276288 414.92726754135765 98.92992964441909Q454.7655447803765 118.3531089560753 478.5809089180452 156.0687393040502Q502.396273055714 193.7843696520251 502.396273055714 247.73854344932496Q502.396273055714 301.69271724662485 478.5809089180452 340.0390758699373Q454.7655447803765 378.38543449324965 415.24263167902643 398.49324966723714Q375.71971857767636 418.60106484122457 326.7817075489637 418.60106484122457Q278.4744247955885 418.60106484122457 238.13614755656968 398.67788552956836Q197.79787031755086 378.75470621791214 173.4825061798821 340.7237117322685Q149.16714204221336 302.69271724662485 149.16714204221336 247.73854344932496Q149.16714204221336 193.7843696520251 172.9825061798821 156.0687393040502Q196.79787031755086 118.3531089560753 237.32078341890093 98.92992964441909Q277.843696520251 79.50675033276288 326.7817075489637 79.50675033276288Z\"/><path transform=\"translate(3566.00 724.46) scale(1 -1)\" d=\"M61.84635862331242 498.10781517398743H173.38277239018825V0H61.84635862331242ZM382.5957406351017 508.738543449325Q426.38011028712685 508.738543449325 462.79520821448943 496.738543449325Q499.2103061418521 484.738543449325 525.6254040692147 460.47708689865Q552.0405019965773 436.2156303479749 566.5634150979274 399.93126069594985Q581.0863281992774 363.6468910439247 581.0863281992774 315.0781517398745V0H469.5499144324016V293.18596691386193Q469.5499144324016 354.33960829054956 440.3423654687203 383.65497242821834Q411.134816505039 412.97033656588707 347.6738923749762 412.97033656588707Q299.73588134626357 412.97033656588707 260.32078341890093 392.60106484122457Q220.90568549153832 372.2317931165621 196.198136527857 339.51616276858715Q171.4905875641757 306.8005324206123 167.12131583951322 268.261456550675L166.12131583951322 321.8463586233124Q171.12131583951322 359.4312606959498 188.198136527857 392.8005324206123Q205.2749572162008 426.1698041452748 233.1900551435634 452.5619889712873Q261.105153070926 478.95417379729986 298.8585282373075 493.8463586233124Q336.6119034036889 508.738543449325 382.5957406351017 508.738543449325Z\"/></g></svg>\n"
+    },
+    "castSvgs": {
+      "beam.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Beam companion mark\">\n  <path d=\"M14 14l36 36-6 6L8 20z\" fill=\"#1c0b10\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "caustic.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Caustic companion mark\">\n  <path d=\"M10 46H54V52H10Z M16 40C20 24 44 24 48 40H40C37 31 27 31 24 40Z\" fill=\"#1c0b10\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "lens.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Lens companion mark\">\n  <path d=\"M14 14H36V36H14Z M28 28H50V50H28Z\" fill=\"#1c0b10\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "pane.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Pane companion mark\">\n  <path d=\"M8 10H56V16H8Z M8 48H56V54H8Z M8 10H14V54H8Z M50 10H56V54H50Z M29 16H35V48H29Z\" fill=\"#1c0b10\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "prism.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Prism companion mark\">\n  <path d=\"M10 50L32 12L54 50H10ZM24 42H40L32 27Z\" fill=\"#1c0b10\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "spark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Spark companion mark\">\n  <path d=\"M32 10l5 17 17 5-17 5-5 17-5-17-17-5 17-5 5-17z\" fill=\"#1c0b10\" fill-rule=\"evenodd\"/>\n</svg>\n"
+    },
+    "boardNote": "Board verified at 3000x2250 WebP <= 750KB; historical Playwright/photographic boards retain their custom visual composition."
+  }
+}

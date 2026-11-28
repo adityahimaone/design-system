@@ -1,0 +1,584 @@
+{
+  "name": "riso",
+  "slug": "riso",
+  "namespace": "--rs-",
+  "case": "04",
+  "polarity": "light",
+  "collection": "press",
+  "fonts": {
+    "display": "Space Grotesk",
+    "reading": "Geist",
+    "mono": "Geist Mono"
+  },
+  "primitives": [
+    {
+      "name": "paper",
+      "value": "#f1ede4",
+      "role": "270gsm unbleached vellum, the only ground"
+    },
+    {
+      "name": "paper-deep",
+      "value": "#e8e1d3",
+      "role": "The same stock, one shade under"
+    },
+    {
+      "name": "paper-light",
+      "value": "#fbf8f0",
+      "role": "Input ground, a lighter sheet"
+    },
+    {
+      "name": "carbon",
+      "value": "#1b1712",
+      "role": "Soy carbon black, the reading ink and the pin"
+    },
+    {
+      "name": "drum-a",
+      "value": "#f2542d",
+      "role": "Fluorescent orange drum, fill only"
+    },
+    {
+      "name": "drum-b",
+      "value": "#1d63ff",
+      "role": "Federal blue drum, the second pass"
+    },
+    {
+      "name": "overprint",
+      "value": "#2b192e",
+      "role": "Where both drums land on the same fibre"
+    },
+    {
+      "name": "steel",
+      "value": "#a3a9b2",
+      "role": "The pushpin needle, and nothing else"
+    },
+    {
+      "name": "safelight",
+      "value": "#141110",
+      "role": "Darkroom ground, the second surface"
+    }
+  ],
+  "synthesis": {
+    "essence": " design system",
+    "oneSentence": "",
+    "surface": "uncoated vellum + two drums",
+    "material": "uncoated vellum + two drums",
+    "edge": "torn 5-tooth seam",
+    "track": "constructed"
+  },
+  "mark": {
+    "geometry": "torn sheet + diamond pin",
+    "wordmark": "RISO"
+  },
+  "overrides": {
+    "reason": "Retrofitted v7.0 case (riso) — preserves exact shipped marks, CSS scopes, token schema, and editorial DESIGN.md without redesign.",
+    "deviations": [
+      "hand-tuned brand SVGs & wordmarks preserved from shipped case",
+      "6-mark companion cast SVGs preserved",
+      "shipped DESIGN.md narrative & contrast/CVD tables preserved",
+      "legacy token schema & multi-layer CSS preserved without redesign",
+      "canonical tokens.json lives in src/features/<slug>/ only (no public copy)",
+      "no brandkit.html shipped (sharp SVG board only)"
+    ],
+    "skipGeneratedFields": true,
+    "skipBrandkitHtml": true,
+    "publicTokensCopy": false,
+    "tokensJson": {
+      "$meta": {
+        "name": "Riso Co.",
+        "version": "4.0.0",
+        "updated": "2026-10-29",
+        "idea": "One pin holds the sheet. The tear is what the second drum prints.",
+        "track": "constructed",
+        "family": "offset geometric planes",
+        "material": "uncoated vellum + two drums",
+        "namespace": "--rs-",
+        "note": "Mirrors features/riso/riso-tokens.css. The mark geometry lives in features/riso/brand-paths.ts and public/brand/riso/*.svg; both are hand-cut on the 64 grid."
+      },
+      "theme": {
+        "family": "offset-planes",
+        "material": "uncoated vellum + two drums",
+        "edge": "torn 5-tooth seam",
+        "offset": "4px 3px drum misregister",
+        "stroke": "1px crop mark",
+        "tile": "halftone screen",
+        "radius": "0px",
+        "ring": "2px carbon offset 2px",
+        "density": "press-sheet",
+        "label": "mono-register",
+        "field-recipe": "two-drum-overprint",
+        "mark-form": "torn sheet + diamond pin"
+      },
+      "sections": [
+        "pin",
+        "tear",
+        "marks",
+        "ink",
+        "type",
+        "parts",
+        "tokens",
+        "audit",
+        "sheet"
+      ],
+      "primitives": [
+        {
+          "name": "paper",
+          "value": "#f1ede4",
+          "role": "270gsm unbleached vellum, the only ground"
+        },
+        {
+          "name": "paper-deep",
+          "value": "#e8e1d3",
+          "role": "The same stock, one shade under"
+        },
+        {
+          "name": "paper-light",
+          "value": "#fbf8f0",
+          "role": "Input ground, a lighter sheet"
+        },
+        {
+          "name": "carbon",
+          "value": "#1b1712",
+          "role": "Soy carbon black, the reading ink and the pin"
+        },
+        {
+          "name": "drum-a",
+          "value": "#f2542d",
+          "role": "Fluorescent orange drum, fill only"
+        },
+        {
+          "name": "drum-b",
+          "value": "#1d63ff",
+          "role": "Federal blue drum, the second pass"
+        },
+        {
+          "name": "overprint",
+          "value": "#2b192e",
+          "role": "Where both drums land on the same fibre"
+        },
+        {
+          "name": "steel",
+          "value": "#a3a9b2",
+          "role": "The pushpin needle, and nothing else"
+        },
+        {
+          "name": "safelight",
+          "value": "#141110",
+          "role": "Darkroom ground, the second surface"
+        }
+      ],
+      "semantic": {
+        "light": [
+          {
+            "name": "surface",
+            "value": "#f1ede4",
+            "role": "Page ground and sheet stock"
+          },
+          {
+            "name": "surface-raised",
+            "value": "#fbf8f0",
+            "role": "Cards, stages, inset panels"
+          },
+          {
+            "name": "surface-sunken",
+            "value": "#e8e1d3",
+            "role": "Specimen panels and rails"
+          },
+          {
+            "name": "surface-loud",
+            "value": "#f2542d",
+            "role": "Drum A: the one loud field per view"
+          },
+          {
+            "name": "surface-second",
+            "value": "#1d63ff",
+            "role": "Drum B: the second pass"
+          },
+          {
+            "name": "surface-stage",
+            "value": "#141110",
+            "role": "The dark stage a lockup is shown on"
+          },
+          {
+            "name": "text",
+            "value": "#1b1712",
+            "role": "Body, headings, rules"
+          },
+          {
+            "name": "text-muted",
+            "value": "#6b6155",
+            "role": "Press notes, captions, meta"
+          },
+          {
+            "name": "rule",
+            "value": "#c9c0af",
+            "role": "Hairline dividers"
+          },
+          {
+            "name": "rule-strong",
+            "value": "#1b1712",
+            "role": "Section rules and crop marks"
+          },
+          {
+            "name": "accent",
+            "value": "#c22e08",
+            "role": "Orange as type: eyebrows, numerals"
+          },
+          {
+            "name": "accent-second",
+            "value": "#0e3f8f",
+            "role": "Blue as type and links"
+          },
+          {
+            "name": "ghost",
+            "value": "#1d63ff",
+            "role": "The second impression, solid (shadows)"
+          },
+          {
+            "name": "ghost-ink",
+            "value": "rgb(29 99 255 / 0.55)",
+            "role": "The second impression on display type"
+          },
+          {
+            "name": "pin",
+            "value": "#1b1712",
+            "role": "The pin in the mark"
+          },
+          {
+            "name": "focus",
+            "value": "#1b1712",
+            "role": "Keyboard focus, 2px offset 2px"
+          },
+          {
+            "name": "field-bg",
+            "value": "#fbf8f0",
+            "role": "Input ground"
+          },
+          {
+            "name": "field-edge",
+            "value": "#8c8274",
+            "role": "Field perimeter (3.23:1)"
+          },
+          {
+            "name": "field-invalid",
+            "value": "#a3280a",
+            "role": "Invalid text and edge"
+          },
+          {
+            "name": "button-bg",
+            "value": "#1b1712",
+            "role": "Primary action fill"
+          },
+          {
+            "name": "button-ink",
+            "value": "#f1ede4",
+            "role": "Primary action label"
+          }
+        ],
+        "dark": [
+          {
+            "name": "surface",
+            "value": "#141110",
+            "role": "Safelight ground"
+          },
+          {
+            "name": "surface-raised",
+            "value": "#1c1815",
+            "role": "Panels under safelight"
+          },
+          {
+            "name": "surface-sunken",
+            "value": "#0d0b0a",
+            "role": "Inset panels under safelight"
+          },
+          {
+            "name": "surface-loud",
+            "value": "#f2542d",
+            "role": "Drum A is unchanged: ink does not re-hue"
+          },
+          {
+            "name": "surface-second",
+            "value": "#1d63ff",
+            "role": "Drum B is unchanged"
+          },
+          {
+            "name": "text",
+            "value": "#f1ede4",
+            "role": "Body, headings, rules"
+          },
+          {
+            "name": "text-muted",
+            "value": "#beb3a2",
+            "role": "Press notes, captions"
+          },
+          {
+            "name": "rule",
+            "value": "#3a322a",
+            "role": "Hairline dividers"
+          },
+          {
+            "name": "rule-strong",
+            "value": "#f1ede4",
+            "role": "Section rules"
+          },
+          {
+            "name": "accent",
+            "value": "#ff7a4d",
+            "role": "Orange as type, read against dark stock"
+          },
+          {
+            "name": "accent-second",
+            "value": "#6faeff",
+            "role": "Blue as type and links"
+          },
+          {
+            "name": "ghost",
+            "value": "#6faeff",
+            "role": "The second impression, solid"
+          },
+          {
+            "name": "ghost-ink",
+            "value": "rgb(111 174 255 / 0.5)",
+            "role": "The second impression on display type"
+          },
+          {
+            "name": "pin",
+            "value": "#f1ede4",
+            "role": "The pin inverts on dark stock"
+          },
+          {
+            "name": "focus",
+            "value": "#f1ede4",
+            "role": "Keyboard focus"
+          },
+          {
+            "name": "field-bg",
+            "value": "#1c1815",
+            "role": "Input ground"
+          },
+          {
+            "name": "field-edge",
+            "value": "#6e6357",
+            "role": "Field perimeter (3.21:1)"
+          },
+          {
+            "name": "field-invalid",
+            "value": "#ff8f6b",
+            "role": "Invalid text and edge"
+          },
+          {
+            "name": "button-bg",
+            "value": "#f1ede4",
+            "role": "Primary action fill"
+          },
+          {
+            "name": "button-ink",
+            "value": "#141110",
+            "role": "Primary action label"
+          }
+        ]
+      },
+      "contrast": [
+        {
+          "label": "Carbon on vellum",
+          "theme": "light",
+          "a": "#1b1712",
+          "b": "#f1ede4",
+          "ratio": 15.26,
+          "level": "AAA",
+          "use": "Body and display, any size"
+        },
+        {
+          "label": "Carbon on the inset panel",
+          "theme": "light",
+          "a": "#1b1712",
+          "b": "#e8e1d3",
+          "ratio": 13.7,
+          "level": "AAA",
+          "use": "Specimen panels, tables, stages"
+        },
+        {
+          "label": "Carbon on drum A",
+          "theme": "light",
+          "a": "#1b1712",
+          "b": "#f2542d",
+          "ratio": 5.16,
+          "level": "AA",
+          "use": "Every word printed on the orange sheet"
+        },
+        {
+          "label": "Carbon on drum B",
+          "theme": "light",
+          "a": "#1b1712",
+          "b": "#1d63ff",
+          "ratio": 3.63,
+          "level": "AA large",
+          "use": "Large text only — 24px and up"
+        },
+        {
+          "label": "Second-impression orange",
+          "theme": "light",
+          "a": "#c22e08",
+          "b": "#f1ede4",
+          "ratio": 4.87,
+          "level": "AA",
+          "use": "Orange type: eyebrows, numerals, links"
+        },
+        {
+          "label": "Federal blue as type",
+          "theme": "light",
+          "a": "#0e3f8f",
+          "b": "#f1ede4",
+          "ratio": 8.45,
+          "level": "AAA",
+          "use": "Links and the second pass in text"
+        },
+        {
+          "label": "Press note on vellum",
+          "theme": "light",
+          "a": "#6b6155",
+          "b": "#f1ede4",
+          "ratio": 5.19,
+          "level": "AA",
+          "use": "Captions, run numbers, meta"
+        },
+        {
+          "label": "Fluorescent orange as type",
+          "theme": "light",
+          "a": "#f2542d",
+          "b": "#f1ede4",
+          "ratio": 2.96,
+          "level": "Fail",
+          "use": "Fills only. Never letters"
+        },
+        {
+          "label": "Steel on vellum",
+          "theme": "light",
+          "a": "#a3a9b2",
+          "b": "#f1ede4",
+          "ratio": 2.03,
+          "level": "Fail",
+          "use": "The needle. Never a border"
+        },
+        {
+          "label": "Vellum on safelight",
+          "theme": "dark",
+          "a": "#f1ede4",
+          "b": "#141110",
+          "ratio": 16.09,
+          "level": "AAA",
+          "use": "Body and headings under safelight"
+        },
+        {
+          "label": "Press note under safelight",
+          "theme": "dark",
+          "a": "#beb3a2",
+          "b": "#141110",
+          "ratio": 9.09,
+          "level": "AAA",
+          "use": "Captions and metadata"
+        },
+        {
+          "label": "Orange type, dark stock",
+          "theme": "dark",
+          "a": "#ff7a4d",
+          "b": "#141110",
+          "ratio": 7.29,
+          "level": "AAA",
+          "use": "Eyebrows, numerals, links"
+        },
+        {
+          "label": "Blue type, dark stock",
+          "theme": "dark",
+          "a": "#6faeff",
+          "b": "#141110",
+          "ratio": 8.21,
+          "level": "AAA",
+          "use": "Links and the second pass"
+        }
+      ],
+      "mark": {
+        "grid": 64,
+        "sheet": [
+          8,
+          8,
+          55,
+          55
+        ],
+        "register": [
+          4,
+          3
+        ],
+        "seam": "6 points, 5 teeth",
+        "pin": {
+          "shape": "diamond",
+          "size": 11,
+          "ink": "carbon"
+        },
+        "sizes": {
+          "header": 32,
+          "minimum": 24,
+          "compact": 16,
+          "stage": 148
+        },
+        "files": [
+          "mark.svg",
+          "mark-compact.svg",
+          "mark-mono.svg",
+          "mark-reverse.svg",
+          "glyph.svg",
+          "wordmark.svg",
+          "lockup.svg",
+          "lockup-mono.svg",
+          "lockup-on-drum.svg",
+          "favicons/"
+        ]
+      },
+      "motion": {
+        "fast": 110,
+        "ui": 180,
+        "slow": 320,
+        "ease": "cubic-bezier(0.2, 0.7, 0.2, 1)"
+      },
+      "type": {
+        "display": "Space Grotesk 700",
+        "reading": "Geist 400",
+        "mono": "Geist Mono 400/500",
+        "register": "2.2px"
+      },
+      "meta": {
+        "slug": "riso",
+        "case": "Case 04",
+        "namespace": "--rs-",
+        "polarity": "light",
+        "legacy": true
+      }
+    },
+    "tokensCss": "/* Riso Co. — token source, v4.0. Three layers: primitive → semantic →\n   component. Namespaced --rs-* so it never touches the host site's tokens.\n   The dark surface (the safelight) is scoped to html[data-riso='safelight'].\n   Every name below describes the pin, the tear or a drum; there is no generic\n   \"accent-1\" to drift. */\n\n.rs-scope {\n  /* Theme DNA: the mark, the tear edge and the fields all read this object */\n  --rs-dna-family: constructed-track;\n  --rs-dna-material: uncoated-vellum + two-drums;\n  --rs-dna-edge: 0 radius, 1px carbon rule;\n  --rs-dna-offset: 4,3 on the mark / 2.2px on type;\n  --rs-dna-stroke: 0 (fill only);\n  --rs-dna-tile: none;\n  --rs-dna-radius: 0;\n  --rs-dna-ring: 2px carbon + 2px paper;\n  --rs-dna-density: tight;\n  --rs-dna-label: mono-caps;\n  --rs-dna-field-recipe: cut-sheet;\n  --rs-dna-mark-form: pinned-sheet-torn;\n  --rs-dna-mark-grid: 64 units;\n  --rs-dna-mark-seam: 4,3 out of register;\n  --rs-dna-mark-pin: 11 unit diamond;\n\n  /* 1 · primitive — the stock, the two drums, the pin, the darkroom */\n  --rs-paper: #f1ede4;\n  --rs-paper-deep: #e8e1d3;\n  --rs-paper-light: #fbf8f0;\n  --rs-carbon: #1b1712;\n  --rs-drum-a: #f2542d;\n  --rs-drum-b: #1d63ff;\n  --rs-overprint: #2b192e;\n  --rs-steel: #a3a9b2;\n  --rs-safelight: #141110;\n\n  /* 2 · semantic — light */\n  --rs-surface: var(--rs-paper);\n  --rs-surface-raised: var(--rs-paper-light);\n  --rs-surface-sunken: var(--rs-paper-deep);\n  --rs-surface-loud: var(--rs-drum-a);\n  --rs-surface-second: var(--rs-drum-b);\n  --rs-surface-stage: #141110;\n  --rs-text: var(--rs-carbon);\n  --rs-text-muted: #6b6155;\n  --rs-text-on-drum: var(--rs-carbon);\n  --rs-text-on-stage: var(--rs-paper);\n  --rs-rule: #c9c0af;\n  --rs-rule-strong: var(--rs-carbon);\n  --rs-accent: #c22e08;\n  --rs-accent-second: #0e3f8f;\n  --rs-ghost: var(--rs-drum-b);\n  --rs-ghost-ink: rgb(29 99 255 / 0.55);\n  --rs-pin: var(--rs-carbon);\n  --rs-focus: var(--rs-carbon);\n  --rs-selection: rgb(242 84 45 / 0.22);\n\n  /* 3 · component */\n  --rs-button-bg: var(--rs-carbon);\n  --rs-button-ink: var(--rs-paper);\n  --rs-button-quiet-bg: var(--rs-paper-deep);\n  --rs-button-quiet-ink: var(--rs-carbon);\n  --rs-field-bg: var(--rs-paper-light);\n  --rs-field-edge: #8c8274;\n  --rs-field-ink: var(--rs-carbon);\n  --rs-field-invalid: #a3280a;\n  --rs-card-bg: var(--rs-paper-light);\n  --rs-card-edge: var(--rs-rule);\n\n  /* type */\n  --rs-font-display: var(--font-space-grotesk), 'Space Grotesk', ui-sans-serif,\n    system-ui, sans-serif;\n  --rs-font-reading: var(--font-geist), 'Geist', ui-sans-serif, -apple-system,\n    'Segoe UI', system-ui, sans-serif;\n  --rs-font-mono: var(--font-geist-mono), 'Geist Mono', ui-monospace, 'SF Mono',\n    Menlo, monospace;\n  --rs-scale-display: clamp(2.6rem, 1.4rem + 4.4vw, 4.75rem);\n  --rs-scale-h2: clamp(1.7rem, 1.28rem + 1.5vw, 2.4rem);\n  --rs-scale-h3: 1.1875rem;\n  --rs-scale-body: 1.0625rem;\n  --rs-scale-small: 0.9375rem;\n  --rs-scale-caption: 0.8125rem;\n  --rs-scale-label: 0.6875rem;\n  --rs-leading-display: 0.98;\n  --rs-leading-heading: 1.08;\n  --rs-leading-body: 1.6;\n  --rs-tracking-display: -0.03em;\n  --rs-tracking-label: 0.18em;\n\n  /* space · radius · motion — the sheet has no rounded corners at all */\n  --rs-space-1: 4px;\n  --rs-space-2: 8px;\n  --rs-space-3: 12px;\n  --rs-space-4: 16px;\n  --rs-space-5: 24px;\n  --rs-space-6: 32px;\n  --rs-space-7: 48px;\n  --rs-space-8: 64px;\n  --rs-space-9: 96px;\n  --rs-space-10: 128px;\n  --rs-radius: 0;\n  --rs-ease: cubic-bezier(0.2, 0.7, 0.2, 1);\n  --rs-dur-1: 110ms;\n  --rs-dur-2: 180ms;\n  --rs-dur-3: 320ms;\n  --rs-topbar-h: 60px;\n  --rs-register: 2.2px;\n}\n\n/* The safelight — the same two drums read in the dark, nothing re-hued */\nhtml[data-riso='safelight'] .rs-scope,\n.rs-scope[data-riso='safelight'] {\n  --rs-surface: #141110;\n  --rs-surface-raised: #1c1815;\n  --rs-surface-sunken: #0d0b0a;\n  --rs-surface-stage: #0d0b0a;\n  --rs-text: #f1ede4;\n  --rs-text-muted: #beb3a2;\n  --rs-rule: #3a322a;\n  --rs-rule-strong: #f1ede4;\n  --rs-accent: #ff7a4d;\n  --rs-accent-second: #6faeff;\n  --rs-ghost: #6faeff;\n  --rs-ghost-ink: rgb(111 174 255 / 0.5);\n  --rs-pin: #f1ede4;\n  --rs-focus: #f1ede4;\n  --rs-selection: rgb(29 99 255 / 0.35);\n  --rs-button-bg: #f1ede4;\n  --rs-button-ink: #141110;\n  --rs-button-quiet-bg: #262019;\n  --rs-button-quiet-ink: #f1ede4;\n  --rs-field-bg: #1c1815;\n  --rs-field-edge: #6e6357;\n  --rs-field-ink: #f1ede4;\n  --rs-field-invalid: #ff8f6b;\n  --rs-card-bg: #1c1815;\n  --rs-card-edge: #3a322a;\n}\n",
+    "designMd": "---\nversion: alpha\nname: \"riso\"\ndescription: \"riso design system.\"\ncolors:\n  paper: \"#F1EDE4\"\n  paper-deep: \"#E8E1D3\"\n  paper-light: \"#FBF8F0\"\n  carbon: \"#1B1712\"\n  drum-a: \"#F2542D\"\n  drum-b: \"#1D63FF\"\n  overprint: \"#2B192E\"\n  steel: \"#A3A9B2\"\n  safelight: \"#141110\"\n  primary: \"#141110\"\n  neutral: \"#FBF8F0\"\n  tertiary: \"#1D63FF\"\n  secondary: \"#A3A9B2\"\ntypography:\n  display:\n    fontFamily: \"Space Grotesk\"\n  reading:\n    fontFamily: \"Geist\"\n  mono:\n    fontFamily: \"Geist Mono\"\n  register:\n    fontFamily: \"2.2px\"\n---\n\n# riso\n\n## Overview\n\nriso design system.\n\nGenerated from `src/features/riso/tokens.json` (or `features/riso/tokens.json`); edit the spec or tokens, not this file.\n\n## Colors\n\n- **paper (#F1EDE4):** 270gsm unbleached vellum, the only ground\n- **paper-deep (#E8E1D3):** The same stock, one shade under\n- **paper-light (#FBF8F0):** Input ground, a lighter sheet\n- **carbon (#1B1712):** Soy carbon black, the reading ink and the pin\n- **drum-a (#F2542D):** Fluorescent orange drum, fill only\n- **drum-b (#1D63FF):** Federal blue drum, the second pass\n- **overprint (#2B192E):** Where both drums land on the same fibre\n- **steel (#A3A9B2):** The pushpin needle, and nothing else\n- **safelight (#141110):** Darkroom ground, the second surface\n\n## Typography\n\n- **display:** Space Grotesk\n- **reading:** Geist\n- **mono:** Geist Mono\n- **register:** 2.2px\n\n## Honest Contrast Ledger\n\n13 pairs computed from hex (3 published FAIL pair(s) < 4.5:1):\n\n| Pair | Ratio | Verdict | Permitted Job |\n|---|---:|---|---|\n| Carbon on vellum (`#1B1712` on `#F1EDE4`) | 15.26:1 | PASS | Text at any size |\n| Carbon on the inset panel (`#1B1712` on `#E8E1D3`) | 13.70:1 | PASS | Text at any size |\n| Carbon on drum A (`#1B1712` on `#F2542D`) | 5.16:1 | PASS | Text at any size |\n| Carbon on drum B (`#1B1712` on `#1D63FF`) | 3.63:1 | FAIL | Wash / fill / graphic only — never body type |\n| Second-impression orange (`#C22E08` on `#F1EDE4`) | 4.87:1 | PASS | Text at any size |\n| Federal blue as type (`#0E3F8F` on `#F1EDE4`) | 8.45:1 | PASS | Text at any size |\n| Press note on vellum (`#6B6155` on `#F1EDE4`) | 5.19:1 | PASS | Text at any size |\n| Fluorescent orange as type (`#F2542D` on `#F1EDE4`) | 2.96:1 | FAIL | Wash / fill / graphic only — never body type |\n| Steel on vellum (`#A3A9B2` on `#F1EDE4`) | 2.03:1 | FAIL | Wash / fill / graphic only — never body type |\n| Vellum on safelight (`#F1EDE4` on `#141110`) | 16.09:1 | PASS | Text at any size |\n| Press note under safelight (`#BEB3A2` on `#141110`) | 9.09:1 | PASS | Text at any size |\n| Orange type, dark stock (`#FF7A4D` on `#141110`) | 7.29:1 | PASS | Text at any size |\n| Blue type, dark stock (`#6FAEFF` on `#141110`) | 8.21:1 | PASS | Text at any size |\n\n## CVD Safety Gate\n\nDeuteranopia, Protanopia, and Tritanopia simulated in OKLab across 2 pair(s) (threshold: ΔE_OK ≥ 0.045). Minimum ΔE_OK = **0.766** — **PASS**.\n\n| Pair | Deuteranopia ΔE_OK | Protanopia ΔE_OK | Tritanopia ΔE_OK | Min ΔE_OK | Status |\n|---|---:|---:|---:|---:|---|\n| Accent vs Ink | 0.766 | 0.766 | 0.766 | 0.766 | PASS |\n| Accent vs Ground | 0.766 | 0.766 | 0.766 | 0.766 | PASS |\n\n",
+    "svgs": {
+      "glyph.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" color=\"#1b1712\" fill=\"currentColor\" role=\"img\" aria-label=\"Riso Co.\">\n  <title>Riso Co. — glyph: the tear alone, one ink</title>\n  <path d=\"M4 5H15L17.5 10.5L13.5 14L18 19L15 23L19 27H8.5L4 23.5Z\"/>\n  <path d=\"M17 6.5L19.5 12L15.5 15.5L20 20.5L17 24.5L21 28H23.5L28 24V9.5L25.5 6.5Z\"/>\n</svg>\n",
+      "icon.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" color=\"#1b1712\" fill=\"currentColor\" role=\"img\" aria-label=\"Riso Co.\">\n  <title>Riso Co. — glyph: the tear alone, one ink</title>\n  <path d=\"M4 5H15L17.5 10.5L13.5 14L18 19L15 23L19 27H8.5L4 23.5Z\"/>\n  <path d=\"M17 6.5L19.5 12L15.5 15.5L20 20.5L17 24.5L21 28H23.5L28 24V9.5L25.5 6.5Z\"/>\n</svg>\n",
+      "lockup-mono.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 224.46 56\" width=\"224.46\" height=\"56\" fill=\"#f1ede4\" role=\"img\" aria-label=\"Riso Co.\">\n  <title>Riso Co.</title>\n  <!-- Mark and wordmark are both drawings; this file adds no new geometry.\n       Rebuild with scripts/build-lockup.mjs, never by hand. -->\n  <g transform=\"translate(0 0) scale(0.875)\">\n<!-- fill-rule evenodd turns the pin diamond into a hole in each flap, so the\n       stamp needs one ink and no background colour. -->\n  <path fill-rule=\"evenodd\" d=\"M8 9H30L35 20L27 27L36 36L30 44L38 55H17L8 47ZM32.5 6L38 11L32.5 16L27 11Z\"/>\n  <path fill-rule=\"evenodd\" d=\"M34 12L39 23L31 30L40 39L34 47L42 58H47L55 50V16L50 12ZM32.5 6L38 11L32.5 16L27 11Z\"/>\n  </g>\n  <g transform=\"translate(70 12) scale(0.16)\">\n<!-- Space Grotesk 700, outlined by scripts/riso-wordmark.py. Never set as live text. -->\n  <g transform=\"scale(0.27) translate(-70 714)\">\n    <path d=\"M70.0 0.0V-496.0H194.0V-440.0H212.0Q223.0 -470.0 248.5 -484.0Q274.0 -498.0 308.0 -498.0H368.0V-386.0H306.0Q258.0 -386.0 227.0 -360.5Q196.0 -335.0 196.0 -282.0V0.0ZM481.0 0.0V-496.0H607.0V0.0ZM544.0 -554.0Q510.0 -554.0 486.5 -576.0Q463.0 -598.0 463.0 -634.0Q463.0 -670.0 486.5 -692.0Q510.0 -714.0 544.0 -714.0Q579.0 -714.0 602.0 -692.0Q625.0 -670.0 625.0 -634.0Q625.0 -598.0 602.0 -576.0Q579.0 -554.0 544.0 -554.0ZM968.0 14.0Q871.0 14.0 809.0 -28.0Q747.0 -70.0 734.0 -148.0L850.0 -178.0Q857.0 -143.0 873.5 -123.0Q890.0 -103.0 914.5 -94.5Q939.0 -86.0 968.0 -86.0Q1012.0 -86.0 1033.0 -101.5Q1054.0 -117.0 1054.0 -140.0Q1054.0 -163.0 1034.0 -175.5Q1014.0 -188.0 970.0 -196.0L942.0 -201.0Q890.0 -211.0 847.0 -228.5Q804.0 -246.0 778.0 -277.0Q752.0 -308.0 752.0 -357.0Q752.0 -431.0 806.0 -470.5Q860.0 -510.0 948.0 -510.0Q1031.0 -510.0 1086.0 -473.0Q1141.0 -436.0 1158.0 -376.0L1041.0 -340.0Q1033.0 -378.0 1008.5 -394.0Q984.0 -410.0 948.0 -410.0Q912.0 -410.0 893.0 -397.5Q874.0 -385.0 874.0 -363.0Q874.0 -339.0 894.0 -327.5Q914.0 -316.0 948.0 -310.0L976.0 -305.0Q1032.0 -295.0 1077.5 -278.5Q1123.0 -262.0 1149.5 -231.5Q1176.0 -201.0 1176.0 -149.0Q1176.0 -71.0 1119.5 -28.5Q1063.0 14.0 968.0 14.0ZM1537.0 14.0Q1463.0 14.0 1404.0 -16.0Q1345.0 -46.0 1311.0 -103.0Q1277.0 -160.0 1277.0 -240.0V-256.0Q1277.0 -336.0 1311.0 -393.0Q1345.0 -450.0 1404.0 -480.0Q1463.0 -510.0 1537.0 -510.0Q1611.0 -510.0 1670.0 -480.0Q1729.0 -450.0 1763.0 -393.0Q1797.0 -336.0 1797.0 -256.0V-240.0Q1797.0 -160.0 1763.0 -103.0Q1729.0 -46.0 1670.0 -16.0Q1611.0 14.0 1537.0 14.0ZM1537.0 -98.0Q1595.0 -98.0 1633.0 -135.5Q1671.0 -173.0 1671.0 -243.0V-253.0Q1671.0 -323.0 1633.5 -360.5Q1596.0 -398.0 1537.0 -398.0Q1479.0 -398.0 1441.0 -360.5Q1403.0 -323.0 1403.0 -253.0V-243.0Q1403.0 -173.0 1441.0 -135.5Q1479.0 -98.0 1537.0 -98.0ZM2415.0 14.0Q2343.0 14.0 2284.5 -16.0Q2226.0 -46.0 2192.0 -103.0Q2158.0 -160.0 2158.0 -241.0V-255.0Q2158.0 -336.0 2192.0 -393.0Q2226.0 -450.0 2284.5 -480.0Q2343.0 -510.0 2415.0 -510.0Q2486.0 -510.0 2537.0 -485.0Q2588.0 -460.0 2619.5 -416.5Q2651.0 -373.0 2661.0 -318.0L2539.0 -292.0Q2535.0 -322.0 2521.0 -346.0Q2507.0 -370.0 2481.5 -384.0Q2456.0 -398.0 2418.0 -398.0Q2380.0 -398.0 2349.5 -381.5Q2319.0 -365.0 2301.5 -332.5Q2284.0 -300.0 2284.0 -253.0V-243.0Q2284.0 -196.0 2301.5 -163.5Q2319.0 -131.0 2349.5 -114.5Q2380.0 -98.0 2418.0 -98.0Q2475.0 -98.0 2504.5 -127.5Q2534.0 -157.0 2542.0 -205.0L2664.0 -176.0Q2651.0 -123.0 2619.5 -79.5Q2588.0 -36.0 2537.0 -11.0Q2486.0 14.0 2415.0 14.0ZM3019.0 14.0Q2945.0 14.0 2886.0 -16.0Q2827.0 -46.0 2793.0 -103.0Q2759.0 -160.0 2759.0 -240.0V-256.0Q2759.0 -336.0 2793.0 -393.0Q2827.0 -450.0 2886.0 -480.0Q2945.0 -510.0 3019.0 -510.0Q3093.0 -510.0 3152.0 -480.0Q3211.0 -450.0 3245.0 -393.0Q3279.0 -336.0 3279.0 -256.0V-240.0Q3279.0 -160.0 3245.0 -103.0Q3211.0 -46.0 3152.0 -16.0Q3093.0 14.0 3019.0 14.0ZM3019.0 -98.0Q3077.0 -98.0 3115.0 -135.5Q3153.0 -173.0 3153.0 -243.0V-253.0Q3153.0 -323.0 3115.5 -360.5Q3078.0 -398.0 3019.0 -398.0Q2961.0 -398.0 2923.0 -360.5Q2885.0 -323.0 2885.0 -253.0V-243.0Q2885.0 -173.0 2923.0 -135.5Q2961.0 -98.0 3019.0 -98.0ZM3489.5 14.0Q3449.0 14.0 3421.5 -12.7Q3394.0 -39.5 3394.0 -81.2Q3394.0 -123.0 3421.5 -149.5Q3449.0 -176.0 3489.5 -176.0Q3530.0 -176.0 3557.0 -149.3Q3584.0 -122.5 3584.0 -80.8Q3584.0 -39.0 3557.0 -12.5Q3530.0 14.0 3489.5 14.0Z\" transform=\"translate(13.1 -13.1)\" fill=\"var(--riso-b, #1d63ff)\"/>\n    <path d=\"M70.0 0.0V-496.0H194.0V-440.0H212.0Q223.0 -470.0 248.5 -484.0Q274.0 -498.0 308.0 -498.0H368.0V-386.0H306.0Q258.0 -386.0 227.0 -360.5Q196.0 -335.0 196.0 -282.0V0.0ZM481.0 0.0V-496.0H607.0V0.0ZM544.0 -554.0Q510.0 -554.0 486.5 -576.0Q463.0 -598.0 463.0 -634.0Q463.0 -670.0 486.5 -692.0Q510.0 -714.0 544.0 -714.0Q579.0 -714.0 602.0 -692.0Q625.0 -670.0 625.0 -634.0Q625.0 -598.0 602.0 -576.0Q579.0 -554.0 544.0 -554.0ZM968.0 14.0Q871.0 14.0 809.0 -28.0Q747.0 -70.0 734.0 -148.0L850.0 -178.0Q857.0 -143.0 873.5 -123.0Q890.0 -103.0 914.5 -94.5Q939.0 -86.0 968.0 -86.0Q1012.0 -86.0 1033.0 -101.5Q1054.0 -117.0 1054.0 -140.0Q1054.0 -163.0 1034.0 -175.5Q1014.0 -188.0 970.0 -196.0L942.0 -201.0Q890.0 -211.0 847.0 -228.5Q804.0 -246.0 778.0 -277.0Q752.0 -308.0 752.0 -357.0Q752.0 -431.0 806.0 -470.5Q860.0 -510.0 948.0 -510.0Q1031.0 -510.0 1086.0 -473.0Q1141.0 -436.0 1158.0 -376.0L1041.0 -340.0Q1033.0 -378.0 1008.5 -394.0Q984.0 -410.0 948.0 -410.0Q912.0 -410.0 893.0 -397.5Q874.0 -385.0 874.0 -363.0Q874.0 -339.0 894.0 -327.5Q914.0 -316.0 948.0 -310.0L976.0 -305.0Q1032.0 -295.0 1077.5 -278.5Q1123.0 -262.0 1149.5 -231.5Q1176.0 -201.0 1176.0 -149.0Q1176.0 -71.0 1119.5 -28.5Q1063.0 14.0 968.0 14.0ZM1537.0 14.0Q1463.0 14.0 1404.0 -16.0Q1345.0 -46.0 1311.0 -103.0Q1277.0 -160.0 1277.0 -240.0V-256.0Q1277.0 -336.0 1311.0 -393.0Q1345.0 -450.0 1404.0 -480.0Q1463.0 -510.0 1537.0 -510.0Q1611.0 -510.0 1670.0 -480.0Q1729.0 -450.0 1763.0 -393.0Q1797.0 -336.0 1797.0 -256.0V-240.0Q1797.0 -160.0 1763.0 -103.0Q1729.0 -46.0 1670.0 -16.0Q1611.0 14.0 1537.0 14.0ZM1537.0 -98.0Q1595.0 -98.0 1633.0 -135.5Q1671.0 -173.0 1671.0 -243.0V-253.0Q1671.0 -323.0 1633.5 -360.5Q1596.0 -398.0 1537.0 -398.0Q1479.0 -398.0 1441.0 -360.5Q1403.0 -323.0 1403.0 -253.0V-243.0Q1403.0 -173.0 1441.0 -135.5Q1479.0 -98.0 1537.0 -98.0ZM2415.0 14.0Q2343.0 14.0 2284.5 -16.0Q2226.0 -46.0 2192.0 -103.0Q2158.0 -160.0 2158.0 -241.0V-255.0Q2158.0 -336.0 2192.0 -393.0Q2226.0 -450.0 2284.5 -480.0Q2343.0 -510.0 2415.0 -510.0Q2486.0 -510.0 2537.0 -485.0Q2588.0 -460.0 2619.5 -416.5Q2651.0 -373.0 2661.0 -318.0L2539.0 -292.0Q2535.0 -322.0 2521.0 -346.0Q2507.0 -370.0 2481.5 -384.0Q2456.0 -398.0 2418.0 -398.0Q2380.0 -398.0 2349.5 -381.5Q2319.0 -365.0 2301.5 -332.5Q2284.0 -300.0 2284.0 -253.0V-243.0Q2284.0 -196.0 2301.5 -163.5Q2319.0 -131.0 2349.5 -114.5Q2380.0 -98.0 2418.0 -98.0Q2475.0 -98.0 2504.5 -127.5Q2534.0 -157.0 2542.0 -205.0L2664.0 -176.0Q2651.0 -123.0 2619.5 -79.5Q2588.0 -36.0 2537.0 -11.0Q2486.0 14.0 2415.0 14.0ZM3019.0 14.0Q2945.0 14.0 2886.0 -16.0Q2827.0 -46.0 2793.0 -103.0Q2759.0 -160.0 2759.0 -240.0V-256.0Q2759.0 -336.0 2793.0 -393.0Q2827.0 -450.0 2886.0 -480.0Q2945.0 -510.0 3019.0 -510.0Q3093.0 -510.0 3152.0 -480.0Q3211.0 -450.0 3245.0 -393.0Q3279.0 -336.0 3279.0 -256.0V-240.0Q3279.0 -160.0 3245.0 -103.0Q3211.0 -46.0 3152.0 -16.0Q3093.0 14.0 3019.0 14.0ZM3019.0 -98.0Q3077.0 -98.0 3115.0 -135.5Q3153.0 -173.0 3153.0 -243.0V-253.0Q3153.0 -323.0 3115.5 -360.5Q3078.0 -398.0 3019.0 -398.0Q2961.0 -398.0 2923.0 -360.5Q2885.0 -323.0 2885.0 -253.0V-243.0Q2885.0 -173.0 2923.0 -135.5Q2961.0 -98.0 3019.0 -98.0ZM3489.5 14.0Q3449.0 14.0 3421.5 -12.7Q3394.0 -39.5 3394.0 -81.2Q3394.0 -123.0 3421.5 -149.5Q3449.0 -176.0 3489.5 -176.0Q3530.0 -176.0 3557.0 -149.3Q3584.0 -122.5 3584.0 -80.8Q3584.0 -39.0 3557.0 -12.5Q3530.0 14.0 3489.5 14.0Z\" fill=\"#f1ede4\"/>\n  </g>\n  </g>\n</svg>\n",
+      "lockup-on-drum.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 224.46 56\" width=\"224.46\" height=\"56\" fill=\"#1b1712\" role=\"img\" aria-label=\"Riso Co.\">\n  <title>Riso Co.</title>\n  <!-- Mark and wordmark are both drawings; this file adds no new geometry.\n       Rebuild with scripts/build-lockup.mjs, never by hand. -->\n  <g transform=\"translate(0 0) scale(0.875)\">\n<!-- On the orange sheet the second drum is carbon, not blue: blue on orange is\n       1.24:1 and the tear stops reading. Carbon is 5.16:1, paper 3.36:1. -->\n  <path d=\"M8 9H30L35 20L27 27L36 36L30 44L38 55H17L8 47Z\" fill=\"#f1ede4\"/>\n  <path d=\"M34 12L39 23L31 30L40 39L34 47L42 58H47L55 50V16L50 12Z\" fill=\"#1b1712\"/>\n  <path d=\"M32.5 6L38 11L32.5 16L27 11Z\" fill=\"#1b1712\"/>\n  </g>\n  <g transform=\"translate(70 12) scale(0.16)\">\n<!-- Space Grotesk 700, outlined by scripts/riso-wordmark.py. Never set as live text. -->\n  <g transform=\"scale(0.27) translate(-70 714)\">\n    <path d=\"M70.0 0.0V-496.0H194.0V-440.0H212.0Q223.0 -470.0 248.5 -484.0Q274.0 -498.0 308.0 -498.0H368.0V-386.0H306.0Q258.0 -386.0 227.0 -360.5Q196.0 -335.0 196.0 -282.0V0.0ZM481.0 0.0V-496.0H607.0V0.0ZM544.0 -554.0Q510.0 -554.0 486.5 -576.0Q463.0 -598.0 463.0 -634.0Q463.0 -670.0 486.5 -692.0Q510.0 -714.0 544.0 -714.0Q579.0 -714.0 602.0 -692.0Q625.0 -670.0 625.0 -634.0Q625.0 -598.0 602.0 -576.0Q579.0 -554.0 544.0 -554.0ZM968.0 14.0Q871.0 14.0 809.0 -28.0Q747.0 -70.0 734.0 -148.0L850.0 -178.0Q857.0 -143.0 873.5 -123.0Q890.0 -103.0 914.5 -94.5Q939.0 -86.0 968.0 -86.0Q1012.0 -86.0 1033.0 -101.5Q1054.0 -117.0 1054.0 -140.0Q1054.0 -163.0 1034.0 -175.5Q1014.0 -188.0 970.0 -196.0L942.0 -201.0Q890.0 -211.0 847.0 -228.5Q804.0 -246.0 778.0 -277.0Q752.0 -308.0 752.0 -357.0Q752.0 -431.0 806.0 -470.5Q860.0 -510.0 948.0 -510.0Q1031.0 -510.0 1086.0 -473.0Q1141.0 -436.0 1158.0 -376.0L1041.0 -340.0Q1033.0 -378.0 1008.5 -394.0Q984.0 -410.0 948.0 -410.0Q912.0 -410.0 893.0 -397.5Q874.0 -385.0 874.0 -363.0Q874.0 -339.0 894.0 -327.5Q914.0 -316.0 948.0 -310.0L976.0 -305.0Q1032.0 -295.0 1077.5 -278.5Q1123.0 -262.0 1149.5 -231.5Q1176.0 -201.0 1176.0 -149.0Q1176.0 -71.0 1119.5 -28.5Q1063.0 14.0 968.0 14.0ZM1537.0 14.0Q1463.0 14.0 1404.0 -16.0Q1345.0 -46.0 1311.0 -103.0Q1277.0 -160.0 1277.0 -240.0V-256.0Q1277.0 -336.0 1311.0 -393.0Q1345.0 -450.0 1404.0 -480.0Q1463.0 -510.0 1537.0 -510.0Q1611.0 -510.0 1670.0 -480.0Q1729.0 -450.0 1763.0 -393.0Q1797.0 -336.0 1797.0 -256.0V-240.0Q1797.0 -160.0 1763.0 -103.0Q1729.0 -46.0 1670.0 -16.0Q1611.0 14.0 1537.0 14.0ZM1537.0 -98.0Q1595.0 -98.0 1633.0 -135.5Q1671.0 -173.0 1671.0 -243.0V-253.0Q1671.0 -323.0 1633.5 -360.5Q1596.0 -398.0 1537.0 -398.0Q1479.0 -398.0 1441.0 -360.5Q1403.0 -323.0 1403.0 -253.0V-243.0Q1403.0 -173.0 1441.0 -135.5Q1479.0 -98.0 1537.0 -98.0ZM2415.0 14.0Q2343.0 14.0 2284.5 -16.0Q2226.0 -46.0 2192.0 -103.0Q2158.0 -160.0 2158.0 -241.0V-255.0Q2158.0 -336.0 2192.0 -393.0Q2226.0 -450.0 2284.5 -480.0Q2343.0 -510.0 2415.0 -510.0Q2486.0 -510.0 2537.0 -485.0Q2588.0 -460.0 2619.5 -416.5Q2651.0 -373.0 2661.0 -318.0L2539.0 -292.0Q2535.0 -322.0 2521.0 -346.0Q2507.0 -370.0 2481.5 -384.0Q2456.0 -398.0 2418.0 -398.0Q2380.0 -398.0 2349.5 -381.5Q2319.0 -365.0 2301.5 -332.5Q2284.0 -300.0 2284.0 -253.0V-243.0Q2284.0 -196.0 2301.5 -163.5Q2319.0 -131.0 2349.5 -114.5Q2380.0 -98.0 2418.0 -98.0Q2475.0 -98.0 2504.5 -127.5Q2534.0 -157.0 2542.0 -205.0L2664.0 -176.0Q2651.0 -123.0 2619.5 -79.5Q2588.0 -36.0 2537.0 -11.0Q2486.0 14.0 2415.0 14.0ZM3019.0 14.0Q2945.0 14.0 2886.0 -16.0Q2827.0 -46.0 2793.0 -103.0Q2759.0 -160.0 2759.0 -240.0V-256.0Q2759.0 -336.0 2793.0 -393.0Q2827.0 -450.0 2886.0 -480.0Q2945.0 -510.0 3019.0 -510.0Q3093.0 -510.0 3152.0 -480.0Q3211.0 -450.0 3245.0 -393.0Q3279.0 -336.0 3279.0 -256.0V-240.0Q3279.0 -160.0 3245.0 -103.0Q3211.0 -46.0 3152.0 -16.0Q3093.0 14.0 3019.0 14.0ZM3019.0 -98.0Q3077.0 -98.0 3115.0 -135.5Q3153.0 -173.0 3153.0 -243.0V-253.0Q3153.0 -323.0 3115.5 -360.5Q3078.0 -398.0 3019.0 -398.0Q2961.0 -398.0 2923.0 -360.5Q2885.0 -323.0 2885.0 -253.0V-243.0Q2885.0 -173.0 2923.0 -135.5Q2961.0 -98.0 3019.0 -98.0ZM3489.5 14.0Q3449.0 14.0 3421.5 -12.7Q3394.0 -39.5 3394.0 -81.2Q3394.0 -123.0 3421.5 -149.5Q3449.0 -176.0 3489.5 -176.0Q3530.0 -176.0 3557.0 -149.3Q3584.0 -122.5 3584.0 -80.8Q3584.0 -39.0 3557.0 -12.5Q3530.0 14.0 3489.5 14.0Z\" transform=\"translate(13.1 -13.1)\" fill=\"var(--riso-b, #1d63ff)\"/>\n    <path d=\"M70.0 0.0V-496.0H194.0V-440.0H212.0Q223.0 -470.0 248.5 -484.0Q274.0 -498.0 308.0 -498.0H368.0V-386.0H306.0Q258.0 -386.0 227.0 -360.5Q196.0 -335.0 196.0 -282.0V0.0ZM481.0 0.0V-496.0H607.0V0.0ZM544.0 -554.0Q510.0 -554.0 486.5 -576.0Q463.0 -598.0 463.0 -634.0Q463.0 -670.0 486.5 -692.0Q510.0 -714.0 544.0 -714.0Q579.0 -714.0 602.0 -692.0Q625.0 -670.0 625.0 -634.0Q625.0 -598.0 602.0 -576.0Q579.0 -554.0 544.0 -554.0ZM968.0 14.0Q871.0 14.0 809.0 -28.0Q747.0 -70.0 734.0 -148.0L850.0 -178.0Q857.0 -143.0 873.5 -123.0Q890.0 -103.0 914.5 -94.5Q939.0 -86.0 968.0 -86.0Q1012.0 -86.0 1033.0 -101.5Q1054.0 -117.0 1054.0 -140.0Q1054.0 -163.0 1034.0 -175.5Q1014.0 -188.0 970.0 -196.0L942.0 -201.0Q890.0 -211.0 847.0 -228.5Q804.0 -246.0 778.0 -277.0Q752.0 -308.0 752.0 -357.0Q752.0 -431.0 806.0 -470.5Q860.0 -510.0 948.0 -510.0Q1031.0 -510.0 1086.0 -473.0Q1141.0 -436.0 1158.0 -376.0L1041.0 -340.0Q1033.0 -378.0 1008.5 -394.0Q984.0 -410.0 948.0 -410.0Q912.0 -410.0 893.0 -397.5Q874.0 -385.0 874.0 -363.0Q874.0 -339.0 894.0 -327.5Q914.0 -316.0 948.0 -310.0L976.0 -305.0Q1032.0 -295.0 1077.5 -278.5Q1123.0 -262.0 1149.5 -231.5Q1176.0 -201.0 1176.0 -149.0Q1176.0 -71.0 1119.5 -28.5Q1063.0 14.0 968.0 14.0ZM1537.0 14.0Q1463.0 14.0 1404.0 -16.0Q1345.0 -46.0 1311.0 -103.0Q1277.0 -160.0 1277.0 -240.0V-256.0Q1277.0 -336.0 1311.0 -393.0Q1345.0 -450.0 1404.0 -480.0Q1463.0 -510.0 1537.0 -510.0Q1611.0 -510.0 1670.0 -480.0Q1729.0 -450.0 1763.0 -393.0Q1797.0 -336.0 1797.0 -256.0V-240.0Q1797.0 -160.0 1763.0 -103.0Q1729.0 -46.0 1670.0 -16.0Q1611.0 14.0 1537.0 14.0ZM1537.0 -98.0Q1595.0 -98.0 1633.0 -135.5Q1671.0 -173.0 1671.0 -243.0V-253.0Q1671.0 -323.0 1633.5 -360.5Q1596.0 -398.0 1537.0 -398.0Q1479.0 -398.0 1441.0 -360.5Q1403.0 -323.0 1403.0 -253.0V-243.0Q1403.0 -173.0 1441.0 -135.5Q1479.0 -98.0 1537.0 -98.0ZM2415.0 14.0Q2343.0 14.0 2284.5 -16.0Q2226.0 -46.0 2192.0 -103.0Q2158.0 -160.0 2158.0 -241.0V-255.0Q2158.0 -336.0 2192.0 -393.0Q2226.0 -450.0 2284.5 -480.0Q2343.0 -510.0 2415.0 -510.0Q2486.0 -510.0 2537.0 -485.0Q2588.0 -460.0 2619.5 -416.5Q2651.0 -373.0 2661.0 -318.0L2539.0 -292.0Q2535.0 -322.0 2521.0 -346.0Q2507.0 -370.0 2481.5 -384.0Q2456.0 -398.0 2418.0 -398.0Q2380.0 -398.0 2349.5 -381.5Q2319.0 -365.0 2301.5 -332.5Q2284.0 -300.0 2284.0 -253.0V-243.0Q2284.0 -196.0 2301.5 -163.5Q2319.0 -131.0 2349.5 -114.5Q2380.0 -98.0 2418.0 -98.0Q2475.0 -98.0 2504.5 -127.5Q2534.0 -157.0 2542.0 -205.0L2664.0 -176.0Q2651.0 -123.0 2619.5 -79.5Q2588.0 -36.0 2537.0 -11.0Q2486.0 14.0 2415.0 14.0ZM3019.0 14.0Q2945.0 14.0 2886.0 -16.0Q2827.0 -46.0 2793.0 -103.0Q2759.0 -160.0 2759.0 -240.0V-256.0Q2759.0 -336.0 2793.0 -393.0Q2827.0 -450.0 2886.0 -480.0Q2945.0 -510.0 3019.0 -510.0Q3093.0 -510.0 3152.0 -480.0Q3211.0 -450.0 3245.0 -393.0Q3279.0 -336.0 3279.0 -256.0V-240.0Q3279.0 -160.0 3245.0 -103.0Q3211.0 -46.0 3152.0 -16.0Q3093.0 14.0 3019.0 14.0ZM3019.0 -98.0Q3077.0 -98.0 3115.0 -135.5Q3153.0 -173.0 3153.0 -243.0V-253.0Q3153.0 -323.0 3115.5 -360.5Q3078.0 -398.0 3019.0 -398.0Q2961.0 -398.0 2923.0 -360.5Q2885.0 -323.0 2885.0 -253.0V-243.0Q2885.0 -173.0 2923.0 -135.5Q2961.0 -98.0 3019.0 -98.0ZM3489.5 14.0Q3449.0 14.0 3421.5 -12.7Q3394.0 -39.5 3394.0 -81.2Q3394.0 -123.0 3421.5 -149.5Q3449.0 -176.0 3489.5 -176.0Q3530.0 -176.0 3557.0 -149.3Q3584.0 -122.5 3584.0 -80.8Q3584.0 -39.0 3557.0 -12.5Q3530.0 14.0 3489.5 14.0Z\" fill=\"#1b1712\"/>\n  </g>\n  </g>\n</svg>\n",
+      "lockup-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 219 64\" width=\"219\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"riso lockup\">\n  <svg x=\"0\" y=\"0\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\" color=\"#f1ede4\"><title>Riso Co. — reverse: printed on the orange drum</title>\n  <!-- On the orange sheet the second drum is carbon, not blue: blue on orange is\n       1.24:1 and the tear stops reading. Carbon is 5.16:1, paper 3.36:1. -->\n  <path d=\"M8 9H30L35 20L27 27L36 36L30 44L38 55H17L8 47Z\" fill=\"#f1ede4\"/>\n  <path d=\"M34 12L39 23L31 30L40 39L34 47L42 58H47L55 50V16L50 12Z\" fill=\"#1b1712\"/>\n  <path d=\"M32.5 6L38 11L32.5 16L27 11Z\" fill=\"#1b1712\"/></svg>\n  <svg x=\"74\" y=\"18\" width=\"135\" height=\"28\" viewBox=\"0 0 965.38 200\" color=\"#f1ede4\"><!-- Space Grotesk 700, outlined by scripts/riso-wordmark.py. Never set as live text. -->\n  <g transform=\"scale(0.27) translate(-70 714)\">\n    <path d=\"M70.0 0.0V-496.0H194.0V-440.0H212.0Q223.0 -470.0 248.5 -484.0Q274.0 -498.0 308.0 -498.0H368.0V-386.0H306.0Q258.0 -386.0 227.0 -360.5Q196.0 -335.0 196.0 -282.0V0.0ZM481.0 0.0V-496.0H607.0V0.0ZM544.0 -554.0Q510.0 -554.0 486.5 -576.0Q463.0 -598.0 463.0 -634.0Q463.0 -670.0 486.5 -692.0Q510.0 -714.0 544.0 -714.0Q579.0 -714.0 602.0 -692.0Q625.0 -670.0 625.0 -634.0Q625.0 -598.0 602.0 -576.0Q579.0 -554.0 544.0 -554.0ZM968.0 14.0Q871.0 14.0 809.0 -28.0Q747.0 -70.0 734.0 -148.0L850.0 -178.0Q857.0 -143.0 873.5 -123.0Q890.0 -103.0 914.5 -94.5Q939.0 -86.0 968.0 -86.0Q1012.0 -86.0 1033.0 -101.5Q1054.0 -117.0 1054.0 -140.0Q1054.0 -163.0 1034.0 -175.5Q1014.0 -188.0 970.0 -196.0L942.0 -201.0Q890.0 -211.0 847.0 -228.5Q804.0 -246.0 778.0 -277.0Q752.0 -308.0 752.0 -357.0Q752.0 -431.0 806.0 -470.5Q860.0 -510.0 948.0 -510.0Q1031.0 -510.0 1086.0 -473.0Q1141.0 -436.0 1158.0 -376.0L1041.0 -340.0Q1033.0 -378.0 1008.5 -394.0Q984.0 -410.0 948.0 -410.0Q912.0 -410.0 893.0 -397.5Q874.0 -385.0 874.0 -363.0Q874.0 -339.0 894.0 -327.5Q914.0 -316.0 948.0 -310.0L976.0 -305.0Q1032.0 -295.0 1077.5 -278.5Q1123.0 -262.0 1149.5 -231.5Q1176.0 -201.0 1176.0 -149.0Q1176.0 -71.0 1119.5 -28.5Q1063.0 14.0 968.0 14.0ZM1537.0 14.0Q1463.0 14.0 1404.0 -16.0Q1345.0 -46.0 1311.0 -103.0Q1277.0 -160.0 1277.0 -240.0V-256.0Q1277.0 -336.0 1311.0 -393.0Q1345.0 -450.0 1404.0 -480.0Q1463.0 -510.0 1537.0 -510.0Q1611.0 -510.0 1670.0 -480.0Q1729.0 -450.0 1763.0 -393.0Q1797.0 -336.0 1797.0 -256.0V-240.0Q1797.0 -160.0 1763.0 -103.0Q1729.0 -46.0 1670.0 -16.0Q1611.0 14.0 1537.0 14.0ZM1537.0 -98.0Q1595.0 -98.0 1633.0 -135.5Q1671.0 -173.0 1671.0 -243.0V-253.0Q1671.0 -323.0 1633.5 -360.5Q1596.0 -398.0 1537.0 -398.0Q1479.0 -398.0 1441.0 -360.5Q1403.0 -323.0 1403.0 -253.0V-243.0Q1403.0 -173.0 1441.0 -135.5Q1479.0 -98.0 1537.0 -98.0ZM2415.0 14.0Q2343.0 14.0 2284.5 -16.0Q2226.0 -46.0 2192.0 -103.0Q2158.0 -160.0 2158.0 -241.0V-255.0Q2158.0 -336.0 2192.0 -393.0Q2226.0 -450.0 2284.5 -480.0Q2343.0 -510.0 2415.0 -510.0Q2486.0 -510.0 2537.0 -485.0Q2588.0 -460.0 2619.5 -416.5Q2651.0 -373.0 2661.0 -318.0L2539.0 -292.0Q2535.0 -322.0 2521.0 -346.0Q2507.0 -370.0 2481.5 -384.0Q2456.0 -398.0 2418.0 -398.0Q2380.0 -398.0 2349.5 -381.5Q2319.0 -365.0 2301.5 -332.5Q2284.0 -300.0 2284.0 -253.0V-243.0Q2284.0 -196.0 2301.5 -163.5Q2319.0 -131.0 2349.5 -114.5Q2380.0 -98.0 2418.0 -98.0Q2475.0 -98.0 2504.5 -127.5Q2534.0 -157.0 2542.0 -205.0L2664.0 -176.0Q2651.0 -123.0 2619.5 -79.5Q2588.0 -36.0 2537.0 -11.0Q2486.0 14.0 2415.0 14.0ZM3019.0 14.0Q2945.0 14.0 2886.0 -16.0Q2827.0 -46.0 2793.0 -103.0Q2759.0 -160.0 2759.0 -240.0V-256.0Q2759.0 -336.0 2793.0 -393.0Q2827.0 -450.0 2886.0 -480.0Q2945.0 -510.0 3019.0 -510.0Q3093.0 -510.0 3152.0 -480.0Q3211.0 -450.0 3245.0 -393.0Q3279.0 -336.0 3279.0 -256.0V-240.0Q3279.0 -160.0 3245.0 -103.0Q3211.0 -46.0 3152.0 -16.0Q3093.0 14.0 3019.0 14.0ZM3019.0 -98.0Q3077.0 -98.0 3115.0 -135.5Q3153.0 -173.0 3153.0 -243.0V-253.0Q3153.0 -323.0 3115.5 -360.5Q3078.0 -398.0 3019.0 -398.0Q2961.0 -398.0 2923.0 -360.5Q2885.0 -323.0 2885.0 -253.0V-243.0Q2885.0 -173.0 2923.0 -135.5Q2961.0 -98.0 3019.0 -98.0ZM3489.5 14.0Q3449.0 14.0 3421.5 -12.7Q3394.0 -39.5 3394.0 -81.2Q3394.0 -123.0 3421.5 -149.5Q3449.0 -176.0 3489.5 -176.0Q3530.0 -176.0 3557.0 -149.3Q3584.0 -122.5 3584.0 -80.8Q3584.0 -39.0 3557.0 -12.5Q3530.0 14.0 3489.5 14.0Z\" transform=\"translate(13.1 -13.1)\" fill=\"var(--riso-b, #1d63ff)\"/>\n    <path d=\"M70.0 0.0V-496.0H194.0V-440.0H212.0Q223.0 -470.0 248.5 -484.0Q274.0 -498.0 308.0 -498.0H368.0V-386.0H306.0Q258.0 -386.0 227.0 -360.5Q196.0 -335.0 196.0 -282.0V0.0ZM481.0 0.0V-496.0H607.0V0.0ZM544.0 -554.0Q510.0 -554.0 486.5 -576.0Q463.0 -598.0 463.0 -634.0Q463.0 -670.0 486.5 -692.0Q510.0 -714.0 544.0 -714.0Q579.0 -714.0 602.0 -692.0Q625.0 -670.0 625.0 -634.0Q625.0 -598.0 602.0 -576.0Q579.0 -554.0 544.0 -554.0ZM968.0 14.0Q871.0 14.0 809.0 -28.0Q747.0 -70.0 734.0 -148.0L850.0 -178.0Q857.0 -143.0 873.5 -123.0Q890.0 -103.0 914.5 -94.5Q939.0 -86.0 968.0 -86.0Q1012.0 -86.0 1033.0 -101.5Q1054.0 -117.0 1054.0 -140.0Q1054.0 -163.0 1034.0 -175.5Q1014.0 -188.0 970.0 -196.0L942.0 -201.0Q890.0 -211.0 847.0 -228.5Q804.0 -246.0 778.0 -277.0Q752.0 -308.0 752.0 -357.0Q752.0 -431.0 806.0 -470.5Q860.0 -510.0 948.0 -510.0Q1031.0 -510.0 1086.0 -473.0Q1141.0 -436.0 1158.0 -376.0L1041.0 -340.0Q1033.0 -378.0 1008.5 -394.0Q984.0 -410.0 948.0 -410.0Q912.0 -410.0 893.0 -397.5Q874.0 -385.0 874.0 -363.0Q874.0 -339.0 894.0 -327.5Q914.0 -316.0 948.0 -310.0L976.0 -305.0Q1032.0 -295.0 1077.5 -278.5Q1123.0 -262.0 1149.5 -231.5Q1176.0 -201.0 1176.0 -149.0Q1176.0 -71.0 1119.5 -28.5Q1063.0 14.0 968.0 14.0ZM1537.0 14.0Q1463.0 14.0 1404.0 -16.0Q1345.0 -46.0 1311.0 -103.0Q1277.0 -160.0 1277.0 -240.0V-256.0Q1277.0 -336.0 1311.0 -393.0Q1345.0 -450.0 1404.0 -480.0Q1463.0 -510.0 1537.0 -510.0Q1611.0 -510.0 1670.0 -480.0Q1729.0 -450.0 1763.0 -393.0Q1797.0 -336.0 1797.0 -256.0V-240.0Q1797.0 -160.0 1763.0 -103.0Q1729.0 -46.0 1670.0 -16.0Q1611.0 14.0 1537.0 14.0ZM1537.0 -98.0Q1595.0 -98.0 1633.0 -135.5Q1671.0 -173.0 1671.0 -243.0V-253.0Q1671.0 -323.0 1633.5 -360.5Q1596.0 -398.0 1537.0 -398.0Q1479.0 -398.0 1441.0 -360.5Q1403.0 -323.0 1403.0 -253.0V-243.0Q1403.0 -173.0 1441.0 -135.5Q1479.0 -98.0 1537.0 -98.0ZM2415.0 14.0Q2343.0 14.0 2284.5 -16.0Q2226.0 -46.0 2192.0 -103.0Q2158.0 -160.0 2158.0 -241.0V-255.0Q2158.0 -336.0 2192.0 -393.0Q2226.0 -450.0 2284.5 -480.0Q2343.0 -510.0 2415.0 -510.0Q2486.0 -510.0 2537.0 -485.0Q2588.0 -460.0 2619.5 -416.5Q2651.0 -373.0 2661.0 -318.0L2539.0 -292.0Q2535.0 -322.0 2521.0 -346.0Q2507.0 -370.0 2481.5 -384.0Q2456.0 -398.0 2418.0 -398.0Q2380.0 -398.0 2349.5 -381.5Q2319.0 -365.0 2301.5 -332.5Q2284.0 -300.0 2284.0 -253.0V-243.0Q2284.0 -196.0 2301.5 -163.5Q2319.0 -131.0 2349.5 -114.5Q2380.0 -98.0 2418.0 -98.0Q2475.0 -98.0 2504.5 -127.5Q2534.0 -157.0 2542.0 -205.0L2664.0 -176.0Q2651.0 -123.0 2619.5 -79.5Q2588.0 -36.0 2537.0 -11.0Q2486.0 14.0 2415.0 14.0ZM3019.0 14.0Q2945.0 14.0 2886.0 -16.0Q2827.0 -46.0 2793.0 -103.0Q2759.0 -160.0 2759.0 -240.0V-256.0Q2759.0 -336.0 2793.0 -393.0Q2827.0 -450.0 2886.0 -480.0Q2945.0 -510.0 3019.0 -510.0Q3093.0 -510.0 3152.0 -480.0Q3211.0 -450.0 3245.0 -393.0Q3279.0 -336.0 3279.0 -256.0V-240.0Q3279.0 -160.0 3245.0 -103.0Q3211.0 -46.0 3152.0 -16.0Q3093.0 14.0 3019.0 14.0ZM3019.0 -98.0Q3077.0 -98.0 3115.0 -135.5Q3153.0 -173.0 3153.0 -243.0V-253.0Q3153.0 -323.0 3115.5 -360.5Q3078.0 -398.0 3019.0 -398.0Q2961.0 -398.0 2923.0 -360.5Q2885.0 -323.0 2885.0 -253.0V-243.0Q2885.0 -173.0 2923.0 -135.5Q2961.0 -98.0 3019.0 -98.0ZM3489.5 14.0Q3449.0 14.0 3421.5 -12.7Q3394.0 -39.5 3394.0 -81.2Q3394.0 -123.0 3421.5 -149.5Q3449.0 -176.0 3489.5 -176.0Q3530.0 -176.0 3557.0 -149.3Q3584.0 -122.5 3584.0 -80.8Q3584.0 -39.0 3557.0 -12.5Q3530.0 14.0 3489.5 14.0Z\" fill=\"#f1ede4\"/>\n  </g></svg>\n</svg>\n",
+      "lockup-stacked.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 159 112\" width=\"159\" height=\"112\" fill=\"none\" role=\"img\" aria-label=\"riso stacked lockup\">\n  <svg x=\"48\" y=\"4\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\" color=\"#fbf8f0\"><title>Riso Co. — the pinned sheet, torn from the pin</title>\n  <!--\n    Two drums, one sheet. The tear is the seam the second drum prints:\n    drum A holds the left flap, drum B the right one slid 4,3 out of\n    register, and the pin is the only element that crosses the tear.\n  -->\n  <path d=\"M8 9H30L35 20L27 27L36 36L30 44L38 55H17L8 47Z\" fill=\"var(--rs-drum-a, #f2542d)\"/>\n  <path d=\"M34 12L39 23L31 30L40 39L34 47L42 58H47L55 50V16L50 12Z\" fill=\"var(--rs-drum-b, #1d63ff)\"/>\n  <path d=\"M32.5 6L38 11L32.5 16L27 11Z\" fill=\"var(--rs-pin, #1b1712)\"/></svg>\n  <svg x=\"12\" y=\"76\" width=\"135\" height=\"28\" viewBox=\"0 0 965.38 200\" color=\"#fbf8f0\"><!-- Space Grotesk 700, outlined by scripts/riso-wordmark.py. Never set as live text. -->\n  <g transform=\"scale(0.27) translate(-70 714)\">\n    <path d=\"M70.0 0.0V-496.0H194.0V-440.0H212.0Q223.0 -470.0 248.5 -484.0Q274.0 -498.0 308.0 -498.0H368.0V-386.0H306.0Q258.0 -386.0 227.0 -360.5Q196.0 -335.0 196.0 -282.0V0.0ZM481.0 0.0V-496.0H607.0V0.0ZM544.0 -554.0Q510.0 -554.0 486.5 -576.0Q463.0 -598.0 463.0 -634.0Q463.0 -670.0 486.5 -692.0Q510.0 -714.0 544.0 -714.0Q579.0 -714.0 602.0 -692.0Q625.0 -670.0 625.0 -634.0Q625.0 -598.0 602.0 -576.0Q579.0 -554.0 544.0 -554.0ZM968.0 14.0Q871.0 14.0 809.0 -28.0Q747.0 -70.0 734.0 -148.0L850.0 -178.0Q857.0 -143.0 873.5 -123.0Q890.0 -103.0 914.5 -94.5Q939.0 -86.0 968.0 -86.0Q1012.0 -86.0 1033.0 -101.5Q1054.0 -117.0 1054.0 -140.0Q1054.0 -163.0 1034.0 -175.5Q1014.0 -188.0 970.0 -196.0L942.0 -201.0Q890.0 -211.0 847.0 -228.5Q804.0 -246.0 778.0 -277.0Q752.0 -308.0 752.0 -357.0Q752.0 -431.0 806.0 -470.5Q860.0 -510.0 948.0 -510.0Q1031.0 -510.0 1086.0 -473.0Q1141.0 -436.0 1158.0 -376.0L1041.0 -340.0Q1033.0 -378.0 1008.5 -394.0Q984.0 -410.0 948.0 -410.0Q912.0 -410.0 893.0 -397.5Q874.0 -385.0 874.0 -363.0Q874.0 -339.0 894.0 -327.5Q914.0 -316.0 948.0 -310.0L976.0 -305.0Q1032.0 -295.0 1077.5 -278.5Q1123.0 -262.0 1149.5 -231.5Q1176.0 -201.0 1176.0 -149.0Q1176.0 -71.0 1119.5 -28.5Q1063.0 14.0 968.0 14.0ZM1537.0 14.0Q1463.0 14.0 1404.0 -16.0Q1345.0 -46.0 1311.0 -103.0Q1277.0 -160.0 1277.0 -240.0V-256.0Q1277.0 -336.0 1311.0 -393.0Q1345.0 -450.0 1404.0 -480.0Q1463.0 -510.0 1537.0 -510.0Q1611.0 -510.0 1670.0 -480.0Q1729.0 -450.0 1763.0 -393.0Q1797.0 -336.0 1797.0 -256.0V-240.0Q1797.0 -160.0 1763.0 -103.0Q1729.0 -46.0 1670.0 -16.0Q1611.0 14.0 1537.0 14.0ZM1537.0 -98.0Q1595.0 -98.0 1633.0 -135.5Q1671.0 -173.0 1671.0 -243.0V-253.0Q1671.0 -323.0 1633.5 -360.5Q1596.0 -398.0 1537.0 -398.0Q1479.0 -398.0 1441.0 -360.5Q1403.0 -323.0 1403.0 -253.0V-243.0Q1403.0 -173.0 1441.0 -135.5Q1479.0 -98.0 1537.0 -98.0ZM2415.0 14.0Q2343.0 14.0 2284.5 -16.0Q2226.0 -46.0 2192.0 -103.0Q2158.0 -160.0 2158.0 -241.0V-255.0Q2158.0 -336.0 2192.0 -393.0Q2226.0 -450.0 2284.5 -480.0Q2343.0 -510.0 2415.0 -510.0Q2486.0 -510.0 2537.0 -485.0Q2588.0 -460.0 2619.5 -416.5Q2651.0 -373.0 2661.0 -318.0L2539.0 -292.0Q2535.0 -322.0 2521.0 -346.0Q2507.0 -370.0 2481.5 -384.0Q2456.0 -398.0 2418.0 -398.0Q2380.0 -398.0 2349.5 -381.5Q2319.0 -365.0 2301.5 -332.5Q2284.0 -300.0 2284.0 -253.0V-243.0Q2284.0 -196.0 2301.5 -163.5Q2319.0 -131.0 2349.5 -114.5Q2380.0 -98.0 2418.0 -98.0Q2475.0 -98.0 2504.5 -127.5Q2534.0 -157.0 2542.0 -205.0L2664.0 -176.0Q2651.0 -123.0 2619.5 -79.5Q2588.0 -36.0 2537.0 -11.0Q2486.0 14.0 2415.0 14.0ZM3019.0 14.0Q2945.0 14.0 2886.0 -16.0Q2827.0 -46.0 2793.0 -103.0Q2759.0 -160.0 2759.0 -240.0V-256.0Q2759.0 -336.0 2793.0 -393.0Q2827.0 -450.0 2886.0 -480.0Q2945.0 -510.0 3019.0 -510.0Q3093.0 -510.0 3152.0 -480.0Q3211.0 -450.0 3245.0 -393.0Q3279.0 -336.0 3279.0 -256.0V-240.0Q3279.0 -160.0 3245.0 -103.0Q3211.0 -46.0 3152.0 -16.0Q3093.0 14.0 3019.0 14.0ZM3019.0 -98.0Q3077.0 -98.0 3115.0 -135.5Q3153.0 -173.0 3153.0 -243.0V-253.0Q3153.0 -323.0 3115.5 -360.5Q3078.0 -398.0 3019.0 -398.0Q2961.0 -398.0 2923.0 -360.5Q2885.0 -323.0 2885.0 -253.0V-243.0Q2885.0 -173.0 2923.0 -135.5Q2961.0 -98.0 3019.0 -98.0ZM3489.5 14.0Q3449.0 14.0 3421.5 -12.7Q3394.0 -39.5 3394.0 -81.2Q3394.0 -123.0 3421.5 -149.5Q3449.0 -176.0 3489.5 -176.0Q3530.0 -176.0 3557.0 -149.3Q3584.0 -122.5 3584.0 -80.8Q3584.0 -39.0 3557.0 -12.5Q3530.0 14.0 3489.5 14.0Z\" transform=\"translate(13.1 -13.1)\" fill=\"var(--riso-b, #1d63ff)\"/>\n    <path d=\"M70.0 0.0V-496.0H194.0V-440.0H212.0Q223.0 -470.0 248.5 -484.0Q274.0 -498.0 308.0 -498.0H368.0V-386.0H306.0Q258.0 -386.0 227.0 -360.5Q196.0 -335.0 196.0 -282.0V0.0ZM481.0 0.0V-496.0H607.0V0.0ZM544.0 -554.0Q510.0 -554.0 486.5 -576.0Q463.0 -598.0 463.0 -634.0Q463.0 -670.0 486.5 -692.0Q510.0 -714.0 544.0 -714.0Q579.0 -714.0 602.0 -692.0Q625.0 -670.0 625.0 -634.0Q625.0 -598.0 602.0 -576.0Q579.0 -554.0 544.0 -554.0ZM968.0 14.0Q871.0 14.0 809.0 -28.0Q747.0 -70.0 734.0 -148.0L850.0 -178.0Q857.0 -143.0 873.5 -123.0Q890.0 -103.0 914.5 -94.5Q939.0 -86.0 968.0 -86.0Q1012.0 -86.0 1033.0 -101.5Q1054.0 -117.0 1054.0 -140.0Q1054.0 -163.0 1034.0 -175.5Q1014.0 -188.0 970.0 -196.0L942.0 -201.0Q890.0 -211.0 847.0 -228.5Q804.0 -246.0 778.0 -277.0Q752.0 -308.0 752.0 -357.0Q752.0 -431.0 806.0 -470.5Q860.0 -510.0 948.0 -510.0Q1031.0 -510.0 1086.0 -473.0Q1141.0 -436.0 1158.0 -376.0L1041.0 -340.0Q1033.0 -378.0 1008.5 -394.0Q984.0 -410.0 948.0 -410.0Q912.0 -410.0 893.0 -397.5Q874.0 -385.0 874.0 -363.0Q874.0 -339.0 894.0 -327.5Q914.0 -316.0 948.0 -310.0L976.0 -305.0Q1032.0 -295.0 1077.5 -278.5Q1123.0 -262.0 1149.5 -231.5Q1176.0 -201.0 1176.0 -149.0Q1176.0 -71.0 1119.5 -28.5Q1063.0 14.0 968.0 14.0ZM1537.0 14.0Q1463.0 14.0 1404.0 -16.0Q1345.0 -46.0 1311.0 -103.0Q1277.0 -160.0 1277.0 -240.0V-256.0Q1277.0 -336.0 1311.0 -393.0Q1345.0 -450.0 1404.0 -480.0Q1463.0 -510.0 1537.0 -510.0Q1611.0 -510.0 1670.0 -480.0Q1729.0 -450.0 1763.0 -393.0Q1797.0 -336.0 1797.0 -256.0V-240.0Q1797.0 -160.0 1763.0 -103.0Q1729.0 -46.0 1670.0 -16.0Q1611.0 14.0 1537.0 14.0ZM1537.0 -98.0Q1595.0 -98.0 1633.0 -135.5Q1671.0 -173.0 1671.0 -243.0V-253.0Q1671.0 -323.0 1633.5 -360.5Q1596.0 -398.0 1537.0 -398.0Q1479.0 -398.0 1441.0 -360.5Q1403.0 -323.0 1403.0 -253.0V-243.0Q1403.0 -173.0 1441.0 -135.5Q1479.0 -98.0 1537.0 -98.0ZM2415.0 14.0Q2343.0 14.0 2284.5 -16.0Q2226.0 -46.0 2192.0 -103.0Q2158.0 -160.0 2158.0 -241.0V-255.0Q2158.0 -336.0 2192.0 -393.0Q2226.0 -450.0 2284.5 -480.0Q2343.0 -510.0 2415.0 -510.0Q2486.0 -510.0 2537.0 -485.0Q2588.0 -460.0 2619.5 -416.5Q2651.0 -373.0 2661.0 -318.0L2539.0 -292.0Q2535.0 -322.0 2521.0 -346.0Q2507.0 -370.0 2481.5 -384.0Q2456.0 -398.0 2418.0 -398.0Q2380.0 -398.0 2349.5 -381.5Q2319.0 -365.0 2301.5 -332.5Q2284.0 -300.0 2284.0 -253.0V-243.0Q2284.0 -196.0 2301.5 -163.5Q2319.0 -131.0 2349.5 -114.5Q2380.0 -98.0 2418.0 -98.0Q2475.0 -98.0 2504.5 -127.5Q2534.0 -157.0 2542.0 -205.0L2664.0 -176.0Q2651.0 -123.0 2619.5 -79.5Q2588.0 -36.0 2537.0 -11.0Q2486.0 14.0 2415.0 14.0ZM3019.0 14.0Q2945.0 14.0 2886.0 -16.0Q2827.0 -46.0 2793.0 -103.0Q2759.0 -160.0 2759.0 -240.0V-256.0Q2759.0 -336.0 2793.0 -393.0Q2827.0 -450.0 2886.0 -480.0Q2945.0 -510.0 3019.0 -510.0Q3093.0 -510.0 3152.0 -480.0Q3211.0 -450.0 3245.0 -393.0Q3279.0 -336.0 3279.0 -256.0V-240.0Q3279.0 -160.0 3245.0 -103.0Q3211.0 -46.0 3152.0 -16.0Q3093.0 14.0 3019.0 14.0ZM3019.0 -98.0Q3077.0 -98.0 3115.0 -135.5Q3153.0 -173.0 3153.0 -243.0V-253.0Q3153.0 -323.0 3115.5 -360.5Q3078.0 -398.0 3019.0 -398.0Q2961.0 -398.0 2923.0 -360.5Q2885.0 -323.0 2885.0 -253.0V-243.0Q2885.0 -173.0 2923.0 -135.5Q2961.0 -98.0 3019.0 -98.0ZM3489.5 14.0Q3449.0 14.0 3421.5 -12.7Q3394.0 -39.5 3394.0 -81.2Q3394.0 -123.0 3421.5 -149.5Q3449.0 -176.0 3489.5 -176.0Q3530.0 -176.0 3557.0 -149.3Q3584.0 -122.5 3584.0 -80.8Q3584.0 -39.0 3557.0 -12.5Q3530.0 14.0 3489.5 14.0Z\" fill=\"currentColor\"/>\n  </g></svg>\n</svg>\n",
+      "lockup.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 224.46 56\" width=\"224.46\" height=\"56\" fill=\"#1b1712\" role=\"img\" aria-label=\"Riso Co.\">\n  <title>Riso Co.</title>\n  <!-- Mark and wordmark are both drawings; this file adds no new geometry.\n       Rebuild with scripts/build-lockup.mjs, never by hand. -->\n  <g transform=\"translate(0 0) scale(0.875)\">\n<!--\n    Two drums, one sheet. The tear is the seam the second drum prints:\n    drum A holds the left flap, drum B the right one slid 4,3 out of\n    register, and the pin is the only element that crosses the tear.\n  -->\n  <path d=\"M8 9H30L35 20L27 27L36 36L30 44L38 55H17L8 47Z\" fill=\"var(--rs-drum-a, #f2542d)\"/>\n  <path d=\"M34 12L39 23L31 30L40 39L34 47L42 58H47L55 50V16L50 12Z\" fill=\"var(--rs-drum-b, #1d63ff)\"/>\n  <path d=\"M32.5 6L38 11L32.5 16L27 11Z\" fill=\"var(--rs-pin, #1b1712)\"/>\n  </g>\n  <g transform=\"translate(70 12) scale(0.16)\">\n<!-- Space Grotesk 700, outlined by scripts/riso-wordmark.py. Never set as live text. -->\n  <g transform=\"scale(0.27) translate(-70 714)\">\n    <path d=\"M70.0 0.0V-496.0H194.0V-440.0H212.0Q223.0 -470.0 248.5 -484.0Q274.0 -498.0 308.0 -498.0H368.0V-386.0H306.0Q258.0 -386.0 227.0 -360.5Q196.0 -335.0 196.0 -282.0V0.0ZM481.0 0.0V-496.0H607.0V0.0ZM544.0 -554.0Q510.0 -554.0 486.5 -576.0Q463.0 -598.0 463.0 -634.0Q463.0 -670.0 486.5 -692.0Q510.0 -714.0 544.0 -714.0Q579.0 -714.0 602.0 -692.0Q625.0 -670.0 625.0 -634.0Q625.0 -598.0 602.0 -576.0Q579.0 -554.0 544.0 -554.0ZM968.0 14.0Q871.0 14.0 809.0 -28.0Q747.0 -70.0 734.0 -148.0L850.0 -178.0Q857.0 -143.0 873.5 -123.0Q890.0 -103.0 914.5 -94.5Q939.0 -86.0 968.0 -86.0Q1012.0 -86.0 1033.0 -101.5Q1054.0 -117.0 1054.0 -140.0Q1054.0 -163.0 1034.0 -175.5Q1014.0 -188.0 970.0 -196.0L942.0 -201.0Q890.0 -211.0 847.0 -228.5Q804.0 -246.0 778.0 -277.0Q752.0 -308.0 752.0 -357.0Q752.0 -431.0 806.0 -470.5Q860.0 -510.0 948.0 -510.0Q1031.0 -510.0 1086.0 -473.0Q1141.0 -436.0 1158.0 -376.0L1041.0 -340.0Q1033.0 -378.0 1008.5 -394.0Q984.0 -410.0 948.0 -410.0Q912.0 -410.0 893.0 -397.5Q874.0 -385.0 874.0 -363.0Q874.0 -339.0 894.0 -327.5Q914.0 -316.0 948.0 -310.0L976.0 -305.0Q1032.0 -295.0 1077.5 -278.5Q1123.0 -262.0 1149.5 -231.5Q1176.0 -201.0 1176.0 -149.0Q1176.0 -71.0 1119.5 -28.5Q1063.0 14.0 968.0 14.0ZM1537.0 14.0Q1463.0 14.0 1404.0 -16.0Q1345.0 -46.0 1311.0 -103.0Q1277.0 -160.0 1277.0 -240.0V-256.0Q1277.0 -336.0 1311.0 -393.0Q1345.0 -450.0 1404.0 -480.0Q1463.0 -510.0 1537.0 -510.0Q1611.0 -510.0 1670.0 -480.0Q1729.0 -450.0 1763.0 -393.0Q1797.0 -336.0 1797.0 -256.0V-240.0Q1797.0 -160.0 1763.0 -103.0Q1729.0 -46.0 1670.0 -16.0Q1611.0 14.0 1537.0 14.0ZM1537.0 -98.0Q1595.0 -98.0 1633.0 -135.5Q1671.0 -173.0 1671.0 -243.0V-253.0Q1671.0 -323.0 1633.5 -360.5Q1596.0 -398.0 1537.0 -398.0Q1479.0 -398.0 1441.0 -360.5Q1403.0 -323.0 1403.0 -253.0V-243.0Q1403.0 -173.0 1441.0 -135.5Q1479.0 -98.0 1537.0 -98.0ZM2415.0 14.0Q2343.0 14.0 2284.5 -16.0Q2226.0 -46.0 2192.0 -103.0Q2158.0 -160.0 2158.0 -241.0V-255.0Q2158.0 -336.0 2192.0 -393.0Q2226.0 -450.0 2284.5 -480.0Q2343.0 -510.0 2415.0 -510.0Q2486.0 -510.0 2537.0 -485.0Q2588.0 -460.0 2619.5 -416.5Q2651.0 -373.0 2661.0 -318.0L2539.0 -292.0Q2535.0 -322.0 2521.0 -346.0Q2507.0 -370.0 2481.5 -384.0Q2456.0 -398.0 2418.0 -398.0Q2380.0 -398.0 2349.5 -381.5Q2319.0 -365.0 2301.5 -332.5Q2284.0 -300.0 2284.0 -253.0V-243.0Q2284.0 -196.0 2301.5 -163.5Q2319.0 -131.0 2349.5 -114.5Q2380.0 -98.0 2418.0 -98.0Q2475.0 -98.0 2504.5 -127.5Q2534.0 -157.0 2542.0 -205.0L2664.0 -176.0Q2651.0 -123.0 2619.5 -79.5Q2588.0 -36.0 2537.0 -11.0Q2486.0 14.0 2415.0 14.0ZM3019.0 14.0Q2945.0 14.0 2886.0 -16.0Q2827.0 -46.0 2793.0 -103.0Q2759.0 -160.0 2759.0 -240.0V-256.0Q2759.0 -336.0 2793.0 -393.0Q2827.0 -450.0 2886.0 -480.0Q2945.0 -510.0 3019.0 -510.0Q3093.0 -510.0 3152.0 -480.0Q3211.0 -450.0 3245.0 -393.0Q3279.0 -336.0 3279.0 -256.0V-240.0Q3279.0 -160.0 3245.0 -103.0Q3211.0 -46.0 3152.0 -16.0Q3093.0 14.0 3019.0 14.0ZM3019.0 -98.0Q3077.0 -98.0 3115.0 -135.5Q3153.0 -173.0 3153.0 -243.0V-253.0Q3153.0 -323.0 3115.5 -360.5Q3078.0 -398.0 3019.0 -398.0Q2961.0 -398.0 2923.0 -360.5Q2885.0 -323.0 2885.0 -253.0V-243.0Q2885.0 -173.0 2923.0 -135.5Q2961.0 -98.0 3019.0 -98.0ZM3489.5 14.0Q3449.0 14.0 3421.5 -12.7Q3394.0 -39.5 3394.0 -81.2Q3394.0 -123.0 3421.5 -149.5Q3449.0 -176.0 3489.5 -176.0Q3530.0 -176.0 3557.0 -149.3Q3584.0 -122.5 3584.0 -80.8Q3584.0 -39.0 3557.0 -12.5Q3530.0 14.0 3489.5 14.0Z\" transform=\"translate(13.1 -13.1)\" fill=\"var(--riso-b, #1d63ff)\"/>\n    <path d=\"M70.0 0.0V-496.0H194.0V-440.0H212.0Q223.0 -470.0 248.5 -484.0Q274.0 -498.0 308.0 -498.0H368.0V-386.0H306.0Q258.0 -386.0 227.0 -360.5Q196.0 -335.0 196.0 -282.0V0.0ZM481.0 0.0V-496.0H607.0V0.0ZM544.0 -554.0Q510.0 -554.0 486.5 -576.0Q463.0 -598.0 463.0 -634.0Q463.0 -670.0 486.5 -692.0Q510.0 -714.0 544.0 -714.0Q579.0 -714.0 602.0 -692.0Q625.0 -670.0 625.0 -634.0Q625.0 -598.0 602.0 -576.0Q579.0 -554.0 544.0 -554.0ZM968.0 14.0Q871.0 14.0 809.0 -28.0Q747.0 -70.0 734.0 -148.0L850.0 -178.0Q857.0 -143.0 873.5 -123.0Q890.0 -103.0 914.5 -94.5Q939.0 -86.0 968.0 -86.0Q1012.0 -86.0 1033.0 -101.5Q1054.0 -117.0 1054.0 -140.0Q1054.0 -163.0 1034.0 -175.5Q1014.0 -188.0 970.0 -196.0L942.0 -201.0Q890.0 -211.0 847.0 -228.5Q804.0 -246.0 778.0 -277.0Q752.0 -308.0 752.0 -357.0Q752.0 -431.0 806.0 -470.5Q860.0 -510.0 948.0 -510.0Q1031.0 -510.0 1086.0 -473.0Q1141.0 -436.0 1158.0 -376.0L1041.0 -340.0Q1033.0 -378.0 1008.5 -394.0Q984.0 -410.0 948.0 -410.0Q912.0 -410.0 893.0 -397.5Q874.0 -385.0 874.0 -363.0Q874.0 -339.0 894.0 -327.5Q914.0 -316.0 948.0 -310.0L976.0 -305.0Q1032.0 -295.0 1077.5 -278.5Q1123.0 -262.0 1149.5 -231.5Q1176.0 -201.0 1176.0 -149.0Q1176.0 -71.0 1119.5 -28.5Q1063.0 14.0 968.0 14.0ZM1537.0 14.0Q1463.0 14.0 1404.0 -16.0Q1345.0 -46.0 1311.0 -103.0Q1277.0 -160.0 1277.0 -240.0V-256.0Q1277.0 -336.0 1311.0 -393.0Q1345.0 -450.0 1404.0 -480.0Q1463.0 -510.0 1537.0 -510.0Q1611.0 -510.0 1670.0 -480.0Q1729.0 -450.0 1763.0 -393.0Q1797.0 -336.0 1797.0 -256.0V-240.0Q1797.0 -160.0 1763.0 -103.0Q1729.0 -46.0 1670.0 -16.0Q1611.0 14.0 1537.0 14.0ZM1537.0 -98.0Q1595.0 -98.0 1633.0 -135.5Q1671.0 -173.0 1671.0 -243.0V-253.0Q1671.0 -323.0 1633.5 -360.5Q1596.0 -398.0 1537.0 -398.0Q1479.0 -398.0 1441.0 -360.5Q1403.0 -323.0 1403.0 -253.0V-243.0Q1403.0 -173.0 1441.0 -135.5Q1479.0 -98.0 1537.0 -98.0ZM2415.0 14.0Q2343.0 14.0 2284.5 -16.0Q2226.0 -46.0 2192.0 -103.0Q2158.0 -160.0 2158.0 -241.0V-255.0Q2158.0 -336.0 2192.0 -393.0Q2226.0 -450.0 2284.5 -480.0Q2343.0 -510.0 2415.0 -510.0Q2486.0 -510.0 2537.0 -485.0Q2588.0 -460.0 2619.5 -416.5Q2651.0 -373.0 2661.0 -318.0L2539.0 -292.0Q2535.0 -322.0 2521.0 -346.0Q2507.0 -370.0 2481.5 -384.0Q2456.0 -398.0 2418.0 -398.0Q2380.0 -398.0 2349.5 -381.5Q2319.0 -365.0 2301.5 -332.5Q2284.0 -300.0 2284.0 -253.0V-243.0Q2284.0 -196.0 2301.5 -163.5Q2319.0 -131.0 2349.5 -114.5Q2380.0 -98.0 2418.0 -98.0Q2475.0 -98.0 2504.5 -127.5Q2534.0 -157.0 2542.0 -205.0L2664.0 -176.0Q2651.0 -123.0 2619.5 -79.5Q2588.0 -36.0 2537.0 -11.0Q2486.0 14.0 2415.0 14.0ZM3019.0 14.0Q2945.0 14.0 2886.0 -16.0Q2827.0 -46.0 2793.0 -103.0Q2759.0 -160.0 2759.0 -240.0V-256.0Q2759.0 -336.0 2793.0 -393.0Q2827.0 -450.0 2886.0 -480.0Q2945.0 -510.0 3019.0 -510.0Q3093.0 -510.0 3152.0 -480.0Q3211.0 -450.0 3245.0 -393.0Q3279.0 -336.0 3279.0 -256.0V-240.0Q3279.0 -160.0 3245.0 -103.0Q3211.0 -46.0 3152.0 -16.0Q3093.0 14.0 3019.0 14.0ZM3019.0 -98.0Q3077.0 -98.0 3115.0 -135.5Q3153.0 -173.0 3153.0 -243.0V-253.0Q3153.0 -323.0 3115.5 -360.5Q3078.0 -398.0 3019.0 -398.0Q2961.0 -398.0 2923.0 -360.5Q2885.0 -323.0 2885.0 -253.0V-243.0Q2885.0 -173.0 2923.0 -135.5Q2961.0 -98.0 3019.0 -98.0ZM3489.5 14.0Q3449.0 14.0 3421.5 -12.7Q3394.0 -39.5 3394.0 -81.2Q3394.0 -123.0 3421.5 -149.5Q3449.0 -176.0 3489.5 -176.0Q3530.0 -176.0 3557.0 -149.3Q3584.0 -122.5 3584.0 -80.8Q3584.0 -39.0 3557.0 -12.5Q3530.0 14.0 3489.5 14.0Z\" fill=\"#1b1712\"/>\n  </g>\n  </g>\n</svg>\n",
+      "mark-compact-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" role=\"img\" aria-label=\"Riso Co.\">\n  <title>Riso Co. — compact: the tear, two shapes, no pin</title>\n  <!-- A separate drawing for 16px: the same tear, wider channel, two shapes only. -->\n  <path d=\"M4 5H15L17.5 10.5L13.5 14L18 19L15 23L19 27H8.5L4 23.5Z\" fill=\"var(--rs-drum-a, #f2542d)\"/>\n  <path d=\"M17 6.5L19.5 12L15.5 15.5L20 20.5L17 24.5L21 28H23.5L28 24V9.5L25.5 6.5Z\" fill=\"var(--rs-drum-b, #1d63ff)\"/>\n</svg>\n",
+      "mark-compact.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" role=\"img\" aria-label=\"Riso Co.\">\n  <title>Riso Co. — compact: the tear, two shapes, no pin</title>\n  <!-- A separate drawing for 16px: the same tear, wider channel, two shapes only. -->\n  <path d=\"M4 5H15L17.5 10.5L13.5 14L18 19L15 23L19 27H8.5L4 23.5Z\" fill=\"var(--rs-drum-a, #f2542d)\"/>\n  <path d=\"M17 6.5L19.5 12L15.5 15.5L20 20.5L17 24.5L21 28H23.5L28 24V9.5L25.5 6.5Z\" fill=\"var(--rs-drum-b, #1d63ff)\"/>\n</svg>\n",
+      "mark-mono.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" color=\"#1b1712\" fill=\"currentColor\" role=\"img\" aria-label=\"Riso Co.\">\n  <title>Riso Co. — one-colour stamp: the pin is punched through both flaps</title>\n  <!-- fill-rule evenodd turns the pin diamond into a hole in each flap, so the\n       stamp needs one ink and no background colour. -->\n  <path fill-rule=\"evenodd\" d=\"M8 9H30L35 20L27 27L36 36L30 44L38 55H17L8 47ZM32.5 6L38 11L32.5 16L27 11Z\"/>\n  <path fill-rule=\"evenodd\" d=\"M34 12L39 23L31 30L40 39L34 47L42 58H47L55 50V16L50 12ZM32.5 6L38 11L32.5 16L27 11Z\"/>\n</svg>\n",
+      "mark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Riso Co.\">\n  <title>Riso Co. — reverse: printed on the orange drum</title>\n  <!-- On the orange sheet the second drum is carbon, not blue: blue on orange is\n       1.24:1 and the tear stops reading. Carbon is 5.16:1, paper 3.36:1. -->\n  <path d=\"M8 9H30L35 20L27 27L36 36L30 44L38 55H17L8 47Z\" fill=\"#f1ede4\"/>\n  <path d=\"M34 12L39 23L31 30L40 39L34 47L42 58H47L55 50V16L50 12Z\" fill=\"#1b1712\"/>\n  <path d=\"M32.5 6L38 11L32.5 16L27 11Z\" fill=\"#1b1712\"/>\n</svg>\n",
+      "mark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\" aria-label=\"Riso Co.\">\n  <title>Riso Co. — the pinned sheet, torn from the pin</title>\n  <!--\n    Two drums, one sheet. The tear is the seam the second drum prints:\n    drum A holds the left flap, drum B the right one slid 4,3 out of\n    register, and the pin is the only element that crosses the tear.\n  -->\n  <path d=\"M8 9H30L35 20L27 27L36 36L30 44L38 55H17L8 47Z\" fill=\"var(--rs-drum-a, #f2542d)\"/>\n  <path d=\"M34 12L39 23L31 30L40 39L34 47L42 58H47L55 50V16L50 12Z\" fill=\"var(--rs-drum-b, #1d63ff)\"/>\n  <path d=\"M32.5 6L38 11L32.5 16L27 11Z\" fill=\"var(--rs-pin, #1b1712)\"/>\n</svg>\n",
+      "wordmark-reverse.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 965.38 200\" width=\"965.38\" height=\"200\" role=\"img\" aria-label=\"riso co.\">\n  <!-- Space Grotesk 700, outlined by scripts/riso-wordmark.py. Never set as live text. -->\n  <g transform=\"scale(0.27) translate(-70 714)\">\n    <path d=\"M70.0 0.0V-496.0H194.0V-440.0H212.0Q223.0 -470.0 248.5 -484.0Q274.0 -498.0 308.0 -498.0H368.0V-386.0H306.0Q258.0 -386.0 227.0 -360.5Q196.0 -335.0 196.0 -282.0V0.0ZM481.0 0.0V-496.0H607.0V0.0ZM544.0 -554.0Q510.0 -554.0 486.5 -576.0Q463.0 -598.0 463.0 -634.0Q463.0 -670.0 486.5 -692.0Q510.0 -714.0 544.0 -714.0Q579.0 -714.0 602.0 -692.0Q625.0 -670.0 625.0 -634.0Q625.0 -598.0 602.0 -576.0Q579.0 -554.0 544.0 -554.0ZM968.0 14.0Q871.0 14.0 809.0 -28.0Q747.0 -70.0 734.0 -148.0L850.0 -178.0Q857.0 -143.0 873.5 -123.0Q890.0 -103.0 914.5 -94.5Q939.0 -86.0 968.0 -86.0Q1012.0 -86.0 1033.0 -101.5Q1054.0 -117.0 1054.0 -140.0Q1054.0 -163.0 1034.0 -175.5Q1014.0 -188.0 970.0 -196.0L942.0 -201.0Q890.0 -211.0 847.0 -228.5Q804.0 -246.0 778.0 -277.0Q752.0 -308.0 752.0 -357.0Q752.0 -431.0 806.0 -470.5Q860.0 -510.0 948.0 -510.0Q1031.0 -510.0 1086.0 -473.0Q1141.0 -436.0 1158.0 -376.0L1041.0 -340.0Q1033.0 -378.0 1008.5 -394.0Q984.0 -410.0 948.0 -410.0Q912.0 -410.0 893.0 -397.5Q874.0 -385.0 874.0 -363.0Q874.0 -339.0 894.0 -327.5Q914.0 -316.0 948.0 -310.0L976.0 -305.0Q1032.0 -295.0 1077.5 -278.5Q1123.0 -262.0 1149.5 -231.5Q1176.0 -201.0 1176.0 -149.0Q1176.0 -71.0 1119.5 -28.5Q1063.0 14.0 968.0 14.0ZM1537.0 14.0Q1463.0 14.0 1404.0 -16.0Q1345.0 -46.0 1311.0 -103.0Q1277.0 -160.0 1277.0 -240.0V-256.0Q1277.0 -336.0 1311.0 -393.0Q1345.0 -450.0 1404.0 -480.0Q1463.0 -510.0 1537.0 -510.0Q1611.0 -510.0 1670.0 -480.0Q1729.0 -450.0 1763.0 -393.0Q1797.0 -336.0 1797.0 -256.0V-240.0Q1797.0 -160.0 1763.0 -103.0Q1729.0 -46.0 1670.0 -16.0Q1611.0 14.0 1537.0 14.0ZM1537.0 -98.0Q1595.0 -98.0 1633.0 -135.5Q1671.0 -173.0 1671.0 -243.0V-253.0Q1671.0 -323.0 1633.5 -360.5Q1596.0 -398.0 1537.0 -398.0Q1479.0 -398.0 1441.0 -360.5Q1403.0 -323.0 1403.0 -253.0V-243.0Q1403.0 -173.0 1441.0 -135.5Q1479.0 -98.0 1537.0 -98.0ZM2415.0 14.0Q2343.0 14.0 2284.5 -16.0Q2226.0 -46.0 2192.0 -103.0Q2158.0 -160.0 2158.0 -241.0V-255.0Q2158.0 -336.0 2192.0 -393.0Q2226.0 -450.0 2284.5 -480.0Q2343.0 -510.0 2415.0 -510.0Q2486.0 -510.0 2537.0 -485.0Q2588.0 -460.0 2619.5 -416.5Q2651.0 -373.0 2661.0 -318.0L2539.0 -292.0Q2535.0 -322.0 2521.0 -346.0Q2507.0 -370.0 2481.5 -384.0Q2456.0 -398.0 2418.0 -398.0Q2380.0 -398.0 2349.5 -381.5Q2319.0 -365.0 2301.5 -332.5Q2284.0 -300.0 2284.0 -253.0V-243.0Q2284.0 -196.0 2301.5 -163.5Q2319.0 -131.0 2349.5 -114.5Q2380.0 -98.0 2418.0 -98.0Q2475.0 -98.0 2504.5 -127.5Q2534.0 -157.0 2542.0 -205.0L2664.0 -176.0Q2651.0 -123.0 2619.5 -79.5Q2588.0 -36.0 2537.0 -11.0Q2486.0 14.0 2415.0 14.0ZM3019.0 14.0Q2945.0 14.0 2886.0 -16.0Q2827.0 -46.0 2793.0 -103.0Q2759.0 -160.0 2759.0 -240.0V-256.0Q2759.0 -336.0 2793.0 -393.0Q2827.0 -450.0 2886.0 -480.0Q2945.0 -510.0 3019.0 -510.0Q3093.0 -510.0 3152.0 -480.0Q3211.0 -450.0 3245.0 -393.0Q3279.0 -336.0 3279.0 -256.0V-240.0Q3279.0 -160.0 3245.0 -103.0Q3211.0 -46.0 3152.0 -16.0Q3093.0 14.0 3019.0 14.0ZM3019.0 -98.0Q3077.0 -98.0 3115.0 -135.5Q3153.0 -173.0 3153.0 -243.0V-253.0Q3153.0 -323.0 3115.5 -360.5Q3078.0 -398.0 3019.0 -398.0Q2961.0 -398.0 2923.0 -360.5Q2885.0 -323.0 2885.0 -253.0V-243.0Q2885.0 -173.0 2923.0 -135.5Q2961.0 -98.0 3019.0 -98.0ZM3489.5 14.0Q3449.0 14.0 3421.5 -12.7Q3394.0 -39.5 3394.0 -81.2Q3394.0 -123.0 3421.5 -149.5Q3449.0 -176.0 3489.5 -176.0Q3530.0 -176.0 3557.0 -149.3Q3584.0 -122.5 3584.0 -80.8Q3584.0 -39.0 3557.0 -12.5Q3530.0 14.0 3489.5 14.0Z\" transform=\"translate(13.1 -13.1)\" fill=\"var(--riso-b, #1d63ff)\"/>\n    <path d=\"M70.0 0.0V-496.0H194.0V-440.0H212.0Q223.0 -470.0 248.5 -484.0Q274.0 -498.0 308.0 -498.0H368.0V-386.0H306.0Q258.0 -386.0 227.0 -360.5Q196.0 -335.0 196.0 -282.0V0.0ZM481.0 0.0V-496.0H607.0V0.0ZM544.0 -554.0Q510.0 -554.0 486.5 -576.0Q463.0 -598.0 463.0 -634.0Q463.0 -670.0 486.5 -692.0Q510.0 -714.0 544.0 -714.0Q579.0 -714.0 602.0 -692.0Q625.0 -670.0 625.0 -634.0Q625.0 -598.0 602.0 -576.0Q579.0 -554.0 544.0 -554.0ZM968.0 14.0Q871.0 14.0 809.0 -28.0Q747.0 -70.0 734.0 -148.0L850.0 -178.0Q857.0 -143.0 873.5 -123.0Q890.0 -103.0 914.5 -94.5Q939.0 -86.0 968.0 -86.0Q1012.0 -86.0 1033.0 -101.5Q1054.0 -117.0 1054.0 -140.0Q1054.0 -163.0 1034.0 -175.5Q1014.0 -188.0 970.0 -196.0L942.0 -201.0Q890.0 -211.0 847.0 -228.5Q804.0 -246.0 778.0 -277.0Q752.0 -308.0 752.0 -357.0Q752.0 -431.0 806.0 -470.5Q860.0 -510.0 948.0 -510.0Q1031.0 -510.0 1086.0 -473.0Q1141.0 -436.0 1158.0 -376.0L1041.0 -340.0Q1033.0 -378.0 1008.5 -394.0Q984.0 -410.0 948.0 -410.0Q912.0 -410.0 893.0 -397.5Q874.0 -385.0 874.0 -363.0Q874.0 -339.0 894.0 -327.5Q914.0 -316.0 948.0 -310.0L976.0 -305.0Q1032.0 -295.0 1077.5 -278.5Q1123.0 -262.0 1149.5 -231.5Q1176.0 -201.0 1176.0 -149.0Q1176.0 -71.0 1119.5 -28.5Q1063.0 14.0 968.0 14.0ZM1537.0 14.0Q1463.0 14.0 1404.0 -16.0Q1345.0 -46.0 1311.0 -103.0Q1277.0 -160.0 1277.0 -240.0V-256.0Q1277.0 -336.0 1311.0 -393.0Q1345.0 -450.0 1404.0 -480.0Q1463.0 -510.0 1537.0 -510.0Q1611.0 -510.0 1670.0 -480.0Q1729.0 -450.0 1763.0 -393.0Q1797.0 -336.0 1797.0 -256.0V-240.0Q1797.0 -160.0 1763.0 -103.0Q1729.0 -46.0 1670.0 -16.0Q1611.0 14.0 1537.0 14.0ZM1537.0 -98.0Q1595.0 -98.0 1633.0 -135.5Q1671.0 -173.0 1671.0 -243.0V-253.0Q1671.0 -323.0 1633.5 -360.5Q1596.0 -398.0 1537.0 -398.0Q1479.0 -398.0 1441.0 -360.5Q1403.0 -323.0 1403.0 -253.0V-243.0Q1403.0 -173.0 1441.0 -135.5Q1479.0 -98.0 1537.0 -98.0ZM2415.0 14.0Q2343.0 14.0 2284.5 -16.0Q2226.0 -46.0 2192.0 -103.0Q2158.0 -160.0 2158.0 -241.0V-255.0Q2158.0 -336.0 2192.0 -393.0Q2226.0 -450.0 2284.5 -480.0Q2343.0 -510.0 2415.0 -510.0Q2486.0 -510.0 2537.0 -485.0Q2588.0 -460.0 2619.5 -416.5Q2651.0 -373.0 2661.0 -318.0L2539.0 -292.0Q2535.0 -322.0 2521.0 -346.0Q2507.0 -370.0 2481.5 -384.0Q2456.0 -398.0 2418.0 -398.0Q2380.0 -398.0 2349.5 -381.5Q2319.0 -365.0 2301.5 -332.5Q2284.0 -300.0 2284.0 -253.0V-243.0Q2284.0 -196.0 2301.5 -163.5Q2319.0 -131.0 2349.5 -114.5Q2380.0 -98.0 2418.0 -98.0Q2475.0 -98.0 2504.5 -127.5Q2534.0 -157.0 2542.0 -205.0L2664.0 -176.0Q2651.0 -123.0 2619.5 -79.5Q2588.0 -36.0 2537.0 -11.0Q2486.0 14.0 2415.0 14.0ZM3019.0 14.0Q2945.0 14.0 2886.0 -16.0Q2827.0 -46.0 2793.0 -103.0Q2759.0 -160.0 2759.0 -240.0V-256.0Q2759.0 -336.0 2793.0 -393.0Q2827.0 -450.0 2886.0 -480.0Q2945.0 -510.0 3019.0 -510.0Q3093.0 -510.0 3152.0 -480.0Q3211.0 -450.0 3245.0 -393.0Q3279.0 -336.0 3279.0 -256.0V-240.0Q3279.0 -160.0 3245.0 -103.0Q3211.0 -46.0 3152.0 -16.0Q3093.0 14.0 3019.0 14.0ZM3019.0 -98.0Q3077.0 -98.0 3115.0 -135.5Q3153.0 -173.0 3153.0 -243.0V-253.0Q3153.0 -323.0 3115.5 -360.5Q3078.0 -398.0 3019.0 -398.0Q2961.0 -398.0 2923.0 -360.5Q2885.0 -323.0 2885.0 -253.0V-243.0Q2885.0 -173.0 2923.0 -135.5Q2961.0 -98.0 3019.0 -98.0ZM3489.5 14.0Q3449.0 14.0 3421.5 -12.7Q3394.0 -39.5 3394.0 -81.2Q3394.0 -123.0 3421.5 -149.5Q3449.0 -176.0 3489.5 -176.0Q3530.0 -176.0 3557.0 -149.3Q3584.0 -122.5 3584.0 -80.8Q3584.0 -39.0 3557.0 -12.5Q3530.0 14.0 3489.5 14.0Z\" fill=\"#f1ede4\"/>\n  </g>\n</svg>\n",
+      "wordmark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 965.38 200\" width=\"965.38\" height=\"200\" role=\"img\" aria-label=\"riso co.\">\n  <!-- Space Grotesk 700, outlined by scripts/riso-wordmark.py. Never set as live text. -->\n  <g transform=\"scale(0.27) translate(-70 714)\">\n    <path d=\"M70.0 0.0V-496.0H194.0V-440.0H212.0Q223.0 -470.0 248.5 -484.0Q274.0 -498.0 308.0 -498.0H368.0V-386.0H306.0Q258.0 -386.0 227.0 -360.5Q196.0 -335.0 196.0 -282.0V0.0ZM481.0 0.0V-496.0H607.0V0.0ZM544.0 -554.0Q510.0 -554.0 486.5 -576.0Q463.0 -598.0 463.0 -634.0Q463.0 -670.0 486.5 -692.0Q510.0 -714.0 544.0 -714.0Q579.0 -714.0 602.0 -692.0Q625.0 -670.0 625.0 -634.0Q625.0 -598.0 602.0 -576.0Q579.0 -554.0 544.0 -554.0ZM968.0 14.0Q871.0 14.0 809.0 -28.0Q747.0 -70.0 734.0 -148.0L850.0 -178.0Q857.0 -143.0 873.5 -123.0Q890.0 -103.0 914.5 -94.5Q939.0 -86.0 968.0 -86.0Q1012.0 -86.0 1033.0 -101.5Q1054.0 -117.0 1054.0 -140.0Q1054.0 -163.0 1034.0 -175.5Q1014.0 -188.0 970.0 -196.0L942.0 -201.0Q890.0 -211.0 847.0 -228.5Q804.0 -246.0 778.0 -277.0Q752.0 -308.0 752.0 -357.0Q752.0 -431.0 806.0 -470.5Q860.0 -510.0 948.0 -510.0Q1031.0 -510.0 1086.0 -473.0Q1141.0 -436.0 1158.0 -376.0L1041.0 -340.0Q1033.0 -378.0 1008.5 -394.0Q984.0 -410.0 948.0 -410.0Q912.0 -410.0 893.0 -397.5Q874.0 -385.0 874.0 -363.0Q874.0 -339.0 894.0 -327.5Q914.0 -316.0 948.0 -310.0L976.0 -305.0Q1032.0 -295.0 1077.5 -278.5Q1123.0 -262.0 1149.5 -231.5Q1176.0 -201.0 1176.0 -149.0Q1176.0 -71.0 1119.5 -28.5Q1063.0 14.0 968.0 14.0ZM1537.0 14.0Q1463.0 14.0 1404.0 -16.0Q1345.0 -46.0 1311.0 -103.0Q1277.0 -160.0 1277.0 -240.0V-256.0Q1277.0 -336.0 1311.0 -393.0Q1345.0 -450.0 1404.0 -480.0Q1463.0 -510.0 1537.0 -510.0Q1611.0 -510.0 1670.0 -480.0Q1729.0 -450.0 1763.0 -393.0Q1797.0 -336.0 1797.0 -256.0V-240.0Q1797.0 -160.0 1763.0 -103.0Q1729.0 -46.0 1670.0 -16.0Q1611.0 14.0 1537.0 14.0ZM1537.0 -98.0Q1595.0 -98.0 1633.0 -135.5Q1671.0 -173.0 1671.0 -243.0V-253.0Q1671.0 -323.0 1633.5 -360.5Q1596.0 -398.0 1537.0 -398.0Q1479.0 -398.0 1441.0 -360.5Q1403.0 -323.0 1403.0 -253.0V-243.0Q1403.0 -173.0 1441.0 -135.5Q1479.0 -98.0 1537.0 -98.0ZM2415.0 14.0Q2343.0 14.0 2284.5 -16.0Q2226.0 -46.0 2192.0 -103.0Q2158.0 -160.0 2158.0 -241.0V-255.0Q2158.0 -336.0 2192.0 -393.0Q2226.0 -450.0 2284.5 -480.0Q2343.0 -510.0 2415.0 -510.0Q2486.0 -510.0 2537.0 -485.0Q2588.0 -460.0 2619.5 -416.5Q2651.0 -373.0 2661.0 -318.0L2539.0 -292.0Q2535.0 -322.0 2521.0 -346.0Q2507.0 -370.0 2481.5 -384.0Q2456.0 -398.0 2418.0 -398.0Q2380.0 -398.0 2349.5 -381.5Q2319.0 -365.0 2301.5 -332.5Q2284.0 -300.0 2284.0 -253.0V-243.0Q2284.0 -196.0 2301.5 -163.5Q2319.0 -131.0 2349.5 -114.5Q2380.0 -98.0 2418.0 -98.0Q2475.0 -98.0 2504.5 -127.5Q2534.0 -157.0 2542.0 -205.0L2664.0 -176.0Q2651.0 -123.0 2619.5 -79.5Q2588.0 -36.0 2537.0 -11.0Q2486.0 14.0 2415.0 14.0ZM3019.0 14.0Q2945.0 14.0 2886.0 -16.0Q2827.0 -46.0 2793.0 -103.0Q2759.0 -160.0 2759.0 -240.0V-256.0Q2759.0 -336.0 2793.0 -393.0Q2827.0 -450.0 2886.0 -480.0Q2945.0 -510.0 3019.0 -510.0Q3093.0 -510.0 3152.0 -480.0Q3211.0 -450.0 3245.0 -393.0Q3279.0 -336.0 3279.0 -256.0V-240.0Q3279.0 -160.0 3245.0 -103.0Q3211.0 -46.0 3152.0 -16.0Q3093.0 14.0 3019.0 14.0ZM3019.0 -98.0Q3077.0 -98.0 3115.0 -135.5Q3153.0 -173.0 3153.0 -243.0V-253.0Q3153.0 -323.0 3115.5 -360.5Q3078.0 -398.0 3019.0 -398.0Q2961.0 -398.0 2923.0 -360.5Q2885.0 -323.0 2885.0 -253.0V-243.0Q2885.0 -173.0 2923.0 -135.5Q2961.0 -98.0 3019.0 -98.0ZM3489.5 14.0Q3449.0 14.0 3421.5 -12.7Q3394.0 -39.5 3394.0 -81.2Q3394.0 -123.0 3421.5 -149.5Q3449.0 -176.0 3489.5 -176.0Q3530.0 -176.0 3557.0 -149.3Q3584.0 -122.5 3584.0 -80.8Q3584.0 -39.0 3557.0 -12.5Q3530.0 14.0 3489.5 14.0Z\" transform=\"translate(13.1 -13.1)\" fill=\"var(--riso-b, #1d63ff)\"/>\n    <path d=\"M70.0 0.0V-496.0H194.0V-440.0H212.0Q223.0 -470.0 248.5 -484.0Q274.0 -498.0 308.0 -498.0H368.0V-386.0H306.0Q258.0 -386.0 227.0 -360.5Q196.0 -335.0 196.0 -282.0V0.0ZM481.0 0.0V-496.0H607.0V0.0ZM544.0 -554.0Q510.0 -554.0 486.5 -576.0Q463.0 -598.0 463.0 -634.0Q463.0 -670.0 486.5 -692.0Q510.0 -714.0 544.0 -714.0Q579.0 -714.0 602.0 -692.0Q625.0 -670.0 625.0 -634.0Q625.0 -598.0 602.0 -576.0Q579.0 -554.0 544.0 -554.0ZM968.0 14.0Q871.0 14.0 809.0 -28.0Q747.0 -70.0 734.0 -148.0L850.0 -178.0Q857.0 -143.0 873.5 -123.0Q890.0 -103.0 914.5 -94.5Q939.0 -86.0 968.0 -86.0Q1012.0 -86.0 1033.0 -101.5Q1054.0 -117.0 1054.0 -140.0Q1054.0 -163.0 1034.0 -175.5Q1014.0 -188.0 970.0 -196.0L942.0 -201.0Q890.0 -211.0 847.0 -228.5Q804.0 -246.0 778.0 -277.0Q752.0 -308.0 752.0 -357.0Q752.0 -431.0 806.0 -470.5Q860.0 -510.0 948.0 -510.0Q1031.0 -510.0 1086.0 -473.0Q1141.0 -436.0 1158.0 -376.0L1041.0 -340.0Q1033.0 -378.0 1008.5 -394.0Q984.0 -410.0 948.0 -410.0Q912.0 -410.0 893.0 -397.5Q874.0 -385.0 874.0 -363.0Q874.0 -339.0 894.0 -327.5Q914.0 -316.0 948.0 -310.0L976.0 -305.0Q1032.0 -295.0 1077.5 -278.5Q1123.0 -262.0 1149.5 -231.5Q1176.0 -201.0 1176.0 -149.0Q1176.0 -71.0 1119.5 -28.5Q1063.0 14.0 968.0 14.0ZM1537.0 14.0Q1463.0 14.0 1404.0 -16.0Q1345.0 -46.0 1311.0 -103.0Q1277.0 -160.0 1277.0 -240.0V-256.0Q1277.0 -336.0 1311.0 -393.0Q1345.0 -450.0 1404.0 -480.0Q1463.0 -510.0 1537.0 -510.0Q1611.0 -510.0 1670.0 -480.0Q1729.0 -450.0 1763.0 -393.0Q1797.0 -336.0 1797.0 -256.0V-240.0Q1797.0 -160.0 1763.0 -103.0Q1729.0 -46.0 1670.0 -16.0Q1611.0 14.0 1537.0 14.0ZM1537.0 -98.0Q1595.0 -98.0 1633.0 -135.5Q1671.0 -173.0 1671.0 -243.0V-253.0Q1671.0 -323.0 1633.5 -360.5Q1596.0 -398.0 1537.0 -398.0Q1479.0 -398.0 1441.0 -360.5Q1403.0 -323.0 1403.0 -253.0V-243.0Q1403.0 -173.0 1441.0 -135.5Q1479.0 -98.0 1537.0 -98.0ZM2415.0 14.0Q2343.0 14.0 2284.5 -16.0Q2226.0 -46.0 2192.0 -103.0Q2158.0 -160.0 2158.0 -241.0V-255.0Q2158.0 -336.0 2192.0 -393.0Q2226.0 -450.0 2284.5 -480.0Q2343.0 -510.0 2415.0 -510.0Q2486.0 -510.0 2537.0 -485.0Q2588.0 -460.0 2619.5 -416.5Q2651.0 -373.0 2661.0 -318.0L2539.0 -292.0Q2535.0 -322.0 2521.0 -346.0Q2507.0 -370.0 2481.5 -384.0Q2456.0 -398.0 2418.0 -398.0Q2380.0 -398.0 2349.5 -381.5Q2319.0 -365.0 2301.5 -332.5Q2284.0 -300.0 2284.0 -253.0V-243.0Q2284.0 -196.0 2301.5 -163.5Q2319.0 -131.0 2349.5 -114.5Q2380.0 -98.0 2418.0 -98.0Q2475.0 -98.0 2504.5 -127.5Q2534.0 -157.0 2542.0 -205.0L2664.0 -176.0Q2651.0 -123.0 2619.5 -79.5Q2588.0 -36.0 2537.0 -11.0Q2486.0 14.0 2415.0 14.0ZM3019.0 14.0Q2945.0 14.0 2886.0 -16.0Q2827.0 -46.0 2793.0 -103.0Q2759.0 -160.0 2759.0 -240.0V-256.0Q2759.0 -336.0 2793.0 -393.0Q2827.0 -450.0 2886.0 -480.0Q2945.0 -510.0 3019.0 -510.0Q3093.0 -510.0 3152.0 -480.0Q3211.0 -450.0 3245.0 -393.0Q3279.0 -336.0 3279.0 -256.0V-240.0Q3279.0 -160.0 3245.0 -103.0Q3211.0 -46.0 3152.0 -16.0Q3093.0 14.0 3019.0 14.0ZM3019.0 -98.0Q3077.0 -98.0 3115.0 -135.5Q3153.0 -173.0 3153.0 -243.0V-253.0Q3153.0 -323.0 3115.5 -360.5Q3078.0 -398.0 3019.0 -398.0Q2961.0 -398.0 2923.0 -360.5Q2885.0 -323.0 2885.0 -253.0V-243.0Q2885.0 -173.0 2923.0 -135.5Q2961.0 -98.0 3019.0 -98.0ZM3489.5 14.0Q3449.0 14.0 3421.5 -12.7Q3394.0 -39.5 3394.0 -81.2Q3394.0 -123.0 3421.5 -149.5Q3449.0 -176.0 3489.5 -176.0Q3530.0 -176.0 3557.0 -149.3Q3584.0 -122.5 3584.0 -80.8Q3584.0 -39.0 3557.0 -12.5Q3530.0 14.0 3489.5 14.0Z\" fill=\"currentColor\"/>\n  </g>\n</svg>\n"
+    },
+    "castSvgs": {
+      "beam.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Beam companion mark\">\n  <path d=\"M14 14l36 36-6 6L8 20z\" fill=\"#fbf8f0\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "pane.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Pane companion mark\">\n  <path d=\"M8 10H56V16H8Z M8 48H56V54H8Z M8 10H14V54H8Z M50 10H56V54H50Z M29 16H35V48H29Z\" fill=\"#fbf8f0\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "register.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Register companion mark\">\n  <path d=\"M29 8H35V56H29Z M8 29H56V35H8Z M18 18H26V26H18Z M38 38H46V46H38Z\" fill=\"#fbf8f0\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "slab.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Slab companion mark\">\n  <path d=\"M10 40h44v8H10z\" fill=\"#fbf8f0\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "spark.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Spark companion mark\">\n  <path d=\"M32 10l5 17 17 5-17 5-5 17-5-17-17-5 17-5 5-17z\" fill=\"#fbf8f0\" fill-rule=\"evenodd\"/>\n</svg>\n",
+      "tear.svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" fill=\"none\" role=\"img\" aria-label=\"Arc companion mark\">\n  <path d=\"M12 44a20 20 0 0 1 40 0h-8a12 12 0 0 0-24 0h-8z\" fill=\"#fbf8f0\" fill-rule=\"evenodd\"/>\n</svg>\n"
+    },
+    "boardNote": "Board verified at 3000x2250 WebP <= 750KB; historical Playwright/photographic boards retain their custom visual composition."
+  }
+}

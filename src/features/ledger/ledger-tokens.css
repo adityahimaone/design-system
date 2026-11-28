@@ -18,7 +18,25 @@
    every float shadow.
    ───────────────────────────────────────────────────────────── */
 
+@font-face {
+  font-family: 'Geist Sans';
+  src: url('/fonts/geist/Geist.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist Mono';
+  src: url('/fonts/geist/geist-mono.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 [data-ledger] {
+  --font-sans: 'Geist Sans', system-ui, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, monospace;
   /* Layer 1 — primitive. The material, named once. */
   --lg-harbor-000: oklch(1 0 0); /* #ffffff */
   --lg-harbor-025: oklch(0.988 0.004 271.4); /* #fafbfe */

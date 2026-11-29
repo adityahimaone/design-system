@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="Reachable icon">
+  <rect width="64" height="64" rx="14" fill="#2B2E28"/><g transform="translate(8 8) scale(0.75)"><g color="#FFFFFF"><path d="M6 6H58V58H6ZM16 48C16 25 25 16 48 16V28C33 28 28 33 28 48Z" fill="currentColor" fill-rule="evenodd"/>
+    <path d="M36 36H50V50H36Z" fill="#2E7D5B"/></g></g>
+</svg>

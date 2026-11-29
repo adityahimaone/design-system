@@ -1,0 +1,753 @@
+---
+import Layout from '@/layouts/Layout.astro'
+import tokens from '@/features/reachable/tokens.json'
+import '@/features/reachable/reachable-tokens.css'
+import '@/features/reachable/reachable-page.css'
+import { ColdEmailCrowdHero } from '@/components/ui/cold-email-crowd-hero'
+import { ReachableFrozenFooter } from '@/components/ui/reachable-frozen-footer'
+
+const B = '/brand/reachable'
+const title = 'Reachable — Case 28 | Signal-led outbound · Live crowd hero & optical glass system'
+const description =
+  'Reachable (Case 28): a signal-led outbound workspace in warm botanical sage, optical glass controls, Source Serif 4 display, DM Sans UI, JetBrains Mono figures, a routed cutout mark with 6-mark cast, and a contrast ledger publishing three failing pairs.'
+
+const NAV = [
+  { id: 'premise', label: 'Premise' },
+  { id: 'mark', label: 'Mark' },
+  { id: 'colour', label: 'Colour' },
+  { id: 'surfaces', label: 'Surfaces' },
+  { id: 'type', label: 'Type' },
+  { id: 'kit', label: 'Kit' },
+  { id: 'tokens', label: 'Tokens' },
+]
+
+const CAST = [
+  { id: 'signal', name: 'Signal', note: 'Buying trigger detected in the stream' },
+  { id: 'arc', name: 'Arc', note: 'Outbound trajectory from beacon to account' },
+  { id: 'crowd', name: 'Crowd', note: 'Account stream passing beneath the beacon' },
+  { id: 'beacon', name: 'Beacon', note: 'Central dispatch tile & AI first-line engine' },
+  { id: 'reply', name: 'Reply', note: 'Verified inbound response returning on the thread' },
+  { id: 'inbox', name: 'Inbox', note: 'Single workspace replacing five outbound tools' },
+]
+
+const PREMISE = [
+  {
+    h: 'Belief',
+    p: 'Outbound earns a reply only when it cites a real moment — a hiring surge, a pricing visit, a funding round — and lands like a written note rather than a sequence blast.',
+  },
+  {
+    h: 'Enemy',
+    p: 'Cold-email theatre: dark neon dashboards, purple AI gradients, fake 98% deliverability meters, and five disconnected browser tabs stitched together with CSV exports.',
+  },
+  {
+    h: 'Material',
+    p: 'Botanical sage paper #F5F9F4, pure white reading plates #FFFFFF, frosted optical controls, Source Serif 4 at display size, DM Sans for UI, JetBrains Mono for tabular figures, and one forest-emerald route #2E7D5B.',
+  },
+  {
+    h: 'The rejection test',
+    p: 'If a surface glows like a generic AI SaaS landing page or puts body copy on top of a blur, reject it. Calm daylight clarity is the signal that the sender is a real person.',
+    loud: true,
+  },
+]
+
+const DECISIONS = [
+  {
+    title: 'One live stage opens the page; the same seed closes it',
+    decision:
+      'Hero C runs the live Open Peeps crowd, buying-signal bubbles, AI compose pill, and parabolic emerald envelope arcs. Footer F3 renders the exact same scene frozen on deterministic seed 11 with zero animation loop.',
+    because:
+      'The hero proves the product mechanism in four seconds without a video player or fake dashboard screenshot. Freezing the same seed in the footer turns the closing band into a calm architectural specimen.',
+    notWhen: 'Documentation articles or billing settings — those open directly on botanical paper with zero canvas overhead.',
+    breaksNext: 'Dropping a generic 3D illustration into the footer and losing the hero-to-footer symmetry.',
+  },
+  {
+    title: 'Frosted glass is scoped to controls, never reading plates',
+    decision:
+      'Contract #15 (Glass & light) governs the sticky navbar and secondary action buttons (74% white plate + 12–18px blur). Every tooltip, decision card, and contrast table sits on a 100% solid plate.',
+    because:
+      'Glass gives controls airiness over the atmospheric botanical dome, while solid white plates keep 13.8:1 ink contrast on every readable sentence.',
+    notWhen: 'Tooltip speech bubbles floating over walking illustrations — a blurred bubble over moving SVG heads becomes illegible immediately.',
+    breaksNext: 'Adding backdrop-filter to every card on the page until scrolling drops frames and text loses contrast.',
+  },
+  {
+    title: 'Forest emerald is the route, amber is only the trigger',
+    decision:
+      'Forest emerald (#2E7D5B) carries primary buttons, the beacon tile, and the parabolic flight arc. Caution amber (#C48B1A) fails 4.5:1 on white (3.08:1), so it is restricted to non-text trigger dots and pale wash chips paired with deep ochre ink.',
+    because:
+      'Publishing the exact contrast failure prevents anyone from setting warning links or helper text in raw amber.',
+    notWhen: 'Status tables where CVD safety matters — every status cell pairs colour with an explicit word label.',
+    breaksNext: 'Using forest emerald on secondary links, badges, and borders until the primary action loses its pull.',
+  },
+  {
+    title: 'Day and Night share primitives; only semantic tokens move',
+    decision:
+      'Toggling Night switches the page canvas to deep pine-slate (#0E1612) and elevates plates to #15211B while every primitive hex stays fixed. Both the live hero canvas and frozen footer observe the attribute live.',
+    because:
+      'Sales teams review replies early in the morning and late at night; the workspace dims like a desk lamp without turning into a different brand.',
+    notWhen: 'Print exports, favicons, and the 6-panel Brand Kit Board — those always ship on the daylight botanical sheet.',
+    breaksNext: 'Hardcoding #ffffff or #37352f in component styles instead of reading --rc-* semantic tokens.',
+  },
+]
+
+const SURFACES = [
+  {
+    title: 'Botanical paper ground',
+    verdict: 'Shipped — page',
+    rejected: false,
+    p: 'Warm sage-tinted uncoated ground (#F5F9F4) with 1px ink@11% hairlines. Holds long-form editorial copy without clinical white glare.',
+    demo: 'ground',
+  },
+  {
+    title: 'Frosted glass control',
+    verdict: 'Shipped — controls',
+    rejected: false,
+    p: 'Contract #15: rgba(255,255,255,.74) with 12–18px blur and 1px ink@11% rim over the atmospheric field. Scoped strictly to chrome and secondary buttons.',
+    demo: 'glass',
+  },
+  {
+    title: 'Atmospheric dome + grain',
+    verdict: 'Shipped — hero only',
+    rejected: false,
+    p: 'Four drifting botanical washes clipped under a white radial dome and 5.5% fractal noise. Never sits behind body paragraphs below the hero.',
+    demo: 'dome',
+  },
+  {
+    title: 'Solid tooltip plate',
+    verdict: 'Shipped — bubbles',
+    rejected: false,
+    p: '100% opaque #FFFFFF floating plate (12px radius, crisp directional pointer) so buying signals and replies stay at 13.8:1 over moving crowds.',
+    demo: 'tooltip',
+  },
+  {
+    title: 'Parabolic route arc',
+    verdict: 'Shipped — canvas',
+    rejected: false,
+    p: 'Dashed aiming thread transforming into a glowing emerald Bézier flight path and solid return thread. Identical math in Hero C and Footer F3.',
+    demo: 'arc',
+  },
+  {
+    title: 'Purple AI glow card',
+    verdict: 'Rejected',
+    rejected: true,
+    p: 'Dark indigo card with an outer violet bloom. Signals “generic AI wrapper” in under a second and breaks the daylight botanical press voice.',
+    demo: 'rejected',
+  },
+]
+
+const DAY_CSS = `:root {
+  --rc-ground: #F5F9F4;
+  --rc-plate: #FFFFFF;
+  --rc-wash: #E6F1EB;
+  --rc-rline: #CFE4D8;
+  --rc-moss: #B5D98C;
+  --rc-ink: #2B2E28;
+  --rc-muted: #5C6158;
+  --rc-signal: #2E7D5B;
+  --rc-forest: #216145;
+  --rc-caution: #C48B1A;
+  --rc-danger: #B83227;
+  --rc-night: #0E1612;
+  /* Semantic Day Scope */
+  --rc-surface-page: var(--rc-ground);
+  --rc-surface-plate: var(--rc-plate);
+  --rc-text-primary: var(--rc-ink);
+  --rc-accent: var(--rc-signal);
+}`
+
+const NIGHT_CSS = `[data-reachable="night"] {
+  --rc-surface-page: var(--rc-night);
+  --rc-surface-plate: #15211B;
+  --rc-surface-tint: rgba(46, 125, 91, 0.18);
+  --rc-surface-glass: rgba(21, 33, 27, 0.74);
+  --rc-text-primary: var(--rc-ground);
+  --rc-text-secondary: #9EB0A3;
+  --rc-rule: rgba(245, 249, 244, 0.12);
+}`
+
+const primitives = tokens.primitives || []
+const contrast = tokens.contrast || []
+const failCount = contrast.filter((c: any) => !c.pass).length
+---
+
+<Layout
+  title={title}
+  description={description}
+  canonical="/design-system/reachable"
+  image={`${B}/reachable-brandkit.webp`}
+>
+  <div id="top" class="rc-page">
+    <!-- Sticky Navigation (Zero section numbers in links) -->
+    <header class="rc-nav">
+      <div class="rc-nav-in">
+        <a class="rc-nav-brand" href="#top" aria-label="Reachable home">
+          <img src={`${B}/lockup.svg`} alt="Reachable" class="rc-logo-day" />
+          <img src={`${B}/lockup-reverse.svg`} alt="Reachable" class="rc-logo-night" />
+        </a>
+        <nav class="rc-nav-links" aria-label="Design system sections">
+          {NAV.map((n) => <a href={`#${n.id}`}>{n.label}</a>)}
+        </nav>
+        <div class="rc-nav-actions">
+          <a class="rc-nav-back" href="/">Cases</a>
+          <button
+            type="button"
+            id="rc-theme-toggle"
+            class="rc-scope-toggle"
+            aria-pressed="false"
+            aria-label="Toggle Day and Night colour scope"
+          >
+            <span class="rc-scope-dot" aria-hidden="true"></span>
+            <span id="rc-theme-label">Day</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO C · LIVE DEMO ON TOP (Unnumbered) -->
+    <section class="rc-hero-wrap" aria-label="Reachable live hero specimen">
+      <ColdEmailCrowdHero
+        client:load
+        hideNav={true}
+        primaryCtaHref="#premise"
+        primaryCtaLabel="Explore the system"
+        secondaryCtaHref="#tokens"
+        secondaryCtaLabel="Inspect tokens"
+      />
+      <div class="rc-bench-wrap">
+        <div class="rc-bench">
+          <div class="rc-bench-cell">
+            <div class="rc-bench-num">{primitives.length}</div>
+            <div class="rc-bench-lbl">OKLCH primitives</div>
+          </div>
+          <div class="rc-bench-cell">
+            <div class="rc-bench-num">6 + 1</div>
+            <div class="rc-bench-lbl">Cast + cutout mark</div>
+          </div>
+          <div class="rc-bench-cell">
+            <div class="rc-bench-num">{failCount}</div>
+            <div class="rc-bench-lbl">Published contrast fails</div>
+          </div>
+          <div class="rc-bench-cell">
+            <div class="rc-bench-num">0.055</div>
+            <div class="rc-bench-lbl">Min CVD ΔE_OK</div>
+          </div>
+          <div class="rc-bench-cell">
+            <div class="rc-bench-num">2</div>
+            <div class="rc-bench-lbl">Scopes (Day + Night)</div>
+          </div>
+        </div>
+        <div class="rc-synth-bar">
+          <div>
+            <strong>Reachable (Case 28)</strong> · Surface: <em>Contract #15 Glass &amp; light</em> · Rail: <em>A (176px)</em> · Hero: <em>C Live demo → F3 Frozen specimen</em>
+          </div>
+          <div>
+            <strong>Stack:</strong> Source Serif 4 · DM Sans · JetBrains Mono
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="rc-main">
+      <!-- 01 / PREMISE -->
+      <section id="premise" class="rc-sec">
+        <aside class="rc-rail">
+          <div class="rc-rail-num">01</div>
+          <h2 class="rc-rail-title">Premise</h2>
+          <p class="rc-rail-sub">One mechanism tying the mark, the display face, and the live signal field.</p>
+        </aside>
+        <div class="rc-body">
+          <p class="rc-lead">
+            <strong>Mechanism:</strong> A single emerald signal arc cut clean through a solid dispatch block — one buying trigger fires from a crowd, one first line is written, one reply returns.
+          </p>
+          <div class="rc-premise-grid">
+            {PREMISE.map((item) => (
+              <article class={`rc-premise-card ${item.loud ? 'loud' : ''}`}>
+                <h3>{item.h}</h3>
+                <p>{item.p}</p>
+              </article>
+            ))}
+          </div>
+
+          <h3 class="rc-subhead">Architectural Decisions</h3>
+          <div class="rc-decisions">
+            {DECISIONS.map((d) => (
+              <article class="rc-decision">
+                <h4>{d.title}</h4>
+                <dl>
+                  <div>
+                    <dt>Decision</dt>
+                    <dd>{d.decision}</dd>
+                  </div>
+                  <div>
+                    <dt>Because</dt>
+                    <dd>{d.because}</dd>
+                  </div>
+                  <div>
+                    <dt>Not when</dt>
+                    <dd>{d.notWhen}</dd>
+                  </div>
+                  <div>
+                    <dt>Breaks next</dt>
+                    <dd>{d.breaksNext}</dd>
+                  </div>
+                </dl>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 / THE MARK -->
+      <section id="mark" class="rc-sec">
+        <aside class="rc-rail">
+          <div class="rc-rail-num">02</div>
+          <h2 class="rc-rail-title">The Mark</h2>
+          <p class="rc-rail-sub">Kuwayama-grade cutout geometry, 16px compact redraw, and 6-mark companion cast.</p>
+        </aside>
+        <div class="rc-body">
+          <p class="rc-lead">
+            A 48-unit solid dispatch block with a routed parabolic arc removed via <code>fill-rule="evenodd"</code> and one forest-emerald reply node seated in the lower-right pocket. Zero thin strokes, zero circular badges, and zero <code>&lt;text&gt;</code> tags in the outlined wordmark.
+          </p>
+
+          <div class="rc-mark-grid">
+            <div class="rc-mark-tile">
+              <div class="rc-mark-stage on-ground">
+                <img src={`${B}/mark.svg`} alt="Reachable primary mark on botanical ground" width="76" height="76" />
+              </div>
+              <div class="rc-mark-cap"><span>Primary</span><span class="rc-mono">mark.svg</span></div>
+            </div>
+            <div class="rc-mark-tile">
+              <div class="rc-mark-stage on-night">
+                <img src={`${B}/mark-reverse.svg`} alt="Reachable reverse mark on night canvas" width="76" height="76" />
+              </div>
+              <div class="rc-mark-cap"><span>Reverse</span><span class="rc-mono">mark-reverse.svg</span></div>
+            </div>
+            <div class="rc-mark-tile">
+              <div class="rc-mark-stage on-signal">
+                <img src={`${B}/mark-reverse.svg`} alt="Reachable beacon mark on forest signal" width="76" height="76" />
+              </div>
+              <div class="rc-mark-cap"><span>Beacon tile</span><span class="rc-mono">#2E7D5B</span></div>
+            </div>
+            <div class="rc-mark-tile">
+              <div class="rc-mark-stage on-plate">
+                <img src={`${B}/wordmark.svg`} alt="Reachable outlined wordmark" style="height:26px;width:auto;" />
+              </div>
+              <div class="rc-mark-cap"><span>Outlined</span><span class="rc-mono">wordmark.svg</span></div>
+            </div>
+          </div>
+
+          <div class="rc-scale-strip" aria-label="Mark scale strip">
+            <div class="rc-scale-item">
+              <img src={`${B}/mark.svg`} alt="" width="64" height="64" />
+              <span>64px · Primary</span>
+            </div>
+            <div class="rc-scale-item">
+              <img src={`${B}/mark.svg`} alt="" width="32" height="32" />
+              <span>32px · Primary</span>
+            </div>
+            <div class="rc-scale-item">
+              <img src={`${B}/mark.svg`} alt="" width="24" height="24" />
+              <span>24px · Primary</span>
+            </div>
+            <div class="rc-scale-item">
+              <img src={`${B}/mark-compact.svg`} alt="" width="16" height="16" />
+              <span>16px · Compact redraw</span>
+            </div>
+            <div class="rc-scale-item">
+              <img src={`${B}/icon.svg`} alt="" width="40" height="40" />
+              <span>40px · App icon</span>
+            </div>
+          </div>
+
+          <h3 class="rc-subhead">6-Mark Companion Cast</h3>
+          <div class="rc-cast-grid">
+            {CAST.map((c) => (
+              <div class="rc-cast-cell">
+                <img src={`${B}/cast/${c.id}.svg`} alt={`${c.name} companion symbol`} width="36" height="36" />
+                <div class="rc-cast-name">{c.name}</div>
+                <div class="rc-cast-note">{c.note}</div>
+              </div>
+            ))}
+          </div>
+
+          <div class="rc-board-frame">
+            <img
+              src={`${B}/reachable-brandkit.webp`}
+              alt="Reachable 3000x2250 6-panel brand kit board"
+              loading="lazy"
+            />
+            <div class="rc-board-cap">
+              <span>3000 × 2250 · 6-Panel Brand Kit Board (WebP)</span>
+              <a href={`${B}/reachable-brandkit.webp`} target="_blank" rel="noreferrer">Open full board ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 / COLOUR -->
+      <section id="colour" class="rc-sec">
+        <aside class="rc-rail">
+          <div class="rc-rail-num">03</div>
+          <h2 class="rc-rail-title">Colour</h2>
+          <p class="rc-rail-sub">12 OKLCH primitives, measured contrast ledger, 3 published fails, and CVD ΔE_OK gate.</p>
+        </aside>
+        <div class="rc-body">
+          <p class="rc-lead">
+            Primitives are named once for their physical material and never flip values in Night mode. Every accent pair clears Deuteranopia and Protanopia separation (min <code>ΔE_OK = 0.055</code>, threshold <code>≥ 0.045</code>).
+          </p>
+
+          <div class="rc-swatch-grid">
+            {primitives.map((p: any) => (
+              <div class="rc-swatch">
+                <div class="rc-swatch-chip" style={`background:${p.value};`}></div>
+                <div class="rc-swatch-meta">
+                  <div class="rc-swatch-top">
+                    <span class="rc-swatch-name">{p.name}</span>
+                    <span class="rc-swatch-hex">{p.value}</span>
+                  </div>
+                  {p.oklch && <div class="rc-swatch-oklch">{p.oklch}</div>}
+                  <div class="rc-swatch-role">{p.role}</div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <h3 class="rc-subhead">Honest Contrast Ledger ({contrast.length} measured · {failCount} published fails)</h3>
+          <div class="rc-table-wrap">
+            <table class="rc-table">
+              <thead>
+                <tr>
+                  <th>Pair</th>
+                  <th>Hex</th>
+                  <th>Ratio</th>
+                  <th>Status</th>
+                  <th>Assigned Job</th>
+                </tr>
+              </thead>
+              <tbody>
+                {contrast.map((c: any) => (
+                  <tr>
+                    <td>
+                      <span
+                        class="rc-pair-chip"
+                        style={`color:${c.fg};background:${c.bg};`}
+                        aria-hidden="true"
+                      >
+                        Aa
+                      </span>
+                      <strong>{c.label}</strong>
+                    </td>
+                    <td class="rc-mono">{c.fg} / {c.bg}</td>
+                    <td class="rc-mono"><strong>{Number(c.ratio).toFixed(2)}:1</strong></td>
+                    <td>
+                      <span class={c.pass ? 'rc-badge-pass' : 'rc-badge-fail'}>
+                        {c.pass ? 'PASS AA' : 'FAIL'}
+                      </span>
+                    </td>
+                    <td>{c.job}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 / SURFACES -->
+      <section id="surfaces" class="rc-sec">
+        <aside class="rc-rail">
+          <div class="rc-rail-num">04</div>
+          <h2 class="rc-rail-title">Surfaces</h2>
+          <p class="rc-rail-sub">Contract #15 (Glass &amp; light) paired with solid reading plates and one rejected cliché.</p>
+        </aside>
+        <div class="rc-body">
+          <p class="rc-lead">
+            Reachable never blends two surface contracts. Controls sit on frosted glass over atmospheric washes; every readable sentence sits on flat botanical paper or a 100% opaque plate.
+          </p>
+          <div class="rc-surface-grid">
+            {SURFACES.map((s) => (
+              <article class="rc-sc">
+                <div class={`rc-sc-demo demo-${s.demo}`}>
+                  {s.demo === 'ground' && (
+                    <div style="text-align:center;">
+                      <div style="font-family:var(--rc-font-display);font-size:28px;color:#2B2E28;">#F5F9F4</div>
+                      <div style="font-size:12px;color:#5C6158;margin-top:4px;">1px ink@11% hairline</div>
+                    </div>
+                  )}
+                  {s.demo === 'glass' && (
+                    <div class="demo-glass-pane">See how it works</div>
+                  )}
+                  {s.demo === 'dome' && (
+                    <div style="text-align:center;">
+                      <div style="font-family:var(--rc-font-display);font-size:24px;">Radial dome</div>
+                      <div style="font-size:11.5px;color:#5C6158;margin-top:4px;">5.5% fractal grain</div>
+                    </div>
+                  )}
+                  {s.demo === 'tooltip' && (
+                    <div class="demo-tooltip-card">
+                      <span class="rc-pill-tag caution">Hiring</span>
+                      Linear is hiring 4 AEs
+                    </div>
+                  )}
+                  {s.demo === 'arc' && (
+                    <svg viewBox="0 0 220 110" width="220" height="110" fill="none" aria-hidden="true">
+                      <path d="M26 88 Q110 8 194 82" stroke="#2E7D5B" stroke-width="2" stroke-dasharray="4 6" />
+                      <rect x="94" y="28" width="28" height="19" rx="4" fill="#fff" stroke="#2E7D5B" stroke-width="2" />
+                      <path d="M97 31 L108 40 L119 31" stroke="#2E7D5B" stroke-width="2" stroke-linecap="round" />
+                      <circle cx="194" cy="82" r="5" fill="#2E7D5B" />
+                    </svg>
+                  )}
+                  {s.demo === 'rejected' && (
+                    <div class="demo-rejected-card">AI Supercharged ✨</div>
+                  )}
+                </div>
+                <div class="rc-sc-body">
+                  <div class="rc-sc-head">
+                    <h4>{s.title}</h4>
+                    <span class={`rc-sc-verdict ${s.rejected ? 'rejected' : ''}`}>{s.verdict}</span>
+                  </div>
+                  <p>{s.p}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 / TYPE -->
+      <section id="type" class="rc-sec">
+        <aside class="rc-rail">
+          <div class="rc-rail-num">05</div>
+          <h2 class="rc-rail-title">Type</h2>
+          <p class="rc-rail-sub">Source Serif 4 display, DM Sans reading UI, JetBrains Mono tabular figures.</p>
+        </aside>
+        <div class="rc-body">
+          <p class="rc-lead">
+            Optical-sized editorial serif for headlines that read like a human letter; crisp geometric-humanist sans for fast scanning; tabular monospace strictly for rail indices, compose tags, and deliverability numbers.
+          </p>
+          <div class="rc-type-rows">
+            <div class="rc-type-row">
+              <div class="rc-type-meta">Display · Source Serif 4<br />clamp(46px, 6vw, 86px)<br />400 · -0.03em</div>
+              <div style="font-family:var(--rc-font-display);font-size:clamp(34px,4.5vw,56px);line-height:1.05;letter-spacing:-0.03em;">
+                Cold emails that <em>get replies.</em>
+              </div>
+            </div>
+            <div class="rc-type-row">
+              <div class="rc-type-meta">Section · Source Serif 4<br />32px / 1.15<br />400 · -0.02em</div>
+              <div style="font-family:var(--rc-font-display);font-size:32px;line-height:1.15;letter-spacing:-0.02em;">
+                One workspace instead of five tools.
+              </div>
+            </div>
+            <div class="rc-type-row">
+              <div class="rc-type-meta">Lead · DM Sans<br />18px / 1.6<br />400 · 64ch max</div>
+              <div style="font-size:18px;line-height:1.6;color:var(--rc-text-secondary);max-width:56ch;">
+                Reachable watches for buying signals, researches every account, and writes a first line that cites the trigger.
+              </div>
+            </div>
+            <div class="rc-type-row">
+              <div class="rc-type-meta">UI Body · DM Sans<br />14.5px / 1.55<br />500</div>
+              <div style="font-size:14.5px;line-height:1.55;font-weight:500;">
+                Saw you’re adding four Account Executives this quarter — timing is good for Thursday at 2pm.
+              </div>
+            </div>
+            <div class="rc-type-row">
+              <div class="rc-type-meta">Mono · JetBrains Mono<br />12px / 1.5<br />tabular-nums</div>
+              <div class="rc-mono" style="font-size:12.5px;">
+                AI · FIRST LINE &nbsp;│&nbsp; SENT 1,420 &nbsp;│&nbsp; REPLIED 184 (12.96%) &nbsp;│&nbsp; BOUNCE 0.42%
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 / THE KIT -->
+      <section id="kit" class="rc-sec">
+        <aside class="rc-rail">
+          <div class="rc-rail-num">06</div>
+          <h2 class="rc-rail-title">The Kit</h2>
+          <p class="rc-rail-sub">8-state tactile controls, signal taxonomy, sequence form, and tabular reply ledger.</p>
+        </aside>
+        <div class="rc-body">
+          <div class="rc-kit-grid">
+            <div class="rc-kit-card">
+              <h4>Actions &amp; Tactile States</h4>
+              <div class="rc-btn-row">
+                <button type="button" class="rc-btn primary">Start free</button>
+                <button type="button" class="rc-btn">See how it works</button>
+                <button type="button" class="rc-btn ghost">Sign in</button>
+                <button type="button" class="rc-btn" disabled>Paused</button>
+              </div>
+              <p style="margin:14px 0 0;font-size:12.5px;color:var(--rc-text-secondary);">
+                Primary holds the sole forest-emerald fill (#2E7D5B → #216145 hover). Keyboard focus draws a 2px emerald ring with 2px offset.
+              </p>
+            </div>
+
+            <div class="rc-kit-card">
+              <h4>Signal &amp; Reply Taxonomy</h4>
+              <div class="rc-btn-row">
+                <span class="rc-pill-tag caution">Hiring</span>
+                <span class="rc-pill-tag caution">Funding</span>
+                <span class="rc-pill-tag route">Visitor</span>
+                <span class="rc-pill-tag route">Interested</span>
+                <span class="rc-pill-tag plain">Question</span>
+                <span class="rc-pill-tag caution">Referral</span>
+              </div>
+              <div style="margin-top:16px;display:inline-flex;align-items:center;gap:8px;padding:4px 12px 4px 5px;border-radius:999px;border:1px solid var(--rc-rule-strong);background:var(--rc-surface-page);font-size:13px;">
+                <span class="rc-mono" style="background:var(--rc-surface-tint);color:var(--rc-signal);padding:2px 8px;border-radius:999px;font-size:11px;font-weight:500;">AI · First line</span>
+                <span>Noticed the team comparing plans —</span>
+              </div>
+            </div>
+
+            <div class="rc-kit-card">
+              <h4>Outbound Sequence Controls</h4>
+              <div style="display:grid;gap:12px;">
+                <div>
+                  <label class="rc-field-label" for="rc-sender">Sender inbox</label>
+                  <input id="rc-sender" class="rc-input" type="email" value="maya@reachable.work" />
+                </div>
+                <div>
+                  <label class="rc-field-label" for="rc-trigger">Trigger rule</label>
+                  <select id="rc-trigger" class="rc-input">
+                    <option>Hiring ≥ 3 Account Executives</option>
+                    <option>Pricing page viewed ≥ 3× in 7d</option>
+                    <option>Series A / B funding announced</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="rc-kit-card">
+              <h4>Deliverability &amp; Reply Ledger</h4>
+              <table class="rc-table" style="font-size:12.5px;">
+                <thead>
+                  <tr>
+                    <th style="padding:8px 6px;">Account</th>
+                    <th style="padding:8px 6px;">Signal</th>
+                    <th style="padding:8px 6px;">Reply</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td style="padding:9px 6px;"><strong>Linear</strong></td>
+                    <td style="padding:9px 6px;"><span class="rc-pill-tag caution">Hiring</span></td>
+                    <td style="padding:9px 6px;" class="rc-mono">Thu 14:00</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:9px 6px;"><strong>Ramp</strong></td>
+                    <td style="padding:9px 6px;"><span class="rc-pill-tag route">Visitor</span></td>
+                    <td style="padding:9px 6px;" class="rc-mono">3 seats?</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:9px 6px;"><strong>Attio</strong></td>
+                    <td style="padding:9px 6px;"><span class="rc-pill-tag caution">Funding</span></td>
+                    <td style="padding:9px 6px;" class="rc-mono">Referral</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07 / TOKENS -->
+      <section id="tokens" class="rc-sec">
+        <aside class="rc-rail">
+          <div class="rc-rail-num">07</div>
+          <h2 class="rc-rail-title">Tokens</h2>
+          <p class="rc-rail-sub">Day &amp; Night semantic sheets, W3C DTCG export, and honest gate audit.</p>
+        </aside>
+        <div class="rc-body">
+          <div class="rc-token-sheets">
+            <div class="rc-code-card">
+              <div class="rc-code-head">
+                <span>Day Scope · :root</span>
+                <button type="button" class="rc-copy-btn" data-copy={DAY_CSS}>Copy</button>
+              </div>
+              <pre class="rc-pre"><code>{DAY_CSS}</code></pre>
+            </div>
+            <div class="rc-code-card">
+              <div class="rc-code-head">
+                <span>Night Scope · [data-reachable="night"]</span>
+                <button type="button" class="rc-copy-btn" data-copy={NIGHT_CSS}>Copy</button>
+              </div>
+              <pre class="rc-pre"><code>{NIGHT_CSS}</code></pre>
+            </div>
+          </div>
+
+          <h3 class="rc-subhead">Honest Verification Audit</h3>
+          <div class="rc-table-wrap">
+            <table class="rc-table">
+              <thead>
+                <tr>
+                  <th>Gate</th>
+                  <th>Result</th>
+                  <th>Measured Evidence</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Detach &amp; Display Face</strong></td>
+                  <td><span class="rc-badge-pass">PASS</span></td>
+                  <td>Weakest sibling distance 74/100 across 28 cases; Source Serif 4 unique in repo.</td>
+                </tr>
+                <tr>
+                  <td><strong>Palette &amp; Contrast</strong></td>
+                  <td><span class="rc-badge-pass">PASS</span></td>
+                  <td>12/12 primitives synced; 9 pairs recomputed from hex with 3 published non-text FAILs.</td>
+                </tr>
+                <tr>
+                  <td><strong>CVD Safety</strong></td>
+                  <td><span class="rc-badge-pass">PASS</span></td>
+                  <td>Deuteranopia &amp; Protanopia simulation cleared at min ΔE_OK = 0.055 (≥ 0.045).</td>
+                </tr>
+                <tr>
+                  <td><strong>Manifest &amp; Reflex</strong></td>
+                  <td><span class="rc-badge-pass">PASS</span></td>
+                  <td>10/10 SVGs (zero text tags), 6/6 cast, 3000×2250 WebP board, DESIGN.md, Figma HTML.</td>
+                </tr>
+                <tr>
+                  <td><strong>Headless Browser QA</strong></td>
+                  <td><span class="rc-badge-fail">SKIPPED</span></td>
+                  <td>Skipped per Step 0 selection; contrast &amp; CVD computed deterministically from hex.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER F3 · FROZEN SPECIMEN (Hero C turned around) -->
+    <ReachableFrozenFooter client:visible />
+  </div>
+
+  <script is:inline>
+    (() => {
+      const btn = document.getElementById('rc-theme-toggle')
+      const lbl = document.getElementById('rc-theme-label')
+      const root = document.documentElement
+      const sync = () => {
+        const isNight = root.getAttribute('data-reachable') === 'night'
+        if (lbl) lbl.textContent = isNight ? 'Night' : 'Day'
+        if (btn) btn.setAttribute('aria-pressed', String(isNight))
+      }
+      sync()
+      btn?.addEventListener('click', () => {
+        const isNight = root.getAttribute('data-reachable') === 'night'
+        if (isNight) root.removeAttribute('data-reachable')
+        else root.setAttribute('data-reachable', 'night')
+        sync()
+      })
+      document.querySelectorAll('.rc-copy-btn').forEach((el) => {
+        el.addEventListener('click', async () => {
+          const text = el.getAttribute('data-copy') || ''
+          try {
+            await navigator.clipboard.writeText(text)
+            const prev = el.textContent
+            el.textContent = 'Copied'
+            setTimeout(() => (el.textContent = prev), 1400)
+          } catch {}
+        })
+      })
+    })()
+  </script>
+</Layout>

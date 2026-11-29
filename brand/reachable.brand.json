@@ -1,0 +1,212 @@
+{
+  "name": "Reachable",
+  "slug": "reachable",
+  "namespace": "--rc-",
+  "case": "28",
+  "polarity": "light-dark",
+  "collection": "glass",
+  "fonts": {
+    "display": "Source Serif 4",
+    "reading": "DM Sans",
+    "mono": "JetBrains Mono"
+  },
+  "primitives": [
+    {
+      "name": "ground",
+      "value": "#F5F9F4",
+      "oklch": "oklch(0.976 0.008 142)",
+      "role": "Botanical sage uncoated paper ground (Day)"
+    },
+    {
+      "name": "plate",
+      "value": "#FFFFFF",
+      "oklch": "oklch(1.000 0.000 0)",
+      "role": "Solid reading plate & floating signal tooltip surface"
+    },
+    {
+      "name": "wash",
+      "value": "#E6F1EB",
+      "oklch": "oklch(0.946 0.016 155)",
+      "role": "Emerald tint wash for compose badges and inset bands"
+    },
+    {
+      "name": "rline",
+      "value": "#CFE4D8",
+      "oklch": "oklch(0.896 0.028 156)",
+      "role": "Headline underline highlight & botanical hairline rule"
+    },
+    {
+      "name": "moss",
+      "value": "#B5D98C",
+      "oklch": "oklch(0.834 0.098 131)",
+      "role": "Atmospheric field wash — ambient graphic only"
+    },
+    {
+      "name": "ink",
+      "value": "#2B2E28",
+      "oklch": "oklch(0.296 0.011 132)",
+      "role": "Warm pine-charcoal primary ink"
+    },
+    {
+      "name": "muted",
+      "value": "#5C6158",
+      "oklch": "oklch(0.486 0.014 134)",
+      "role": "Secondary editorial & caption ink"
+    },
+    {
+      "name": "signal",
+      "value": "#2E7D5B",
+      "oklch": "oklch(0.528 0.092 158)",
+      "role": "Forest-emerald signal accent — primary action, beacon, canvas arcs"
+    },
+    {
+      "name": "forest",
+      "value": "#216145",
+      "oklch": "oklch(0.436 0.082 159)",
+      "role": "Pressed primary action & high-contrast emerald ink on tint"
+    },
+    {
+      "name": "caution",
+      "value": "#C48B1A",
+      "oklch": "oklch(0.674 0.128 79)",
+      "role": "Buying-signal amber — badge dot & graphic accent only"
+    },
+    {
+      "name": "danger",
+      "value": "#B83227",
+      "oklch": "oklch(0.478 0.164 29)",
+      "role": "Bounce & deliverability alert"
+    },
+    {
+      "name": "night",
+      "value": "#0E1612",
+      "oklch": "oklch(0.188 0.016 154)",
+      "role": "Deep pine-slate page ground (Night scope)"
+    }
+  ],
+  "contrast": [
+    {
+      "label": "Pine ink on Botanical ground",
+      "fg": "#2B2E28",
+      "bg": "#F5F9F4",
+      "use": "Primary body copy & display headlines"
+    },
+    {
+      "label": "Pine ink on White plate",
+      "fg": "#2B2E28",
+      "bg": "#FFFFFF",
+      "use": "Floating signal tooltips & card copy"
+    },
+    {
+      "label": "Muted ink on Botanical ground",
+      "fg": "#5C6158",
+      "bg": "#F5F9F4",
+      "use": "Lead paragraphs, metadata & timestamps"
+    },
+    {
+      "label": "White plate on Forest route",
+      "fg": "#FFFFFF",
+      "bg": "#2E7D5B",
+      "use": "Primary CTA button & beacon icon"
+    },
+    {
+      "label": "Deep route on Tint wash",
+      "fg": "#216145",
+      "bg": "#E6F1EB",
+      "use": "AI compose pill & verified status badge"
+    },
+    {
+      "label": "Botanical ground on Night canvas",
+      "fg": "#F5F9F4",
+      "bg": "#0E1612",
+      "use": "Night-scope primary body & display type"
+    },
+    {
+      "label": "Caution amber on White plate",
+      "fg": "#C48B1A",
+      "bg": "#FFFFFF",
+      "use": "Hiring/Funding dot & graphic indicator only — never body type (published FAIL)"
+    },
+    {
+      "label": "Moss wash on Botanical ground",
+      "fg": "#B5D98C",
+      "bg": "#F5F9F4",
+      "use": "Atmospheric field wash only — never text or UI borders (published FAIL)"
+    },
+    {
+      "label": "Rule line on Botanical ground",
+      "fg": "#CFE4D8",
+      "bg": "#F5F9F4",
+      "use": "Headline underline highlight & 1px dividers only — never text (published FAIL)"
+    }
+  ],
+  "mark": {
+    "concept": "carved",
+    "wordmark": "REACHABLE",
+    "paths": [
+      "<path d=\"M8 8H56V56H8ZM17 47C17 27 27 17 47 17V26C32 26 26 32 26 47Z\" fill=\"currentColor\" fill-rule=\"evenodd\"/>",
+      "<path d=\"M36 36H48V48H36Z\" fill=\"#2E7D5B\"/>"
+    ],
+    "compactPaths": [
+      "<path d=\"M6 6H58V58H6ZM16 48C16 25 25 16 48 16V28C33 28 28 33 28 48Z\" fill=\"currentColor\" fill-rule=\"evenodd\"/>",
+      "<path d=\"M36 36H50V50H36Z\" fill=\"#2E7D5B\"/>"
+    ],
+    "description": "Solid 48u dispatch block with a routed parabolic signal arc removed via fill-rule='evenodd' and one emerald reply node seated in the lower-right pocket."
+  },
+  "cast": [
+    {
+      "id": "signal",
+      "name": "Signal",
+      "note": "Buying trigger detected in the stream",
+      "d": "M10 10H54V54H10ZM32 18L44 32L32 46L20 32Z"
+    },
+    {
+      "id": "arc",
+      "name": "Arc",
+      "note": "Outbound trajectory from beacon to account",
+      "d": "M8 46C8 24 22 12 56 12V22C29 22 18 30 18 46H8ZM38 36H54V52H38Z"
+    },
+    {
+      "id": "crowd",
+      "name": "Crowd",
+      "note": "Account stream passing beneath the beacon",
+      "d": "M8 46H22V56H8ZM25 34H39V56H25ZM42 22H56V56H42ZM29 14H35V28H29Z"
+    },
+    {
+      "id": "beacon",
+      "name": "Beacon",
+      "note": "Central dispatch tile & AI first-line engine",
+      "d": "M12 12H52V52H12ZM22 22H42V42H22ZM28 28H36V36H28Z"
+    },
+    {
+      "id": "reply",
+      "name": "Reply",
+      "note": "Verified inbound response returning on the thread",
+      "d": "M8 12H56V44H28L16 54V44H8ZM18 22H46V30H18Z"
+    },
+    {
+      "id": "inbox",
+      "name": "Inbox",
+      "note": "Single workspace replacing five outbound tools",
+      "d": "M8 14H56V52H8ZM16 22H48V34H38L35 39H29L26 34H16Z"
+    }
+  ],
+  "radius": {
+    "xs": "6px",
+    "sm": "10px",
+    "md": "12px",
+    "lg": "18px",
+    "pill": "999px"
+  },
+  "space": [4, 8, 12, 16, 24, 32, 48, 64],
+  "synthesis": {
+    "essence": "One buying signal cut clean through the noise.",
+    "oneSentence": "A signal-led outbound workspace in warm botanical sage, frosted optical controls, Source Serif 4 display, and one forest-emerald route arc.",
+    "surface": "Glass & light",
+    "material": "Botanical sage paper + frosted glass controls + forest-emerald route",
+    "edge": "Precision organic (10px / 12px / 18px) + 1px ink@8% hairlines",
+    "density": "Editorial balanced",
+    "fieldRecipe": "optical-glass + atmospheric-dome + fractal grain",
+    "track": "constructed"
+  }
+}

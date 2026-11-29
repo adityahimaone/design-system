@@ -44,6 +44,7 @@ export type DesignCase = {
     | 'kanon'
     | 'meniscus'
     | 'cairn'
+    | 'reachable'
 }
 
 export const SUNNYSIDE_URL =
@@ -59,37 +60,20 @@ export const SUNNYSIDE_URL =
  */
 export const DESIGN_CASES: readonly DesignCase[] = [
   {
-    slug: 'cairn',
-    number: '27',
-    name: 'Cairn',
-    href: '/design-system/cairn',
-    tagline: 'Every summit marker is a bearing, not an ornament.',
+    slug: 'reachable',
+    number: '28',
+    name: 'Reachable',
+    href: '/design-system/reachable',
+    tagline: 'One buying signal cut clean through the noise.',
     description:
-      'A highland trail and survey-marker archive in deep sea-basalt, quartz ink, and one verdigris beacon.',
+      'A signal-led outbound workspace in warm botanical sage, frosted optical controls, Source Serif 4 display, and one forest-emerald route arc.',
     status: 'Shipped · 2026',
     role: 'Identity · design system · parametric mark · tokens · docs',
-    material: 'Sea-basalt + quartz chalk + verdigris beacon',
-    cover: '/brand/cairn/cairn-brandkit.webp',
-    coverAlt: 'Cairn 6-panel brand board.',
-    tags: ['Carved Stone & Slate', 'Single scope', 'V7'],
-    tone: 'cairn',
-  },
-  {
-    slug: 'kanon',
-    number: '26',
-    name: 'Kanon',
-    href: '/design-system/kanon',
-    tagline: 'The studio index — the shelf that holds every case.',
-    description:
-      'The studio’s own identity and index shell, inheriting Serenica’s warm-paper and oxblood palette while introducing a dedicated Kanon logomark, glyph, wordmark, six-mark cast, and case-routing architecture.',
-    status: 'Shipped · 2026',
-    role: 'Studio identity · index shell · inherited token contract',
-    material: 'Warm paper + oxblood ink (inherits Serenica)',
-    cover: '/brand/kanon/kanon-brandkit.webp',
-    coverAlt:
-      'The Kanon 6-panel brand board: the studio shell mark, inherited Serenica palette, type specimen, and six-mark cast.',
-    tags: ['Studio shell', 'Inherited', 'Index', 'Print'],
-    tone: 'kanon',
+    material: 'Botanical sage paper + frosted glass controls + forest-emerald route',
+    cover: '/brand/reachable/reachable-brandkit.webp',
+    coverAlt: 'Reachable 6-panel brand board.',
+    tags: ['Glass & light', 'Dual scope', 'V7'],
+    tone: 'reachable',
   },
   {
     slug: 'gloaming',

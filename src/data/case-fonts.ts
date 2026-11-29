@@ -31,6 +31,7 @@ export const CASE_GOOGLE_FONTS: Record<string, readonly string[]> = {
   vitrine: ['Space+Grotesk:wght@400;500;700'],
   'wildflower-wind': ['Instrument+Serif:ital@0;1', 'Instrument+Sans:wght@400..700', 'IBM+Plex+Mono:wght@400;500'],
   cairn: ['Cormorant+Garamond:wght@400;500;600;700', 'IBM+Plex+Sans:wght@400;500;600;700', 'IBM+Plex+Mono:wght@400;500;600;700'],
+  reachable: ['Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600', 'DM+Sans:wght@400;500;600;700', 'JetBrains+Mono:wght@400;500;600;700'],
 }
 
 export function googleFontsHrefForPath(pathname: string, explicitSlug?: string): string | null {

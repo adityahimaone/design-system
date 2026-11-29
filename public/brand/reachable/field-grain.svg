@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Reachable paper grain field">
+  <defs>
+    <pattern id="reachable-dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7.5" cy="7.5" r="1.25" fill="#2B2E28" fill-opacity="0.09"/></pattern>
+    <radialGradient id="reachable-sun-wash" cx="76%" cy="24%" r="58%"><stop offset="0%" stop-color="#2E7D5B" stop-opacity="0.22"/><stop offset="100%" stop-color="#F5F9F4" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#F5F9F4"/><rect width="1600" height="1000" fill="url(#reachable-sun-wash)"/><rect width="1600" height="1000" fill="url(#reachable-dots)"/>
+</svg>

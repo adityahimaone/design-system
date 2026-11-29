@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Reachable glass field">
+  <defs>
+    <linearGradient id="reachable-glass-sky" x1="15%" y1="0%" x2="85%" y2="100%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="52%" stop-color="#F5F9F4"/><stop offset="100%" stop-color="#E6F1EB"/></linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#reachable-glass-sky)"/><circle cx="1180" cy="280" r="340" fill="#2E7D5B" fill-opacity="0.18"/>
+  <rect x="140" y="120" width="1320" height="760" rx="24" fill="#FFFFFF" fill-opacity="0.45" stroke="#FFFFFF" stroke-width="1.5"/>
+</svg>

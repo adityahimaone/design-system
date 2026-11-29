@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Reachable mesh field">
+  <defs>
+    <radialGradient id="reachable-mesh-a" cx="78%" cy="22%" r="62%"><stop offset="0%" stop-color="#2E7D5B" stop-opacity="0.28"/><stop offset="52%" stop-color="#c9ded2" stop-opacity="0.14"/><stop offset="100%" stop-color="#F5F9F4" stop-opacity="0"/></radialGradient>
+    <radialGradient id="reachable-mesh-b" cx="18%" cy="82%" r="68%"><stop offset="0%" stop-color="#E6F1EB" stop-opacity="0.65"/><stop offset="60%" stop-color="#d9ddd7" stop-opacity="0.18"/><stop offset="100%" stop-color="#F5F9F4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="reachable-mesh-base" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#F5F9F4"/><stop offset="100%" stop-color="#E6F1EB"/></linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#reachable-mesh-base)"/><rect width="1600" height="1000" fill="url(#reachable-mesh-b)"/><rect width="1600" height="1000" fill="url(#reachable-mesh-a)"/>
+</svg>

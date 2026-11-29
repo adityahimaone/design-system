@@ -1,0 +1,29 @@
+/* Reachable Design System Tokens (v7.0) */
+:root {
+  --rc-ground: #F5F9F4; /* oklch(0.976 0.008 142) */
+  --rc-plate: #FFFFFF; /* oklch(1.000 0.000 0) */
+  --rc-wash: #E6F1EB; /* oklch(0.946 0.016 155) */
+  --rc-rline: #CFE4D8; /* oklch(0.896 0.028 156) */
+  --rc-moss: #B5D98C; /* oklch(0.834 0.098 131) */
+  --rc-ink: #2B2E28; /* oklch(0.296 0.011 132) */
+  --rc-muted: #5C6158; /* oklch(0.486 0.014 134) */
+  --rc-signal: #2E7D5B; /* oklch(0.528 0.092 158) */
+  --rc-forest: #216145; /* oklch(0.436 0.082 159) */
+  --rc-caution: #C48B1A; /* oklch(0.674 0.128 79) */
+  --rc-danger: #B83227; /* oklch(0.478 0.164 29) */
+  --rc-night: #0E1612; /* oklch(0.188 0.016 154) */
+  /* Semantic Day Scope */
+  --rc-surface-page: var(--rc-ground);
+  --rc-surface-plate: var(--rc-plate);
+  --rc-text-primary: var(--rc-ink);
+  --rc-accent: var(--rc-signal);
+  --rc-font-display: 'Source Serif 4', serif;
+  --rc-font-reading: 'DM Sans', sans-serif;
+  --rc-font-mono: 'JetBrains Mono', monospace;
+}
+
+[data-reachable="night"] {
+  --rc-surface-page: var(--rc-night);
+  --rc-surface-plate: color-mix(in oklab, var(--rc-night) 88%, white);
+  --rc-text-primary: var(--rc-ground);
+}
